@@ -1,0 +1,28 @@
+# koreansumilim.github.io 루트 포털
+
+`https://koreansumilim.github.io/` 루트 사이트 소스. GitHub 저장소 `koreansumilim/koreansumilim.github.io` (Public · GitHub Pages `main` / `(root)`)에 배포된다.
+
+## 구성
+
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 7종 카드 링크.
+- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 대응).
+- `robots.txt` — 전체 Allow + sitemap.xml 안내.
+- `sitemap.xml` — 루트 + 하위 웹툴 7종 URL.
+- `.nojekyll` — Jekyll 처리 비활성화.
+
+## 연결된 웹툴 (7종)
+
+| 도구 | URL |
+| --- | --- |
+| AI 부수익 루트 1분 진단 | https://koreansumilim.github.io/ai-income-finder/ |
+| 2027 육아·출산 지원금 계산기 | https://koreansumilim.github.io/baby-benefit-calc/ |
+| 2027 연말정산 계산기 | https://koreansumilim.github.io/year-end-tax-calc/ |
+| 2027 실업급여·퇴직금 계산기 | https://koreansumilim.github.io/severance-unemployment-calc/ |
+| 이사 복비·전월세 비용 계산기 | https://koreansumilim.github.io/moving-cost-calc/ |
+| ListCraft AI | https://koreansumilim.github.io/listcraft-ai/ |
+| 가게말 | https://koreansumilim.github.io/gagemal/ |
+
+## 검증 태그
+
+- 네이버: `<meta name="naver-site-verification" content="3ba6002abb587b645de423248470829396ab0608" />`
+- 구글: `<meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />`
