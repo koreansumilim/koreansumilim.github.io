@@ -4,13 +4,13 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 12종 카드 링크.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 15종 카드 링크.
 - `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 대응).
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 12종 URL(13 URL).
+- `sitemap.xml` — 루트 + 하위 웹툴 15종 URL(16 URL).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (12종)
+## 연결된 웹툴 (15종)
 
 | 도구 | URL |
 | --- | --- |
@@ -31,3 +31,6 @@
 
 - 네이버: `<meta name="naver-site-verification" content="3ba6002abb587b645de423248470829396ab0608" />`
 - 구글: `<meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />`
+| RateLadder — 프리랜서 시급 계산기 (English) | https://koreansumilim.github.io/freelance-rate-calc/ |
+| 2027 전세대출 이자·한도 비교 계산기 | https://koreansumilim.github.io/jeonse-loan-calc/ |
+| 2027 최저시급·주휴수당·4대보험 실수령액 계산기 | https://koreansumilim.github.io/hourly-wage-calc/ |

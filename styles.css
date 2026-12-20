@@ -79,6 +79,21 @@
   --forest-ink: #1E5A43;
   --forest-dot: #2F7D5F;
 
+  --indigo-bg: #ECEBFE;
+  --indigo-line: #CFCBF9;
+  --indigo-ink: #443D9E;
+  --indigo-dot: #6E63E8;
+
+  --aqua-bg: #E4F5F2;
+  --aqua-line: #B9E3DB;
+  --aqua-ink: #1C6258;
+  --aqua-dot: #2C9E86;
+
+  --lime-bg: #F3F9DC;
+  --lime-line: #DDEBB0;
+  --lime-ink: #5A6B1C;
+  --lime-dot: #8AA52B;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -489,6 +504,9 @@ a {
 .t-teal { --accent-bg: var(--teal-bg); --accent-line: var(--teal-line); --accent-ink: var(--teal-ink); --accent-dot: var(--teal-dot); }
 .t-clay { --accent-bg: var(--clay-bg); --accent-line: var(--clay-line); --accent-ink: var(--clay-ink); --accent-dot: var(--clay-dot); }
 .t-forest { --accent-bg: var(--forest-bg); --accent-line: var(--forest-line); --accent-ink: var(--forest-ink); --accent-dot: var(--forest-dot); }
+.t-indigo { --accent-bg: var(--indigo-bg); --accent-line: var(--indigo-line); --accent-ink: var(--indigo-ink); --accent-dot: var(--indigo-dot); }
+.t-aqua { --accent-bg: var(--aqua-bg); --accent-line: var(--aqua-line); --accent-ink: var(--aqua-ink); --accent-dot: var(--aqua-dot); }
+.t-lime { --accent-bg: var(--lime-bg); --accent-line: var(--lime-line); --accent-ink: var(--lime-ink); --accent-dot: var(--lime-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
