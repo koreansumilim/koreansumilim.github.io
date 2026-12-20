@@ -69,6 +69,11 @@
   --teal-ink: #20605C;
   --teal-dot: #2F8781;
 
+  --clay-bg: #FBEAE0;
+  --clay-line: #EEC8B2;
+  --clay-ink: #9A431F;
+  --clay-dot: #C85A32;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -462,6 +467,11 @@ a {
   grid-column: 2;
 }
 
+/* 11개 카드(3열): 마지막 카드(영문 Etsy 계산기)가 마지막 줄 2칸을 채우도록 */
+.card-grid > .tool-card.t-wide:last-child:nth-child(3n + 2) {
+  grid-column: span 2;
+}
+
 .t-peach { --accent-bg: var(--peach-bg); --accent-line: var(--peach-line); --accent-ink: var(--peach-ink); --accent-dot: var(--peach-dot); }
 .t-mint { --accent-bg: var(--mint-bg); --accent-line: var(--mint-line); --accent-ink: var(--mint-ink); --accent-dot: var(--mint-dot); }
 .t-lav { --accent-bg: var(--lav-bg); --accent-line: var(--lav-line); --accent-ink: var(--lav-ink); --accent-dot: var(--lav-dot); }
@@ -472,6 +482,7 @@ a {
 .t-blush { --accent-bg: var(--blush-bg); --accent-line: var(--blush-line); --accent-ink: var(--blush-ink); --accent-dot: var(--blush-dot); }
 .t-dawn { --accent-bg: var(--dawn-bg); --accent-line: var(--dawn-line); --accent-ink: var(--dawn-ink); --accent-dot: var(--dawn-dot); }
 .t-teal { --accent-bg: var(--teal-bg); --accent-line: var(--teal-line); --accent-ink: var(--teal-ink); --accent-dot: var(--teal-dot); }
+.t-clay { --accent-bg: var(--clay-bg); --accent-line: var(--clay-line); --accent-ink: var(--clay-ink); --accent-dot: var(--clay-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
@@ -559,6 +570,11 @@ a {
     justify-self: stretch;
   }
 
+  /* 11개 카드(2열): 마지막 카드는 한 줄 전체 폭으로 */
+  .card-grid > .tool-card.t-wide:last-child:nth-child(3n + 2) {
+    grid-column: span 2;
+  }
+
   .guide-grid {
     grid-template-columns: 1fr;
   }
@@ -599,6 +615,10 @@ a {
   .card-grid > .tool-card:last-child:nth-child(3n + 1) {
     grid-column: auto;
     width: auto;
+  }
+
+  .card-grid > .tool-card.t-wide:last-child:nth-child(3n + 2) {
+    grid-column: auto;
   }
 
   .tool-card {
