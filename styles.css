@@ -54,6 +54,21 @@
   --sage-ink: #3E6134;
   --sage-dot: #5E8A50;
 
+  --blush-bg: #FFF1F4;
+  --blush-line: #F4CCD8;
+  --blush-ink: #97425E;
+  --blush-dot: #CE6486;
+
+  --dawn-bg: #F0F0FF;
+  --dawn-line: #CCCDF3;
+  --dawn-ink: #474A8C;
+  --dawn-dot: #6266B8;
+
+  --teal-bg: #E9F5F4;
+  --teal-line: #BFE0DD;
+  --teal-ink: #20605C;
+  --teal-dot: #2F8781;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -442,7 +457,7 @@ a {
   transform: translateX(3px);
 }
 
-/* 7개 카드: 마지막 카드가 마지막 줄 가운데에 오도록 */
+/* 10개 카드(3열): 마지막 카드가 마지막 줄 가운데에 오도록 */
 .card-grid > .tool-card:last-child:nth-child(3n + 1) {
   grid-column: 2;
 }
@@ -454,6 +469,9 @@ a {
 .t-sky { --accent-bg: var(--sky-bg); --accent-line: var(--sky-line); --accent-ink: var(--sky-ink); --accent-dot: var(--sky-dot); }
 .t-rose { --accent-bg: var(--rose-bg); --accent-line: var(--rose-line); --accent-ink: var(--rose-ink); --accent-dot: var(--rose-dot); }
 .t-sage { --accent-bg: var(--sage-bg); --accent-line: var(--sage-line); --accent-ink: var(--sage-ink); --accent-dot: var(--sage-dot); }
+.t-blush { --accent-bg: var(--blush-bg); --accent-line: var(--blush-line); --accent-ink: var(--blush-ink); --accent-dot: var(--blush-dot); }
+.t-dawn { --accent-bg: var(--dawn-bg); --accent-line: var(--dawn-line); --accent-ink: var(--dawn-ink); --accent-dot: var(--dawn-dot); }
+.t-teal { --accent-bg: var(--teal-bg); --accent-line: var(--teal-line); --accent-ink: var(--teal-ink); --accent-dot: var(--teal-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
@@ -534,10 +552,11 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  /* 2열에서는 10개 카드가 빈칸 없이 떨어지므로 중앙 정렬 해제 */
   .card-grid > .tool-card:last-child:nth-child(3n + 1) {
-    grid-column: 1 / -1;
-    width: calc(50% - 9px);
-    justify-self: center;
+    grid-column: auto;
+    width: auto;
+    justify-self: stretch;
   }
 
   .guide-grid {

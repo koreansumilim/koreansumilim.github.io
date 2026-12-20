@@ -4,13 +4,13 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 7종 카드 링크.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 10종 카드 링크.
 - `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 대응).
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 7종 URL.
+- `sitemap.xml` — 루트 + 하위 웹툴 10종 URL.
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (7종)
+## 연결된 웹툴 (10종)
 
 | 도구 | URL |
 | --- | --- |
@@ -21,6 +21,9 @@
 | 이사 복비·전월세 비용 계산기 | https://koreansumilim.github.io/moving-cost-calc/ |
 | ListCraft AI | https://koreansumilim.github.io/listcraft-ai/ |
 | 가게말 | https://koreansumilim.github.io/gagemal/ |
+| 썸·어장관리 호감도 1분 진단기 | https://koreansumilim.github.io/some-signal-check/ |
+| 이별 후 재회 가능성 1분 진단기 | https://koreansumilim.github.io/reunion-signal-check/ |
+| 카드·통장 내역 1초 자동 분류기 | https://koreansumilim.github.io/spend-auto-classifier/ |
 
 ## 검증 태그
 
