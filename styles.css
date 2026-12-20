@@ -74,6 +74,11 @@
   --clay-ink: #9A431F;
   --clay-dot: #C85A32;
 
+  --forest-bg: #E8F5EE;
+  --forest-line: #BFE0CE;
+  --forest-ink: #1E5A43;
+  --forest-dot: #2F7D5F;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -483,6 +488,7 @@ a {
 .t-dawn { --accent-bg: var(--dawn-bg); --accent-line: var(--dawn-line); --accent-ink: var(--dawn-ink); --accent-dot: var(--dawn-dot); }
 .t-teal { --accent-bg: var(--teal-bg); --accent-line: var(--teal-line); --accent-ink: var(--teal-ink); --accent-dot: var(--teal-dot); }
 .t-clay { --accent-bg: var(--clay-bg); --accent-line: var(--clay-line); --accent-ink: var(--clay-ink); --accent-dot: var(--clay-dot); }
+.t-forest { --accent-bg: var(--forest-bg); --accent-line: var(--forest-line); --accent-ink: var(--forest-ink); --accent-dot: var(--forest-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
