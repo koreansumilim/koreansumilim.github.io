@@ -10,7 +10,7 @@
 - `sitemap.xml` — 루트 + 하위 웹툴 15종 URL(16 URL).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (15종)
+## 연결된 웹툴 (18종)
 
 | 도구 | URL |
 | --- | --- |
@@ -34,3 +34,6 @@
 | RateLadder — 프리랜서 시급 계산기 (English) | https://koreansumilim.github.io/freelance-rate-calc/ |
 | 2027 전세대출 이자·한도 비교 계산기 | https://koreansumilim.github.io/jeonse-loan-calc/ |
 | 2027 최저시급·주휴수당·4대보험 실수령액 계산기 | https://koreansumilim.github.io/hourly-wage-calc/ |
+| 2027 지역가입자 건강보험료 계산기 & 피부양자 자격 진단 | https://koreansumilim.github.io/health-insurance-calc/ |
+| 2027 주택 취득세 계산기 · 생애최초·출산양육 감면 | https://koreansumilim.github.io/acquisition-tax-calc/ |
+| TubeLedger — YouTube Revenue Calculator (English) | https://koreansumilim.github.io/youtube-revenue-calc/ |
