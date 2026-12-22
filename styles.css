@@ -109,6 +109,21 @@
   --ice-ink: #1F5A6E;
   --ice-dot: #2F86A0;
 
+  --jade-bg: #E6F5EE;
+  --jade-line: #BDE2D1;
+  --jade-ink: #1B634C;
+  --jade-dot: #2E8B6D;
+
+  --honey-bg: #FFF5D9;
+  --honey-line: #EEDAA2;
+  --honey-ink: #7A580D;
+  --honey-dot: #C89A2C;
+
+  --linen-bg: #F7EFE3;
+  --linen-line: #E4D2BA;
+  --linen-ink: #7A4A32;
+  --linen-dot: #C8654A;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -525,6 +540,9 @@ a {
 .t-amber { --accent-bg: var(--amber-bg); --accent-line: var(--amber-line); --accent-ink: var(--amber-ink); --accent-dot: var(--amber-dot); }
 .t-plum { --accent-bg: var(--plum-bg); --accent-line: var(--plum-line); --accent-ink: var(--plum-ink); --accent-dot: var(--plum-dot); }
 .t-ice { --accent-bg: var(--ice-bg); --accent-line: var(--ice-line); --accent-ink: var(--ice-ink); --accent-dot: var(--ice-dot); }
+.t-jade { --accent-bg: var(--jade-bg); --accent-line: var(--jade-line); --accent-ink: var(--jade-ink); --accent-dot: var(--jade-dot); }
+.t-honey { --accent-bg: var(--honey-bg); --accent-line: var(--honey-line); --accent-ink: var(--honey-ink); --accent-dot: var(--honey-dot); }
+.t-linen { --accent-bg: var(--linen-bg); --accent-line: var(--linen-line); --accent-ink: var(--linen-ink); --accent-dot: var(--linen-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 

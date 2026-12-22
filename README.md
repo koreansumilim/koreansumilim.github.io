@@ -4,13 +4,13 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 15종 카드 링크.
-- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 대응).
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 21종 카드 링크.
+- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 대응). 2026-12-23 `t-jade`·`t-honey`·`t-linen` 팔레트 추가.
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 15종 URL(16 URL).
+- `sitemap.xml` — 루트 + 하위 웹툴 21종 URL(총 22 URL · lastmod 2026-12-23).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (18종)
+## 연결된 웹툴 (21종)
 
 | 도구 | URL |
 | --- | --- |
@@ -26,14 +26,17 @@
 | 카드·통장 내역 1초 자동 분류기 | https://koreansumilim.github.io/spend-auto-classifier/ |
 | Etsy 수수료·마진 & 목표가 역산 계산기 (English) | https://koreansumilim.github.io/etsy-profit-calculator/ |
 | SellerStack Lab — 해외 셀러 AI·SaaS 비교 포털 (English) | https://koreansumilim.github.io/seller-tool-hub/ |
-
-## 검증 태그
-
-- 네이버: `<meta name="naver-site-verification" content="3ba6002abb587b645de423248470829396ab0608" />`
-- 구글: `<meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />`
 | RateLadder — 프리랜서 시급 계산기 (English) | https://koreansumilim.github.io/freelance-rate-calc/ |
 | 2027 전세대출 이자·한도 비교 계산기 | https://koreansumilim.github.io/jeonse-loan-calc/ |
 | 2027 최저시급·주휴수당·4대보험 실수령액 계산기 | https://koreansumilim.github.io/hourly-wage-calc/ |
 | 2027 지역가입자 건강보험료 계산기 & 피부양자 자격 진단 | https://koreansumilim.github.io/health-insurance-calc/ |
 | 2027 주택 취득세 계산기 · 생애최초·출산양육 감면 | https://koreansumilim.github.io/acquisition-tax-calc/ |
 | TubeLedger — YouTube Revenue Calculator (English) | https://koreansumilim.github.io/youtube-revenue-calc/ |
+| 이자줄임표 — 대출 상환 계산기 | https://koreansumilim.github.io/loan-repayment-calc/ |
+| 증여나침반 — 2027 증여세·상속세 계산기 | https://koreansumilim.github.io/gift-tax-calc/ |
+| FeeClear — Stripe vs PayPal vs Square Fee Calculator (English) | https://koreansumilim.github.io/stripe-paypal-fee-calc/ |
+
+## 검증 태그
+
+- 네이버: `<meta name="naver-site-verification" content="3ba6002abb587b645de423248470829396ab0608" />`
+- 구글: `<meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />`
