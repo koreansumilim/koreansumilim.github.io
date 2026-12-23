@@ -129,6 +129,16 @@
   --apricot-ink: #8A4A22;
   --apricot-dot: #D9834B;
 
+  --orchid-bg: #F2ECFC;
+  --orchid-line: #D9C9F3;
+  --orchid-ink: #5B45A8;
+  --orchid-dot: #8E75D8;
+
+  --mist-bg: #E9F1EE;
+  --mist-line: #C3D8D0;
+  --mist-ink: #255A49;
+  --mist-dot: #3D8A70;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -549,6 +559,8 @@ a {
 .t-honey { --accent-bg: var(--honey-bg); --accent-line: var(--honey-line); --accent-ink: var(--honey-ink); --accent-dot: var(--honey-dot); }
 .t-linen { --accent-bg: var(--linen-bg); --accent-line: var(--linen-line); --accent-ink: var(--linen-ink); --accent-dot: var(--linen-dot); }
 .t-apricot { --accent-bg: var(--apricot-bg); --accent-line: var(--apricot-line); --accent-ink: var(--apricot-ink); --accent-dot: var(--apricot-dot); }
+.t-orchid { --accent-bg: var(--orchid-bg); --accent-line: var(--orchid-line); --accent-ink: var(--orchid-ink); --accent-dot: var(--orchid-dot); }
+.t-mist { --accent-bg: var(--mist-bg); --accent-line: var(--mist-line); --accent-ink: var(--mist-ink); --accent-dot: var(--mist-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
