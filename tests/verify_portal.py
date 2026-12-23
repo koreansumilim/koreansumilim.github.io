@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 koreansumilim.github.io 루트 포털 — 로컬 Playwright 검증
-  · 29개 카드 전체 검색·필터 누락 검증
+  · 30개 카드 전체 검색·필터 누락 검증
   · 상단 축약 소개(접힘·펼침) + 실시간 검색 + 언어/카테고리 칩 + 모바일 첫 화면
 실행 (프로젝트 루트 기준):
     python3 tests/verify_portal.py
@@ -24,6 +24,7 @@ DEPLOY_ROOT = "https://koreansumilim.github.io/"
 NEW_TOOL_URL = "https://koreansumilim.github.io/baby-food-cube-tracker/"
 FOCUS_URL = "https://koreansumilim.github.io/focus-sleep-timer/"
 SEOULTAP_URL = "https://koreansumilim.github.io/seoul-transit-card-calc/"
+YOUTH_URL = "https://koreansumilim.github.io/youth-benefit-finder/"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):
@@ -108,9 +109,9 @@ def main():
             raise
         sitemap = urllib.request.urlopen(base + "/sitemap.xml", timeout=10).read().decode()
         locs = re.findall(r"<loc>(.*?)</loc>", sitemap)
-        check("sitemap_new", "sitemap.xml에 baby-food-cube-tracker·focus-sleep-timer·seoul-transit-card-calc 추가(lastmod 2026-12-24)",
-              all(re.search(rf"<loc>{re.escape(u)}</loc>\s*<lastmod>2026-12-24</lastmod>", sitemap) is not None for u in (NEW_TOOL_URL, FOCUS_URL, SEOULTAP_URL)))
-        check("sitemap_count", "sitemap.xml URL 30개(루트 + 웹툴 29종)", len(locs) == 30 and len(set(locs)) == 30, len(locs))
+        check("sitemap_new", "sitemap.xml에 baby-food-cube-tracker·focus-sleep-timer·seoul-transit-card-calc·youth-benefit-finder 추가(lastmod 2026-12-24)",
+              all(re.search(rf"<loc>{re.escape(u)}</loc>\s*<lastmod>2026-12-24</lastmod>", sitemap) is not None for u in (NEW_TOOL_URL, FOCUS_URL, SEOULTAP_URL, YOUTH_URL)))
+        check("sitemap_count", "sitemap.xml URL 31개(루트 + 웹툴 30종)", len(locs) == 31 and len(set(locs)) == 31, len(locs))
         check("sitemap_root_lastmod", "루트 lastmod 2026-12-24", re.search(r"<loc>https://koreansumilim\.github\.io/</loc>\s*<lastmod>2026-12-24</lastmod>", sitemap) is not None)
 
         with sync_playwright() as p:
@@ -128,12 +129,12 @@ def main():
             desc = pg.locator('meta[name="description"]').get_attribute("content") or ""
             ogdesc = pg.locator('meta[property="og:description"]').get_attribute("content") or ""
             kw = pg.locator('meta[name="keywords"]').get_attribute("content") or ""
-            check("title", "title: 이유식 큐브·한입큐브·하루숨·SeoulTap 포함 · 27종 문자열 제거", "이유식 큐브" in title and "한입큐브" in title and "하루숨" in title and "SeoulTap" in title and "27종" not in title)
-            check("meta_desc_29", "description: 이유식/한입큐브 + 하루숨·SeoulTap + 29종",
-                  "한입큐브" in desc and "하루숨" in desc and "SeoulTap" in desc and "29종" in desc and "27종" not in desc, desc[-90:])
-            check("meta_keywords_new", "keywords: 이유식 큐브·3일 알레르기 테스트·한입큐브·하루숨·백색소음·SeoulTap·기후동행카드",
-                  all(k in kw for k in ["이유식 큐브", "3일 알레르기 테스트", "한입큐브", "하루숨", "백색소음", "SeoulTap", "기후동행카드"]))
-            check("meta_og_29", "og:description 29종 + 한입큐브 + 하루숨·SeoulTap", "29종" in ogdesc and "한입큐브" in ogdesc and "하루숨" in ogdesc and "SeoulTap" in ogdesc)
+            check("title", "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더 포함 · 27/29종 문자열 제거", "이유식 큐브" in title and "한입큐브" in title and "하루숨" in title and "SeoulTap" in title and "청년혜택레이더" in title and "27종" not in title and "29종" not in title)
+            check("meta_desc_30", "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + 30종",
+                  "한입큐브" in desc and "하루숨" in desc and "SeoulTap" in desc and "청년혜택레이더" in desc and "30종" in desc and "29종" not in desc and "27종" not in desc, desc[-90:])
+            check("meta_keywords_new", "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년지원금·청년미래적금·청년혜택레이더",
+                  all(k in kw for k in ["이유식 큐브", "3일 알레르기 테스트", "한입큐브", "하루숨", "백색소음", "SeoulTap", "기후동행카드", "청년지원금", "청년미래적금", "청년혜택레이더"]))
+            check("meta_og_30", "og:description 30종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더", "30종" in ogdesc and "한입큐브" in ogdesc and "하루숨" in ogdesc and "SeoulTap" in ogdesc and "청년혜택레이더" in ogdesc)
             check("meta_canonical", "canonical = 루트", pg.locator('link[rel="canonical"]').get_attribute("href") == DEPLOY_ROOT)
             check("meta_verification", "네이버·구글 확인 메타 유지",
                   pg.locator('meta[name="naver-site-verification"]').get_attribute("content") == "3ba6002abb587b645de423248470829396ab0608"
@@ -144,15 +145,15 @@ def main():
             # ---- JSON-LD ----
             ld = json.loads(pg.locator('script[type="application/ld+json"]').first.inner_text())
             has_part = ld.get("hasPart", [])
-            check("jsonld_haspart", "JSON-LD hasPart 29개 + 한입큐브·하루숨·SeoulTap URL 포함",
-                  len(has_part) == 29 and all(any(h.get("url") == u for h in has_part) for u in (NEW_TOOL_URL, FOCUS_URL, SEOULTAP_URL)), len(has_part))
-            check("jsonld_desc", "JSON-LD 설명 29종 + 한입큐브·하루숨·SeoulTap", "29종" in ld.get("description", "") and "한입큐브" in ld.get("description", "") and "하루숨" in ld.get("description", "") and "SeoulTap" in ld.get("description", ""))
+            check("jsonld_haspart", "JSON-LD hasPart 30개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더 URL 포함",
+                  len(has_part) == 30 and all(any(h.get("url") == u for h in has_part) for u in (NEW_TOOL_URL, FOCUS_URL, SEOULTAP_URL, YOUTH_URL)), len(has_part))
+            check("jsonld_desc", "JSON-LD 설명 30종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더", "30종" in ld.get("description", "") and "한입큐브" in ld.get("description", "") and "하루숨" in ld.get("description", "") and "SeoulTap" in ld.get("description", "") and "청년혜택레이더" in ld.get("description", ""))
 
             # ---- structure: 29 cards, all unique ----
             all_cards = pg.locator("#cardGrid .tool-card")
-            check("card_count", "도구 카드 29개", all_cards.count() == 29, all_cards.count())
+            check("card_count", "도구 카드 30개", all_cards.count() == 30, all_cards.count())
             hrefs = [a.get_attribute("href") for a in all_cards.all()]
-            check("card_href_unique", "29개 카드 href 중복 없음 · 모두 절대 URL", len(set(hrefs)) == 29 and all(h.startswith(DEPLOY_ROOT) for h in hrefs))
+            check("card_href_unique", "30개 카드 href 중복 없음 · 모두 절대 URL", len(set(hrefs)) == 30 and all(h.startswith(DEPLOY_ROOT) for h in hrefs))
             check("card_new_27th", "27번째 카드 = 한입큐브(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
                   hrefs[26] == NEW_TOOL_URL and "t-pistachio" in all_cards.nth(26).get_attribute("class")
                   and all_cards.nth(26).get_attribute("data-lang") == "ko" and all_cards.nth(26).get_attribute("data-cat") == "baby"
@@ -164,23 +165,28 @@ def main():
                   and hrefs[28] == SEOULTAP_URL and "t-transit" in all_cards.nth(28).get_attribute("class")
                   and all_cards.nth(28).get_attribute("data-lang") == "en" and all_cards.nth(28).get_attribute("data-cat") == "other"
                   and "SeoulTap" in all_cards.nth(28).inner_text())
-            check("card_data_attrs", "29개 카드 모두 data-lang/data-cat/data-tags 보유",
+            check("card_new_30th", "30번째=청년혜택레이더(youth-benefit-finder · t-radar · ko · other)",
+                  hrefs[29] == YOUTH_URL and "t-radar" in all_cards.nth(29).get_attribute("class")
+                  and all_cards.nth(29).get_attribute("data-lang") == "ko" and all_cards.nth(29).get_attribute("data-cat") == "other"
+                  and "청년혜택레이더" in all_cards.nth(29).inner_text())
+            check("card_data_attrs", "30개 카드 모두 data-lang/data-cat/data-tags 보유",
                   all(c.get_attribute("data-lang") in ("ko", "en", "de", "es") and c.get_attribute("data-cat") and c.get_attribute("data-tags") for c in all_cards.all()))
-            check("card_icon_href", "아이콘·제목 29개 모두 표시", pg.locator("#cardGrid .tool-card .tool-icon").count() == 29
-                  and pg.locator("#cardGrid .tool-card h3").count() == 29)
+            check("card_icon_href", "아이콘·제목 30개 모두 표시", pg.locator("#cardGrid .tool-card .tool-icon").count() == 30
+                  and pg.locator("#cardGrid .tool-card h3").count() == 30)
 
             # ---- intro collapsed ----
-            check("intro_compact", "상단 소개: 1줄 제목 + 1줄 부제(29종)만 기본 노출",
+            check("intro_compact", "상단 소개: 1줄 제목 + 1줄 부제(30종)만 기본 노출",
                   pg.locator(".intro h1").inner_text().strip() == "무료 계산기 · AI 웹툴 모음"
-                  and "가입·설치 없이 바로 쓰는 무료 도구·계산기 29종" in pg.locator(".intro-sub").inner_text()
+                  and "가입·설치 없이 바로 쓰는 무료 도구·계산기 30종" in pg.locator(".intro-sub").inner_text()
                   and pg.locator(".hero").count() == 0 and pg.locator(".hero-chips").count() == 0 and pg.locator(".hero-art").count() == 0)
             details = pg.locator(".intro-more")
             check("intro_details_closed", "긴 도구 나열 문단은 <details> 기본 접힘 · '설명 보기 ▾' 표시",
                   details.get_attribute("open") is None and pg.locator(".intro-desc").is_hidden()
                   and pg.locator(".intro-more .label-open").is_visible() and "설명 보기 ▾" in pg.locator(".intro-more summary").inner_text())
-            check("intro_desc_full", "접힌 문단에 29개 도구 설명(이유식·한입큐브·하루숨·SeoulTap 포함) 유지 — SEO 텍스트 보존",
+            check("intro_desc_full", "접힌 문단에 30개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더 포함) 유지 — SEO 텍스트 보존",
                   len(pg.locator(".intro-desc").text_content()) > 500 and "한입큐브" in pg.locator(".intro-desc").text_content()
-                  and "하루숨" in pg.locator(".intro-desc").text_content() and "SeoulTap" in pg.locator(".intro-desc").text_content())
+                  and "하루숨" in pg.locator(".intro-desc").text_content() and "SeoulTap" in pg.locator(".intro-desc").text_content()
+                  and "청년혜택레이더" in pg.locator(".intro-desc").text_content())
             pg.click(".intro-more summary")
             pg.wait_for_timeout(120)
             check("intro_details_open", "설명 보기 클릭 → 펼침 + '접기 ▴' 라벨",
@@ -205,7 +211,7 @@ def main():
             check("chips_scrollable", "칩 줄 가로 스크롤 가능 · 페이지 가로 넘침 0 (390px)",
                   pg.evaluate("getComputedStyle(document.querySelector('#catChips')).overflowX") == "auto"
                   and pg.evaluate("document.documentElement.scrollWidth <= window.innerWidth"))
-            check("default_status", "기본 상태 표시: 도구 29개", status_text(pg) == "도구 29개", status_text(pg))
+            check("default_status", "기본 상태 표시: 도구 30개", status_text(pg) == "도구 30개", status_text(pg))
 
             # ---- mobile first screen ----
             first = pg.evaluate("""() => {
@@ -230,9 +236,9 @@ def main():
                 "호감도", "재회", "자동 분류기", "Etsy 수수료", "SellerStack", "RateLadder", "전세대출 이자",
                 "최저시급", "건강보험료", "취득세", "TubeLedger", "이자줄임표", "증여나침반", "FeeClear",
                 "안심돌봄노트", "FavorTier", "Schwellenlicht", "Nebenblick", "Cuentasol", "한입큐브",
-                "하루숨", "SeoulTap",
+                "하루숨", "SeoulTap", "청년혜택레이더",
             ]
-            assert len(unique_queries) == 29
+            assert len(unique_queries) == 30
             all_ok, bad = True, []
             for i, q in enumerate(unique_queries):
                 pg.fill("#toolSearch", q)
@@ -241,9 +247,9 @@ def main():
                 if got != [hrefs[i]]:
                     all_ok = False
                     bad.append((q, len(got), hrefs[i], got[:3]))
-            check("search_each_card_unique", "29개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)", all_ok, bad[:3])
-            check("search_status_filtered", "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 29개",
-                  status_text(pg) == "조건에 맞는 도구 1개 / 전체 29개", status_text(pg))
+            check("search_each_card_unique", "30개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)", all_ok, bad[:3])
+            check("search_status_filtered", "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 30개",
+                  status_text(pg) == "조건에 맞는 도구 1개 / 전체 30개", status_text(pg))
 
             # ---- brief keywords ----
             def search(q):
@@ -282,20 +288,26 @@ def main():
             check("kw_seoultap", "검색 'SeoulTap' → SeoulTap 1종", len(r) == 1 and "SeoulTap" in r[0], r)
             r = search("기후동행")
             check("kw_climatecard", "검색 '기후동행' → SeoulTap 1종", len(r) == 1 and "SeoulTap" in r[0], r)
+            r = search("청년미래적금")
+            check("kw_youthsavings", "검색 '청년미래적금' → 청년혜택레이더 1종", len(r) == 1 and "청년혜택레이더" in r[0], r)
+            r = search("청년지원금")
+            check("kw_youthbenefit", "검색 '청년지원금' → 청년혜택레이더 1종", len(r) == 1 and "청년혜택레이더" in r[0], r)
+            r = search("청년월세")
+            check("kw_youthrent", "검색 '청년월세' → 청년혜택레이더 1종", len(r) == 1 and "청년혜택레이더" in r[0], r)
 
             # clear button
             check("search_clear_visible", "검색어 입력 시 지우기(✕) 버튼 노출", pg.locator("#searchClear").is_visible())
             pg.click("#searchClear")
             pg.wait_for_timeout(100)
-            check("search_clear_works", "지우기 버튼 → 검색어 비움 · 29개 복귀 · 상태 문구 복귀",
-                  pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 29 and status_text(pg) == "도구 29개")
+            check("search_clear_works", "지우기 버튼 → 검색어 비움 · 30개 복귀 · 상태 문구 복귀",
+                  pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 30 and status_text(pg) == "도구 30개")
 
             # ---- language chips ----
             pg.fill("#toolSearch", "")
             pg.click('#langChips [data-lang="ko"]')
             pg.wait_for_timeout(80)
             ko_titles = visible_titles(pg)
-            check("lang_ko", "한국어 필터: 19종", len(ko_titles) == 19 and status_text(pg) == "조건에 맞는 도구 19개 / 전체 29개", len(ko_titles))
+            check("lang_ko", "한국어 필터: 20종", len(ko_titles) == 20 and status_text(pg) == "조건에 맞는 도구 20개 / 전체 30개", len(ko_titles))
             check("lang_aria", "활성 칩 aria-pressed=true · is-active",
                   pg.locator('#langChips [data-lang="ko"]').get_attribute("aria-pressed") == "true"
                   and pg.locator('#langChips [data-lang="ko"]').get_attribute("class").find("is-active") >= 0
@@ -311,7 +323,7 @@ def main():
             check("lang_dees", "DE·ES 필터: 3종(독일 2 + 스페인 1)", len(dees_hrefs) == 3 and set(dees_hrefs) == {hrefs[23], hrefs[24], hrefs[25]}, len(dees_hrefs))
             pg.click('#langChips [data-lang="all"]')
             pg.wait_for_timeout(80)
-            check("lang_all", "전체 언어 복귀: 29종", len(visible_hrefs(pg)) == 29)
+            check("lang_all", "전체 언어 복귀: 30종", len(visible_hrefs(pg)) == 30)
 
             # ---- category chips ----
             pg.click('#catChips [data-cat="baby"]')
@@ -331,7 +343,7 @@ def main():
             pg.click('#catChips [data-cat="other"]')
             pg.wait_for_timeout(80)
             other_hrefs = visible_hrefs(pg)
-            check("cat_other", "기타: 6종", len(other_hrefs) == 6 and set(other_hrefs) == {hrefs[0], hrefs[7], hrefs[8], hrefs[9], hrefs[17], hrefs[28]}, len(other_hrefs))
+            check("cat_other", "기타: 7종(청년혜택레이더 포함)", len(other_hrefs) == 7 and set(other_hrefs) == {hrefs[0], hrefs[7], hrefs[8], hrefs[9], hrefs[17], hrefs[28], hrefs[29]}, len(other_hrefs))
 
             # combined filter: language + category + search
             pg.click('#catChips [data-cat="baby"]')
@@ -346,11 +358,11 @@ def main():
             pg.wait_for_timeout(80)
             check("combo_empty", "조합(육아·돌봄 + English): 0종 → 빈 결과 안내 + 초기화 버튼",
                   len(visible_hrefs(pg)) == 0 and pg.locator("#emptyState").is_visible()
-                  and status_text(pg) == "조건에 맞는 도구 0개 / 전체 29개", status_text(pg))
+                  and status_text(pg) == "조건에 맞는 도구 0개 / 전체 30개", status_text(pg))
             pg.click("#emptyReset")
             pg.wait_for_timeout(100)
-            check("empty_reset", "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 29종 복귀",
-                  len(visible_hrefs(pg)) == 29 and pg.input_value("#toolSearch") == ""
+            check("empty_reset", "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 30종 복귀",
+                  len(visible_hrefs(pg)) == 30 and pg.input_value("#toolSearch") == ""
                   and pg.locator('#langChips [data-lang="all"]').get_attribute("aria-pressed") == "true"
                   and pg.locator('#catChips [data-cat="all"]').get_attribute("aria-pressed") == "true")
 
@@ -360,7 +372,7 @@ def main():
             check("search_no_result", "없는 검색어 → 빈 결과 안내", pg.locator("#emptyState").is_visible() and len(visible_hrefs(pg)) == 0)
             pg.press("#toolSearch", "Escape")
             pg.wait_for_timeout(80)
-            check("search_escape", "Escape → 검색어 지우고 29종 복귀", pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 29)
+            check("search_escape", "Escape → 검색어 지우고 30종 복귀", pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 30)
 
             # '/' shortcut focuses search
             pg.evaluate("document.activeElement && document.activeElement.blur()")
@@ -390,9 +402,9 @@ def main():
             pg2 = ctx2.new_page()
             tracker.attach(pg2, "desktop")
             pg2.goto(base + "/", wait_until="networkidle")
-            check("desktop_29", "데스크톱: 29개 카드 모두 표시", len(visible_hrefs(pg2)) == 29)
+            check("desktop_30", "데스크톱: 30개 카드 모두 표시", len(visible_hrefs(pg2)) == 30)
             cols = pg2.evaluate("getComputedStyle(document.querySelector('.card-grid')).gridTemplateColumns.split(' ').length")
-            check("desktop_3cols", "데스크톱 3열 그리드 · 29개 = 3열 정렬(10줄)", cols == 3, cols)
+            check("desktop_3cols", "데스크톱 3열 그리드 · 30개 = 3열 정렬(10줄)", cols == 3, cols)
             sw = pg2.evaluate("document.documentElement.scrollWidth"); iw = pg2.evaluate("window.innerWidth")
             check("desktop_no_hscroll", "데스크톱 가로 스크롤 0", sw <= iw, f"{sw}/{iw}")
             # resize to tablet 800 → 2 columns, no hscroll

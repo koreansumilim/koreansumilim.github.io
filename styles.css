@@ -164,6 +164,11 @@
   --transit-ink: #235D91;
   --transit-dot: #E0704A;
 
+  --radar-bg: #E8F8EE;
+  --radar-line: #B5E2C6;
+  --radar-ink: #1C6A4E;
+  --radar-dot: #E3A826;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -661,6 +666,7 @@ input {
 .t-pistachio { --accent-bg: var(--pistachio-bg); --accent-line: var(--pistachio-line); --accent-ink: var(--pistachio-ink); --accent-dot: var(--pistachio-dot); }
 .t-dusk { --accent-bg: var(--dusk-bg); --accent-line: var(--dusk-line); --accent-ink: var(--dusk-ink); --accent-dot: var(--dusk-dot); }
 .t-transit { --accent-bg: var(--transit-bg); --accent-line: var(--transit-line); --accent-ink: var(--transit-ink); --accent-dot: var(--transit-dot); }
+.t-radar { --accent-bg: var(--radar-bg); --accent-line: var(--radar-line); --accent-ink: var(--radar-ink); --accent-dot: var(--radar-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 

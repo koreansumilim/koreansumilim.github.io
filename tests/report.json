@@ -1,25 +1,25 @@
 {
-  "total": 78,
-  "passed": 78,
+  "total": 82,
+  "passed": 82,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "48688"
+      "detail": "50881"
     },
     {
       "id": "sitemap_new",
-      "name": "sitemap.xml에 baby-food-cube-tracker·focus-sleep-timer·seoul-transit-card-calc 추가(lastmod 2026-12-24)",
+      "name": "sitemap.xml에 baby-food-cube-tracker·focus-sleep-timer·seoul-transit-card-calc·youth-benefit-finder 추가(lastmod 2026-12-24)",
       "ok": true,
       "detail": ""
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 30개(루트 + 웹툴 29종)",
+      "name": "sitemap.xml URL 31개(루트 + 웹툴 30종)",
       "ok": true,
-      "detail": "30"
+      "detail": "31"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -29,25 +29,25 @@
     },
     {
       "id": "title",
-      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap 포함 · 27종 문자열 제거",
+      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더 포함 · 27/29종 문자열 제거",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_desc_29",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 29종",
+      "id": "meta_desc_30",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + 30종",
       "ok": true,
-      "detail": "요금을 비교하고 큰 글씨 한국어 회화 카드를 띄우는 영문 서울 교통 웹툴 SeoulTap까지 — 무료로 바로 쓰는 계산기·AI 웹툴 29종을 한곳에서 모았습니다."
+      "detail": "통 웹툴 SeoulTap, 2027년 청년지원금 9종을 1분 만에 진단하는 청년혜택레이더까지 — 무료로 바로 쓰는 계산기·AI 웹툴 30종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
-      "name": "keywords: 이유식 큐브·3일 알레르기 테스트·한입큐브·하루숨·백색소음·SeoulTap·기후동행카드",
+      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년지원금·청년미래적금·청년혜택레이더",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_og_29",
-      "name": "og:description 29종 + 한입큐브 + 하루숨·SeoulTap",
+      "id": "meta_og_30",
+      "name": "og:description 30종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더",
       "ok": true,
       "detail": ""
     },
@@ -71,25 +71,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 29개 + 한입큐브·하루숨·SeoulTap URL 포함",
+      "name": "JSON-LD hasPart 30개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더 URL 포함",
       "ok": true,
-      "detail": "29"
+      "detail": "30"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 29종 + 한입큐브·하루숨·SeoulTap",
+      "name": "JSON-LD 설명 30종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 29개",
+      "name": "도구 카드 30개",
       "ok": true,
-      "detail": "29"
+      "detail": "30"
     },
     {
       "id": "card_href_unique",
-      "name": "29개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "30개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -106,20 +106,26 @@
       "detail": ""
     },
     {
+      "id": "card_new_30th",
+      "name": "30번째=청년혜택레이더(youth-benefit-finder · t-radar · ko · other)",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "id": "card_data_attrs",
-      "name": "29개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "30개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 29개 모두 표시",
+      "name": "아이콘·제목 30개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(29종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(30종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -131,7 +137,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 29개 도구 설명(이유식·한입큐브·하루숨·SeoulTap 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 30개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -173,9 +179,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 29개",
+      "name": "기본 상태 표시: 도구 30개",
       "ok": true,
-      "detail": "도구 29개"
+      "detail": "도구 30개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -191,15 +197,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "29개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "30개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 29개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 30개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 29개"
+      "detail": "조건에 맞는 도구 1개 / 전체 30개"
     },
     {
       "id": "kw_choecho",
@@ -286,6 +292,24 @@
       "detail": "['SeoulTap — T-money vs Climate Card Pass Calculator']"
     },
     {
+      "id": "kw_youthsavings",
+      "name": "검색 '청년미래적금' → 청년혜택레이더 1종",
+      "ok": true,
+      "detail": "['청년혜택레이더 — 2027 청년지원금 1분 자가진단']"
+    },
+    {
+      "id": "kw_youthbenefit",
+      "name": "검색 '청년지원금' → 청년혜택레이더 1종",
+      "ok": true,
+      "detail": "['청년혜택레이더 — 2027 청년지원금 1분 자가진단']"
+    },
+    {
+      "id": "kw_youthrent",
+      "name": "검색 '청년월세' → 청년혜택레이더 1종",
+      "ok": true,
+      "detail": "['청년혜택레이더 — 2027 청년지원금 1분 자가진단']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -293,15 +317,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 29개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 30개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 19종",
+      "name": "한국어 필터: 20종",
       "ok": true,
-      "detail": "19"
+      "detail": "20"
     },
     {
       "id": "lang_aria",
@@ -323,7 +347,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 29종",
+      "name": "전체 언어 복귀: 30종",
       "ok": true,
       "detail": ""
     },
@@ -353,9 +377,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 6종",
+      "name": "기타: 7종(청년혜택레이더 포함)",
       "ok": true,
-      "detail": "6"
+      "detail": "7"
     },
     {
       "id": "combo_baby_ko",
@@ -373,11 +397,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + English): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 29개"
+      "detail": "조건에 맞는 도구 0개 / 전체 30개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 29종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 30종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -389,7 +413,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 29종 복귀",
+      "name": "Escape → 검색어 지우고 30종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -418,14 +442,14 @@
       "detail": "{'w': 366, 'h': 204}"
     },
     {
-      "id": "desktop_29",
-      "name": "데스크톱: 29개 카드 모두 표시",
+      "id": "desktop_30",
+      "name": "데스크톱: 30개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 29개 = 3열 정렬(10줄)",
+      "name": "데스크톱 3열 그리드 · 30개 = 3열 정렬(10줄)",
       "ok": true,
       "detail": "3"
     },
@@ -519,5 +543,5 @@
     },
     "request_count": 6
   },
-  "generated_at": "2026-12-24T01:06:53.846081+09:00"
+  "generated_at": "2026-12-24T01:57:00.279549+09:00"
 }
