@@ -124,6 +124,11 @@
   --linen-ink: #7A4A32;
   --linen-dot: #C8654A;
 
+  --apricot-bg: #FCEDE1;
+  --apricot-line: #F2CDB0;
+  --apricot-ink: #8A4A22;
+  --apricot-dot: #D9834B;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -543,6 +548,7 @@ a {
 .t-jade { --accent-bg: var(--jade-bg); --accent-line: var(--jade-line); --accent-ink: var(--jade-ink); --accent-dot: var(--jade-dot); }
 .t-honey { --accent-bg: var(--honey-bg); --accent-line: var(--honey-line); --accent-ink: var(--honey-ink); --accent-dot: var(--honey-dot); }
 .t-linen { --accent-bg: var(--linen-bg); --accent-line: var(--linen-line); --accent-ink: var(--linen-ink); --accent-dot: var(--linen-dot); }
+.t-apricot { --accent-bg: var(--apricot-bg); --accent-line: var(--apricot-line); --accent-ink: var(--apricot-ink); --accent-dot: var(--apricot-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
