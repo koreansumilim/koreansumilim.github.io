@@ -174,6 +174,16 @@
   --shelf-ink: #3A5E50;
   --shelf-dot: #9C8CD1;
 
+  --ledger-bg: #FBF2DA;
+  --ledger-line: #E6D2A4;
+  --ledger-ink: #6B5212;
+  --ledger-dot: #A9862B;
+
+  --compass-bg: #EAF4FB;
+  --compass-line: #BFDDF2;
+  --compass-ink: #235B87;
+  --compass-dot: #D9774A;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -673,6 +683,8 @@ input {
 .t-transit { --accent-bg: var(--transit-bg); --accent-line: var(--transit-line); --accent-ink: var(--transit-ink); --accent-dot: var(--transit-dot); }
 .t-radar { --accent-bg: var(--radar-bg); --accent-line: var(--radar-line); --accent-ink: var(--radar-ink); --accent-dot: var(--radar-dot); }
 .t-shelf { --accent-bg: var(--shelf-bg); --accent-line: var(--shelf-line); --accent-ink: var(--shelf-ink); --accent-dot: var(--shelf-dot); }
+.t-ledger { --accent-bg: var(--ledger-bg); --accent-line: var(--ledger-line); --accent-ink: var(--ledger-ink); --accent-dot: var(--ledger-dot); }
+.t-compass { --accent-bg: var(--compass-bg); --accent-line: var(--compass-line); --accent-ink: var(--compass-ink); --accent-dot: var(--compass-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
