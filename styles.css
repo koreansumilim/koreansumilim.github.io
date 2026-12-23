@@ -154,6 +154,16 @@
   --pistachio-ink: #4E6B2A;
   --pistachio-dot: #8BAD4F;
 
+  --dusk-bg: #F1EDFB;
+  --dusk-line: #D6CBEF;
+  --dusk-ink: #4B3A86;
+  --dusk-dot: #7B63D9;
+
+  --transit-bg: #EAF6FF;
+  --transit-line: #C4DEF5;
+  --transit-ink: #235D91;
+  --transit-dot: #E0704A;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -649,6 +659,8 @@ input {
 .t-terra { --accent-bg: var(--terra-bg); --accent-line: var(--terra-line); --accent-ink: var(--terra-ink); --accent-dot: var(--terra-dot); }
 .t-sol { --accent-bg: var(--sol-bg); --accent-line: var(--sol-line); --accent-ink: var(--sol-ink); --accent-dot: var(--sol-dot); }
 .t-pistachio { --accent-bg: var(--pistachio-bg); --accent-line: var(--pistachio-line); --accent-ink: var(--pistachio-ink); --accent-dot: var(--pistachio-dot); }
+.t-dusk { --accent-bg: var(--dusk-bg); --accent-line: var(--dusk-line); --accent-ink: var(--dusk-ink); --accent-dot: var(--dusk-dot); }
+.t-transit { --accent-bg: var(--transit-bg); --accent-line: var(--transit-line); --accent-ink: var(--transit-ink); --accent-dot: var(--transit-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 

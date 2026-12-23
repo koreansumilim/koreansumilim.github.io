@@ -1,25 +1,25 @@
 {
-  "total": 72,
-  "passed": 72,
+  "total": 78,
+  "passed": 78,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "44220"
+      "detail": "48688"
     },
     {
       "id": "sitemap_new",
-      "name": "sitemap.xml에 baby-food-cube-tracker 추가(lastmod 2026-12-24)",
+      "name": "sitemap.xml에 baby-food-cube-tracker·focus-sleep-timer·seoul-transit-card-calc 추가(lastmod 2026-12-24)",
       "ok": true,
       "detail": ""
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 28개(루트 + 웹툴 27종)",
+      "name": "sitemap.xml URL 30개(루트 + 웹툴 29종)",
       "ok": true,
-      "detail": "28"
+      "detail": "30"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -29,25 +29,25 @@
     },
     {
       "id": "title",
-      "name": "title: 이유식 큐브·한입큐브 포함 · 26종 문자열 제거",
+      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap 포함 · 27종 문자열 제거",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_desc_27",
-      "name": "description: 이유식/한입큐브 + 27종",
+      "id": "meta_desc_29",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 29종",
       "ok": true,
-      "detail": "entasol, 이유식 냉동 재료·큐브를 선입선출 D-day 신호등으로 정리하는 한입큐브까지 — 무료로 바로 쓰는 계산기·AI 웹툴 27종을 한곳에서 모았습니다."
+      "detail": "요금을 비교하고 큰 글씨 한국어 회화 카드를 띄우는 영문 서울 교통 웹툴 SeoulTap까지 — 무료로 바로 쓰는 계산기·AI 웹툴 29종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
-      "name": "keywords: 이유식 큐브·3일 알레르기 테스트·한입큐브",
+      "name": "keywords: 이유식 큐브·3일 알레르기 테스트·한입큐브·하루숨·백색소음·SeoulTap·기후동행카드",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_og_27",
-      "name": "og:description 27종 + 한입큐브",
+      "id": "meta_og_29",
+      "name": "og:description 29종 + 한입큐브 + 하루숨·SeoulTap",
       "ok": true,
       "detail": ""
     },
@@ -71,25 +71,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 27개 + 한입큐브 URL 포함",
+      "name": "JSON-LD hasPart 29개 + 한입큐브·하루숨·SeoulTap URL 포함",
       "ok": true,
-      "detail": "27"
+      "detail": "29"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 27종 + 한입큐브",
+      "name": "JSON-LD 설명 29종 + 한입큐브·하루숨·SeoulTap",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 27개",
+      "name": "도구 카드 29개",
       "ok": true,
-      "detail": "27"
+      "detail": "29"
     },
     {
       "id": "card_href_unique",
-      "name": "27개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "29개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -100,20 +100,26 @@
       "detail": ""
     },
     {
+      "id": "card_new_29th",
+      "name": "28번째=하루숨(focus-sleep-timer · t-dusk · ko · baby) · 29번째=SeoulTap(seoul-transit-card-calc · t-transit · en · other)",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "id": "card_data_attrs",
-      "name": "27개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "29개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 27개 모두 표시",
+      "name": "아이콘·제목 29개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(27종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(29종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -125,7 +131,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 27개 도구 설명(이유식·한입큐브 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 29개 도구 설명(이유식·한입큐브·하루숨·SeoulTap 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -167,9 +173,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 27개",
+      "name": "기본 상태 표시: 도구 29개",
       "ok": true,
-      "detail": "도구 27개"
+      "detail": "도구 29개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -185,15 +191,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "27개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "29개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 27개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 29개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 27개"
+      "detail": "조건에 맞는 도구 1개 / 전체 29개"
     },
     {
       "id": "kw_choecho",
@@ -205,7 +211,7 @@
       "id": "kw_yukah",
       "name": "검색 '육아' → 육아·출산 지원금 + 한입큐브 (+안심돌봄노트)",
       "ok": true,
-      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계']"
     },
     {
       "id": "kw_yeonmal",
@@ -223,7 +229,7 @@
       "id": "kw_dolbom",
       "name": "검색 '돌봄' → 안심돌봄노트 포함",
       "ok": true,
-      "detail": "['2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+      "detail": "['2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계']"
     },
     {
       "id": "kw_germany",
@@ -250,6 +256,36 @@
       "detail": "4"
     },
     {
+      "id": "kw_harusum",
+      "name": "검색 '하루숨' → 하루숨 1종",
+      "ok": true,
+      "detail": "['하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계']"
+    },
+    {
+      "id": "kw_whitenoise",
+      "name": "검색 '백색소음' → 하루숨 1종",
+      "ok": true,
+      "detail": "['하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계']"
+    },
+    {
+      "id": "kw_flipclock",
+      "name": "검색 '플립' → 하루숨 1종",
+      "ok": true,
+      "detail": "['하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계']"
+    },
+    {
+      "id": "kw_seoultap",
+      "name": "검색 'SeoulTap' → SeoulTap 1종",
+      "ok": true,
+      "detail": "['SeoulTap — T-money vs Climate Card Pass Calculator']"
+    },
+    {
+      "id": "kw_climatecard",
+      "name": "검색 '기후동행' → SeoulTap 1종",
+      "ok": true,
+      "detail": "['SeoulTap — T-money vs Climate Card Pass Calculator']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -257,15 +293,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 27개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 29개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 18종",
+      "name": "한국어 필터: 19종",
       "ok": true,
-      "detail": "18"
+      "detail": "19"
     },
     {
       "id": "lang_aria",
@@ -275,9 +311,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 6종(11·12·13·18·21·23)",
+      "name": "English 필터: 7종(11·12·13·18·21·23·29)",
       "ok": true,
-      "detail": "6"
+      "detail": "7"
     },
     {
       "id": "lang_dees",
@@ -287,15 +323,15 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 27종",
+      "name": "전체 언어 복귀: 29종",
       "ok": true,
       "detail": ""
     },
     {
       "id": "cat_baby",
-      "name": "육아·돌봄: 3종(육아지원금·안심돌봄노트·한입큐브)",
+      "name": "육아·돌봄: 4종(육아지원금·안심돌봄노트·한입큐브·하루숨)",
       "ok": true,
-      "detail": "3"
+      "detail": "4"
     },
     {
       "id": "cat_tax",
@@ -317,15 +353,15 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 5종",
+      "name": "기타: 6종",
       "ok": true,
-      "detail": "5"
+      "detail": "6"
     },
     {
       "id": "combo_baby_ko",
-      "name": "조합(육아·돌봄 + 한국어): 3종",
+      "name": "조합(육아·돌봄 + 한국어): 4종",
       "ok": true,
-      "detail": "3"
+      "detail": "4"
     },
     {
       "id": "combo_search_chip",
@@ -337,11 +373,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + English): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 27개"
+      "detail": "조건에 맞는 도구 0개 / 전체 29개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 27종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 29종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -353,7 +389,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 27종 복귀",
+      "name": "Escape → 검색어 지우고 29종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -382,14 +418,14 @@
       "detail": "{'w': 366, 'h': 204}"
     },
     {
-      "id": "desktop_27",
-      "name": "데스크톱: 27개 카드 모두 표시",
+      "id": "desktop_29",
+      "name": "데스크톱: 29개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 27개 = 9줄 정렬",
+      "name": "데스크톱 3열 그리드 · 29개 = 3열 정렬(10줄)",
       "ok": true,
       "detail": "3"
     },
@@ -483,5 +519,5 @@
     },
     "request_count": 6
   },
-  "generated_at": "2026-12-24T00:49:06.798409+09:00"
+  "generated_at": "2026-12-24T01:06:53.846081+09:00"
 }

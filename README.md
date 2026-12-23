@@ -4,15 +4,15 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 27종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`) 추가.
-- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio` 팔레트 추가.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 29종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`) 추가.
+- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit` 팔레트 추가.
 - `app.js` — 실시간 검색(이름+설명+태그+별칭, 다중 키워드 AND, 대소문자·공백 무시) + 언어/카테고리 칩 조합 필터 + 결과 개수·빈 결과 초기화. `/` 단축키로 검색창 포커스, Esc로 검색어 지우기. 외부 요청 없음.
-- `tests/verify_portal.py` — 로컬 Playwright 검증(27개 카드 전수 검색·필터, 첫 화면 배치, 반응형) → `tests/report.json`.
+- `tests/verify_portal.py` — 로컬 Playwright 검증(29개 카드 전수 검색·필터, 첫 화면 배치, 반응형) → `tests/report.json`.
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 27종 URL(총 28 URL · lastmod 2026-12-24).
+- `sitemap.xml` — 루트 + 하위 웹툴 29종 URL(총 30 URL · lastmod 2026-12-24).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (27종)
+## 연결된 웹툴 (29종)
 
 | 도구 | URL |
 | --- | --- |
@@ -43,6 +43,8 @@
 | Nebenblick — Nebenkostenabrechnung-Rechner (Deutsch) | https://koreansumilim.github.io/nebenkosten-rechner/ |
 | Cuentasol — Calculadora de IVA e IRPF Autónomo (Español) | https://koreansumilim.github.io/iva-irpf-autonomo-calc/ |
 | 한입큐브 — 이유식 냉동 재료·큐브 기록 시스템 | https://koreansumilim.github.io/baby-food-cube-tracker/ |
+| 하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계 | https://koreansumilim.github.io/focus-sleep-timer/ |
+| SeoulTap — T-money vs Climate Card Pass Calculator + Show This (English) | https://koreansumilim.github.io/seoul-transit-card-calc/ |
 
 ## 검증 태그
 
