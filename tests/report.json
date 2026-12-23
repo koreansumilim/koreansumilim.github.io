@@ -1,0 +1,487 @@
+{
+  "total": 72,
+  "passed": 72,
+  "failed": 0,
+  "results": [
+    {
+      "id": "http_index",
+      "name": "로컬 index.html HTTP 200",
+      "ok": true,
+      "detail": "44220"
+    },
+    {
+      "id": "sitemap_new",
+      "name": "sitemap.xml에 baby-food-cube-tracker 추가(lastmod 2026-12-24)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 28개(루트 + 웹툴 27종)",
+      "ok": true,
+      "detail": "28"
+    },
+    {
+      "id": "sitemap_root_lastmod",
+      "name": "루트 lastmod 2026-12-24",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "title",
+      "name": "title: 이유식 큐브·한입큐브 포함 · 26종 문자열 제거",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_desc_27",
+      "name": "description: 이유식/한입큐브 + 27종",
+      "ok": true,
+      "detail": "entasol, 이유식 냉동 재료·큐브를 선입선출 D-day 신호등으로 정리하는 한입큐브까지 — 무료로 바로 쓰는 계산기·AI 웹툴 27종을 한곳에서 모았습니다."
+    },
+    {
+      "id": "meta_keywords_new",
+      "name": "keywords: 이유식 큐브·3일 알레르기 테스트·한입큐브",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_og_27",
+      "name": "og:description 27종 + 한입큐브",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_canonical",
+      "name": "canonical = 루트",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_verification",
+      "name": "네이버·구글 확인 메타 유지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_robots",
+      "name": "robots index,follow · lang=ko",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld_haspart",
+      "name": "JSON-LD hasPart 27개 + 한입큐브 URL 포함",
+      "ok": true,
+      "detail": "27"
+    },
+    {
+      "id": "jsonld_desc",
+      "name": "JSON-LD 설명 27종 + 한입큐브",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "card_count",
+      "name": "도구 카드 27개",
+      "ok": true,
+      "detail": "27"
+    },
+    {
+      "id": "card_href_unique",
+      "name": "27개 카드 href 중복 없음 · 모두 절대 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "card_new_27th",
+      "name": "27번째 카드 = 한입큐브(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "card_data_attrs",
+      "name": "27개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "card_icon_href",
+      "name": "아이콘·제목 27개 모두 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "intro_compact",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(27종)만 기본 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "intro_details_closed",
+      "name": "긴 도구 나열 문단은 <details> 기본 접힘 · '설명 보기 ▾' 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "intro_desc_full",
+      "name": "접힌 문단에 27개 도구 설명(이유식·한입큐브 포함) 유지 — SEO 텍스트 보존",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "intro_details_open",
+      "name": "설명 보기 클릭 → 펼침 + '접기 ▴' 라벨",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "intro_details_reclose",
+      "name": "다시 클릭 → 접힘",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "search_present",
+      "name": "실시간 검색창: label 연결 · placeholder 예시 · aria",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "lang_chips",
+      "name": "언어 필터 칩: 전체 / 한국어 / English / DE·ES",
+      "ok": true,
+      "detail": "['전체', '한국어', 'English', 'DE·ES']"
+    },
+    {
+      "id": "cat_chips",
+      "name": "카테고리 필터 칩: 전체 분야 / 육아·돌봄 / 세금·급여 / 주거·대출 / 셀러 / 기타",
+      "ok": true,
+      "detail": "['전체 분야', '육아·돌봄', '세금·급여', '주거·대출', '셀러', '기타']"
+    },
+    {
+      "id": "chips_scrollable",
+      "name": "칩 줄 가로 스크롤 가능 · 페이지 가로 넘침 0 (390px)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "default_status",
+      "name": "기본 상태 표시: 도구 27개",
+      "ok": true,
+      "detail": "도구 27개"
+    },
+    {
+      "id": "mobile_search_above_fold",
+      "name": "모바일 첫 화면(390×844)에 검색창·언어/카테고리 칩 모두 노출",
+      "ok": true,
+      "detail": "{'top': 158, 'bottom': 204}"
+    },
+    {
+      "id": "mobile_cards_above_fold",
+      "name": "모바일 첫 화면에 도구 카드 2개 이상 전체 + 3번째 카드 일부 노출(2~4개)",
+      "ok": true,
+      "detail": "{'full': 2, 'partial': 3, 'cards': [{'name': 'AI 부수익 루트 1분 진단', 'top': 342, 'bottom': 547}, {'name': '2027 육아·출산 지원금 계', 'top': 559, 'bottom': 763}, {'name': '2027 연말정산 계산기', 'top': 775, 'bottom': 979}, {'name': '2027 실업급여·퇴직금 계산', 'top': 991, 'bottom': 1195}]}"
+    },
+    {
+      "id": "search_each_card_unique",
+      "name": "27개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "search_status_filtered",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 27개",
+      "ok": true,
+      "detail": "조건에 맞는 도구 1개 / 전체 27개"
+    },
+    {
+      "id": "kw_choecho",
+      "name": "검색 '최저' → 최저시급 계산기 포함(최저임금 언급 실업급여도 매칭)",
+      "ok": true,
+      "detail": "['2027 실업급여·퇴직금 계산기', '2027 최저시급·주휴수당·4대보험 실수령액 계산기']"
+    },
+    {
+      "id": "kw_yukah",
+      "name": "검색 '육아' → 육아·출산 지원금 + 한입큐브 (+안심돌봄노트)",
+      "ok": true,
+      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+    },
+    {
+      "id": "kw_yeonmal",
+      "name": "검색 '연말정산' → 연말정산 계산기",
+      "ok": true,
+      "detail": "['2027 연말정산 계산기']"
+    },
+    {
+      "id": "kw_etsy",
+      "name": "검색 'Etsy' → ListCraft AI·Etsy 수수료 계산기·SellerStack·FavorTier 4종",
+      "ok": true,
+      "detail": "['ListCraft AI', 'Etsy 수수료·마진 & 목표가 역산 계산기', 'SellerStack Lab — 해외 셀러 AI·SaaS 비교 포털', 'FavorTier — Event Favor Tiered Pricing Calculator']"
+    },
+    {
+      "id": "kw_dolbom",
+      "name": "검색 '돌봄' → 안심돌봄노트 포함",
+      "ok": true,
+      "detail": "['2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+    },
+    {
+      "id": "kw_germany",
+      "name": "검색 '독일' → Schwellenlicht·Nebenblick 2종",
+      "ok": true,
+      "detail": "['Schwellenlicht — Kleinunternehmer-Ampel (§ 19 UStG)', 'Nebenblick — Nebenkostenabrechnung-Rechner']"
+    },
+    {
+      "id": "kw_babyfood",
+      "name": "검색 '이유식' → 한입큐브 1종",
+      "ok": true,
+      "detail": "['한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+    },
+    {
+      "id": "kw_multiword",
+      "name": "다중 키워드 '3일 알레르기' → 한입큐브",
+      "ok": true,
+      "detail": "['한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+    },
+    {
+      "id": "kw_case_space",
+      "name": "대소문자·앞뒤 공백 무시(Etsy)",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "id": "search_clear_visible",
+      "name": "검색어 입력 시 지우기(✕) 버튼 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "search_clear_works",
+      "name": "지우기 버튼 → 검색어 비움 · 27개 복귀 · 상태 문구 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "lang_ko",
+      "name": "한국어 필터: 18종",
+      "ok": true,
+      "detail": "18"
+    },
+    {
+      "id": "lang_aria",
+      "name": "활성 칩 aria-pressed=true · is-active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "lang_en",
+      "name": "English 필터: 6종(11·12·13·18·21·23)",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "id": "lang_dees",
+      "name": "DE·ES 필터: 3종(독일 2 + 스페인 1)",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "lang_all",
+      "name": "전체 언어 복귀: 27종",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "cat_baby",
+      "name": "육아·돌봄: 3종(육아지원금·안심돌봄노트·한입큐브)",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "cat_tax",
+      "name": "세금·급여: 8종",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "id": "cat_housing",
+      "name": "주거·대출: 5종",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "cat_seller",
+      "name": "셀러: 6종",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "id": "cat_other",
+      "name": "기타: 5종",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "combo_baby_ko",
+      "name": "조합(육아·돌봄 + 한국어): 3종",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "combo_search_chip",
+      "name": "조합 + 검색 '큐브': 한입큐브 1종",
+      "ok": true,
+      "detail": "['한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+    },
+    {
+      "id": "combo_empty",
+      "name": "조합(육아·돌봄 + English): 0종 → 빈 결과 안내 + 초기화 버튼",
+      "ok": true,
+      "detail": "조건에 맞는 도구 0개 / 전체 27개"
+    },
+    {
+      "id": "empty_reset",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 27종 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "search_no_result",
+      "name": "없는 검색어 → 빈 결과 안내",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "search_escape",
+      "name": "Escape → 검색어 지우고 27종 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slash_focus",
+      "name": "'/' 단축키 → 검색창 포커스",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "enter_focus_first",
+      "name": "Enter → 첫 결과 카드로 포커스 이동",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "mobile_no_hscroll",
+      "name": "모바일(390px) 가로 스크롤 0",
+      "ok": true,
+      "detail": "390/390"
+    },
+    {
+      "id": "mobile_card_compact",
+      "name": "모바일 카드 세로형 컴팩트(높이 ≤ 230 · 첫 카드 폭 = 화면 폭 - 여백)",
+      "ok": true,
+      "detail": "{'w': 366, 'h': 204}"
+    },
+    {
+      "id": "desktop_27",
+      "name": "데스크톱: 27개 카드 모두 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "desktop_3cols",
+      "name": "데스크톱 3열 그리드 · 27개 = 9줄 정렬",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "desktop_no_hscroll",
+      "name": "데스크톱 가로 스크롤 0",
+      "ok": true,
+      "detail": "1280/1280"
+    },
+    {
+      "id": "tablet_2cols",
+      "name": "태블릿(800px) 2열 · 가로 스크롤 0",
+      "ok": true,
+      "detail": "(2, 800, 800)"
+    },
+    {
+      "id": "desktop_search",
+      "name": "데스크톱 검색 '이유식' → 한입큐브 1종",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "console_errors",
+      "name": "콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "page_errors",
+      "name": "페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "failed_requests",
+      "name": "리소스 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "external_requests",
+      "name": "외부 요청 0건",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "metrics": {
+    "mobile_first_screen": {
+      "vh": 844,
+      "header": {
+        "top": 0,
+        "bottom": 50
+      },
+      "search": {
+        "top": 158,
+        "bottom": 204
+      },
+      "lang": {
+        "top": 210,
+        "bottom": 249
+      },
+      "cat": {
+        "top": 255,
+        "bottom": 294
+      },
+      "fullCards": 2,
+      "partialCards": 3,
+      "firstCardTop": 342,
+      "cards": [
+        {
+          "name": "AI 부수익 루트 1분 진단",
+          "top": 342,
+          "bottom": 547
+        },
+        {
+          "name": "2027 육아·출산 지원금 계",
+          "top": 559,
+          "bottom": 763
+        },
+        {
+          "name": "2027 연말정산 계산기",
+          "top": 775,
+          "bottom": 979
+        },
+        {
+          "name": "2027 실업급여·퇴직금 계산",
+          "top": 991,
+          "bottom": 1195
+        }
+      ]
+    },
+    "request_count": 6
+  },
+  "generated_at": "2026-12-24T00:49:06.798409+09:00"
+}
