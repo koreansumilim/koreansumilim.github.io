@@ -4,13 +4,13 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 24종 카드 링크. 2026-12-23 `t-orchid`·`t-mist` 팔레트 추가.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 26종 카드 링크. 2026-12-23 `t-orchid`·`t-mist`·`t-terra`·`t-sol` 팔레트 추가.
 - `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 대응). 2026-12-23 `t-jade`·`t-honey`·`t-linen`·`t-apricot` 팔레트 추가.
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 24종 URL(총 25 URL · lastmod 2026-12-23).
+- `sitemap.xml` — 루트 + 하위 웹툴 26종 URL(총 27 URL · lastmod 2026-12-23).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (24종)
+## 연결된 웹툴 (26종)
 
 | 도구 | URL |
 | --- | --- |
@@ -38,6 +38,8 @@
 | 안심돌봄노트 — 부모님 돌봄·병원 기록 정리기 | https://koreansumilim.github.io/parent-care-log/ |
 | FavorTier — Event Favor Tiered Pricing Calculator (English) | https://koreansumilim.github.io/event-favor-pricing-calc/ |
 | Schwellenlicht — Kleinunternehmer-Ampel-Rechner § 19 UStG (Deutsch) | https://koreansumilim.github.io/kleinunternehmer-rechner/ |
+| Nebenblick — Nebenkostenabrechnung-Rechner (Deutsch) | https://koreansumilim.github.io/nebenkosten-rechner/ |
+| Cuentasol — Calculadora de IVA e IRPF Autónomo (Español) | https://koreansumilim.github.io/iva-irpf-autonomo-calc/ |
 
 ## 검증 태그
 

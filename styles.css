@@ -139,6 +139,16 @@
   --mist-ink: #255A49;
   --mist-dot: #3D8A70;
 
+  --terra-bg: #FBEDE3;
+  --terra-line: #F0CDBA;
+  --terra-ink: #9C4523;
+  --terra-dot: #D9774F;
+
+  --sol-bg: #FFF6CF;
+  --sol-line: #F1DFA0;
+  --sol-ink: #7A5A0A;
+  --sol-dot: #E8B338;
+
   --shadow-card: 0 18px 38px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 24px 46px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -561,6 +571,8 @@ a {
 .t-apricot { --accent-bg: var(--apricot-bg); --accent-line: var(--apricot-line); --accent-ink: var(--apricot-ink); --accent-dot: var(--apricot-dot); }
 .t-orchid { --accent-bg: var(--orchid-bg); --accent-line: var(--orchid-line); --accent-ink: var(--orchid-ink); --accent-dot: var(--orchid-dot); }
 .t-mist { --accent-bg: var(--mist-bg); --accent-line: var(--mist-line); --accent-ink: var(--mist-ink); --accent-dot: var(--mist-dot); }
+.t-terra { --accent-bg: var(--terra-bg); --accent-line: var(--terra-line); --accent-ink: var(--terra-ink); --accent-dot: var(--terra-dot); }
+.t-sol { --accent-bg: var(--sol-bg); --accent-line: var(--sol-line); --accent-ink: var(--sol-ink); --accent-dot: var(--sol-dot); }
 
 /* ----------------------------- Guide ------------------------------ */
 
