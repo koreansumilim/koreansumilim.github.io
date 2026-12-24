@@ -1,25 +1,25 @@
 {
-  "total": 103,
-  "passed": 103,
+  "total": 108,
+  "passed": 108,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "59687"
+      "detail": "61409"
     },
     {
       "id": "sitemap_new",
-      "name": "sitemap.xml에 baby-food-cube-tracker·baby-food-cube-tracker-en·focus-sleep-timer·seoul-transit-card-calc·youth-benefit-finder·mortgage-payoff-calc·pension-savings-calc 추가(lastmod 2026-12-24)",
+      "name": "sitemap.xml에 baby-food-cube-tracker·baby-food-cube-tracker-en·focus-sleep-timer·seoul-transit-card-calc·youth-benefit-finder·mortgage-payoff-calc·pension-savings-calc·saju-2027 추가(lastmod 2026-12-24)",
       "ok": true,
       "detail": ""
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 34개(루트 + 웹툴 33종)",
+      "name": "sitemap.xml URL 35개(루트 + 웹툴 34종)",
       "ok": true,
-      "detail": "34"
+      "detail": "35"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -29,25 +29,25 @@
     },
     {
       "id": "title",
-      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반 포함 · 27/29/30/31/32종 문자열 제거",
+      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록(2027 사주) 포함 · 종전 종수 문자열 제거",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_desc_33",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 33종",
+      "id": "meta_desc_34",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 34종",
       "ok": true,
-      "detail": "te, 2027 연금저축·IRP 세액공제와 은퇴 적립액·연금 수령 세금 계산기 연금나침반까지 — 무료로 바로 쓰는 계산기·AI 웹툴 33종을 한곳에서 모았습니다."
+      "detail": "·연금 수령 세금 계산기 연금나침반, 2027 정미년(丁未年) 무료 사주·신년운세 정미록까지 — 무료로 바로 쓰는 계산기·AI 웹툴 34종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
-      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf + mortgage payoff·연금저축 세액공제·연금나침반",
+      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf + mortgage payoff·연금저축 세액공제·연금나침반 + 2027 사주·정미록",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_og_33",
-      "name": "og:description 33종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반",
+      "id": "meta_og_34",
+      "name": "og:description 34종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록",
       "ok": true,
       "detail": ""
     },
@@ -71,25 +71,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 33개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반 URL 포함",
+      "name": "JSON-LD hasPart 34개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록 URL 포함",
       "ok": true,
-      "detail": "33"
+      "detail": "34"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 33종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반",
+      "name": "JSON-LD 설명 34종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 33개",
+      "name": "도구 카드 34개",
       "ok": true,
-      "detail": "33"
+      "detail": "34"
     },
     {
       "id": "card_href_unique",
-      "name": "33개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "34개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -124,20 +124,26 @@
       "detail": "('https://koreansumilim.github.io/mortgage-payoff-calc/', 'https://koreansumilim.github.io/pension-savings-calc/')"
     },
     {
+      "id": "card_new_34th",
+      "name": "34번째=정미록(saju-2027 · t-saju · ko · other)",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/saju-2027/"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "33개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "34개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 33개 모두 표시",
+      "name": "아이콘·제목 34개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(33종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(34종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -149,7 +155,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 33개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 34개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -191,9 +197,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 33개",
+      "name": "기본 상태 표시: 도구 34개",
       "ok": true,
-      "detail": "도구 33개"
+      "detail": "도구 34개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -209,15 +215,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "33개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "34개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 33개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 34개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 33개"
+      "detail": "조건에 맞는 도구 1개 / 전체 34개"
     },
     {
       "id": "kw_choecho",
@@ -382,6 +388,30 @@
       "detail": "['PayoffNote — Mortgage Payoff & Extra Payment Calculator']"
     },
     {
+      "id": "kw_saju_brand",
+      "name": "검색 '정미록' → 정미록 1종",
+      "ok": true,
+      "detail": "['정미록 — 2027 정미년 무료 사주·신년운세']"
+    },
+    {
+      "id": "kw_saju",
+      "name": "검색 '사주' → 정미록 1종",
+      "ok": true,
+      "detail": "['정미록 — 2027 정미년 무료 사주·신년운세']"
+    },
+    {
+      "id": "kw_newyear",
+      "name": "검색 '신년운세' → 정미록 1종",
+      "ok": true,
+      "detail": "['정미록 — 2027 정미년 무료 사주·신년운세']"
+    },
+    {
+      "id": "kw_manseoryeok",
+      "name": "검색 '만세력' → 정미록 1종",
+      "ok": true,
+      "detail": "['정미록 — 2027 정미년 무료 사주·신년운세']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -389,15 +419,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 33개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 34개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 21종",
+      "name": "한국어 필터: 22종",
       "ok": true,
-      "detail": "21"
+      "detail": "22"
     },
     {
       "id": "lang_aria",
@@ -419,7 +449,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 33종",
+      "name": "전체 언어 복귀: 34종",
       "ok": true,
       "detail": ""
     },
@@ -449,9 +479,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 7종(청년혜택레이더 포함)",
+      "name": "기타: 8종(청년혜택레이더·정미록 포함)",
       "ok": true,
-      "detail": "7"
+      "detail": "8"
     },
     {
       "id": "combo_baby_ko",
@@ -475,11 +505,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 33개"
+      "detail": "조건에 맞는 도구 0개 / 전체 34개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 33종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 34종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -491,7 +521,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 33종 복귀",
+      "name": "Escape → 검색어 지우고 34종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -526,14 +556,14 @@
       "detail": "{'w': 366, 'h': 204}"
     },
     {
-      "id": "desktop_33",
-      "name": "데스크톱: 33개 카드 모두 표시",
+      "id": "desktop_34",
+      "name": "데스크톱: 34개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 33개 = 3열 정렬(11줄)",
+      "name": "데스크톱 3열 그리드 · 34개 = 3열 정렬(11줄+1)",
       "ok": true,
       "detail": "3"
     },
@@ -581,7 +611,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 33개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 34개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -669,5 +699,5 @@
     },
     "request_count": 8
   },
-  "generated_at": "2026-12-24T15:29:32.698982+09:00"
+  "generated_at": "2026-12-24T16:05:37.190966+09:00"
 }

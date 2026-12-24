@@ -183,6 +183,10 @@
   --compass-line: #BFDDF2;
   --compass-ink: #235B87;
   --compass-dot: #D9774A;
+  --saju-bg: #FBF3E2;
+  --saju-line: #E5CFA0;
+  --saju-ink: #8A5F1E;
+  --saju-dot: #7E9B62;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -685,6 +689,7 @@ input {
 .t-shelf { --accent-bg: var(--shelf-bg); --accent-line: var(--shelf-line); --accent-ink: var(--shelf-ink); --accent-dot: var(--shelf-dot); }
 .t-ledger { --accent-bg: var(--ledger-bg); --accent-line: var(--ledger-line); --accent-ink: var(--ledger-ink); --accent-dot: var(--ledger-dot); }
 .t-compass { --accent-bg: var(--compass-bg); --accent-line: var(--compass-line); --accent-ink: var(--compass-ink); --accent-dot: var(--compass-dot); }
+.t-saju { --accent-bg: var(--saju-bg); --accent-line: var(--saju-line); --accent-ink: var(--saju-ink); --accent-dot: var(--saju-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
