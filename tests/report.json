@@ -1,13 +1,13 @@
 {
-  "total": 96,
-  "passed": 96,
+  "total": 103,
+  "passed": 103,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "56997"
+      "detail": "59607"
     },
     {
       "id": "sitemap_new",
@@ -508,6 +508,12 @@
       "detail": ""
     },
     {
+      "id": "sll_mobile",
+      "name": "모바일(390) 가이드 섹션: 1열 카드 4장 · 가로 넘침 0",
+      "ok": true,
+      "detail": "{'w': 366, 'cards': 4, 'cols': 1, 'first': 332}"
+    },
+    {
       "id": "mobile_no_hscroll",
       "name": "모바일(390px) 가로 스크롤 0",
       "ok": true,
@@ -544,6 +550,12 @@
       "detail": "(2, 800, 800)"
     },
     {
+      "id": "sll_tablet_2cols",
+      "name": "태블릿(800px): 가이드 카드 2열",
+      "ok": true,
+      "detail": "2"
+    },
+    {
       "id": "desktop_search",
       "name": "데스크톱 검색 'CubeShelf' → CubeShelf 1종",
       "ok": true,
@@ -552,6 +564,36 @@
     {
       "id": "desktop_search_ko",
       "name": "데스크톱 검색 '한입보드' → 한입보드 1종",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sll_section",
+      "name": "Seoul Local Lab 가이드 섹션 + 카드 4장(1·2·3·4호) Ko-fi 실링크 · _blank · noopener noreferrer",
+      "ok": true,
+      "detail": "['https://ko-fi.com/s/a59f1932cc', 'https://ko-fi.com/s/63d9e06591', 'https://ko-fi.com/s/ff4e318e78', 'https://ko-fi.com/s/359d8b9151']"
+    },
+    {
+      "id": "sll_no04",
+      "name": "No. 04 Korean Postpartum Care at Home 카드 — $5.90 · 4호 신규 Ko-fi 링크 · View Guide No. 04",
+      "ok": true,
+      "detail": "{'href': 'https://ko-fi.com/s/359d8b9151', 'target': '_blank', 'rel': 'noopener noreferrer', 'no': 'No. 04', 'price': '$5.90', 'title': 'Korean Postpartum Care at Home', 'go': 'View Guide No. 04 →'}"
+    },
+    {
+      "id": "sll_nav",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 33개 도구 카드와 분리(#cardGrid 밖)",
+      "ok": true,
+      "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
+    },
+    {
+      "id": "sll_desktop_4cols",
+      "name": "데스크톱 1280: 가이드 카드 4열",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "id": "sll_desktop_no_hscroll",
+      "name": "데스크톱 1280: 가이드 섹션 포함 가로 스크롤 0",
       "ok": true,
       "detail": ""
     },
@@ -627,5 +669,5 @@
     },
     "request_count": 6
   },
-  "generated_at": "2026-12-24T11:03:48.486270+09:00"
+  "generated_at": "2026-12-24T15:10:37.561412+09:00"
 }

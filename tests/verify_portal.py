@@ -425,6 +425,11 @@ def main():
             pg.click("#searchClear")
             pg.wait_for_timeout(80)
 
+            # ---- Seoul Local Lab guides section (No. 04 추가) ----
+            sll_m = pg.evaluate("""() => { const s = document.querySelector('#sll'); if (!s) return null; const r = s.getBoundingClientRect(); const cards = [...s.querySelectorAll('.sll-card')]; return { w: Math.round(r.width), cards: cards.length, cols: getComputedStyle(s.querySelector('.sll-grid')).gridTemplateColumns.split(' ').length, first: cards[0].getBoundingClientRect().width }; }""")
+            check("sll_mobile", "모바일(390) 가이드 섹션: 1열 카드 4장 · 가로 넘침 0",
+                  bool(sll_m) and sll_m["cards"] == 4 and sll_m["cols"] == 1 and sll_m["first"] <= 366, sll_m)
+
             # ---- mobile no h-scroll while filtered & cards compact ----
             sw = pg.evaluate("document.documentElement.scrollWidth"); iw = pg.evaluate("window.innerWidth")
             check("mobile_no_hscroll", "모바일(390px) 가로 스크롤 0", sw <= iw, f"{sw}/{iw}")
@@ -449,6 +454,10 @@ def main():
             cols2 = pg2.evaluate("getComputedStyle(document.querySelector('.card-grid')).gridTemplateColumns.split(' ').length")
             sw2 = pg2.evaluate("document.documentElement.scrollWidth"); iw2 = pg2.evaluate("window.innerWidth")
             check("tablet_2cols", "태블릿(800px) 2열 · 가로 스크롤 0", cols2 == 2 and sw2 <= iw2, (cols2, sw2, iw2))
+            sll_cols_t = pg2.evaluate("getComputedStyle(document.querySelector('.sll-grid')).gridTemplateColumns.split(' ').length")
+            check("sll_tablet_2cols", "태블릿(800px): 가이드 카드 2열", sll_cols_t == 2, sll_cols_t)
+            pg2.set_viewport_size({"width": 1280, "height": 900})
+            pg2.wait_for_timeout(120)
             # desktop search works too
             pg2.fill("#toolSearch", "CubeShelf")
             pg2.wait_for_timeout(80)
@@ -456,6 +465,36 @@ def main():
             pg2.fill("#toolSearch", "한입보드")
             pg2.wait_for_timeout(80)
             check("desktop_search_ko", "데스크톱 검색 '한입보드' → 한입보드 1종", visible_hrefs(pg2) == [NEW_TOOL_URL])
+            pg2.click("#searchClear")
+            pg2.wait_for_timeout(80)
+
+            # ---- Seoul Local Lab guides section (4호 연결) ----
+            SLL_URLS = ["https://ko-fi.com/s/a59f1932cc", "https://ko-fi.com/s/63d9e06591", "https://ko-fi.com/s/ff4e318e78", "https://ko-fi.com/s/359d8b9151"]
+            sll = pg2.evaluate("""() => {
+                const s = document.querySelector('#sll'); if (!s) return null;
+                const cards = [...s.querySelectorAll('.sll-card')].map(a => ({ href: a.getAttribute('href'), target: a.getAttribute('target'), rel: a.getAttribute('rel') || '',
+                    no: a.querySelector('.sll-no').textContent.trim(), price: a.querySelector('.sll-price').textContent.trim(),
+                    title: a.querySelector('h3').textContent.trim(), go: a.querySelector('.sll-go').textContent.trim() }));
+                const nav = [...document.querySelectorAll('.site-nav a')].map(x => [x.getAttribute('href'), x.textContent.trim()]);
+                return { cards, h2: s.querySelector('h2').textContent.trim(), nav };
+            }""")
+            check("sll_section", "Seoul Local Lab 가이드 섹션 + 카드 4장(1·2·3·4호) Ko-fi 실링크 · _blank · noopener noreferrer",
+                  bool(sll) and [c["href"] for c in sll["cards"]] == SLL_URLS
+                  and all(c["target"] == "_blank" and "noopener" in c["rel"] and "noreferrer" in c["rel"] for c in sll["cards"]),
+                  sll and [c["href"] for c in sll["cards"]])
+            check("sll_no04", "No. 04 Korean Postpartum Care at Home 카드 — $5.90 · 4호 신규 Ko-fi 링크 · View Guide No. 04",
+                  bool(sll) and sll["cards"][3]["no"] == "No. 04" and sll["cards"][3]["title"] == "Korean Postpartum Care at Home"
+                  and sll["cards"][3]["price"] == "$5.90" and sll["cards"][3]["href"] == "https://ko-fi.com/s/359d8b9151"
+                  and "View Guide No. 04" in sll["cards"][3]["go"]
+                  and all(c["price"] == pr for c, pr in zip(sll["cards"], ["$7.90", "$9.90", "$5.90", "$5.90"])),
+                  sll and sll["cards"][3])
+            check("sll_nav", "헤더 내비에 '서울 가이드'(#sll) 링크 · 33개 도구 카드와 분리(#cardGrid 밖)",
+                  bool(sll) and ["#sll", "서울 가이드"] in sll["nav"] and pg2.locator("#sll .tool-card").count() == 0 and pg2.locator("#cardGrid .tool-card").count() == 33,
+                  sll and sll["nav"])
+            sll_cols = pg2.evaluate("getComputedStyle(document.querySelector('.sll-grid')).gridTemplateColumns.split(' ').length")
+            check("sll_desktop_4cols", "데스크톱 1280: 가이드 카드 4열", sll_cols == 4, sll_cols)
+            sll_no_h = pg2.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+            check("sll_desktop_no_hscroll", "데스크톱 1280: 가이드 섹션 포함 가로 스크롤 0", sll_no_h)
             ctx2.close()
             ctx.close()
 

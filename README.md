@@ -4,10 +4,10 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 33종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`)·청년혜택레이더 카드(`t-radar`)·CubeShelf 영문판 카드(`t-shelf`)·PayoffNote 카드(`t-ledger`)·연금나침반 카드(`t-compass`) 추가.
-- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit`·`t-radar`·`t-shelf`·`t-ledger`·`t-compass` 팔레트 추가.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 33종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`)·청년혜택레이더 카드(`t-radar`)·CubeShelf 영문판 카드(`t-shelf`)·PayoffNote 카드(`t-ledger`)·연금나침반 카드(`t-compass`) 추가. 2026-12-24 하단에 `Seoul Local Lab 가이드 PDF` 섹션(`#sll`, `.sll-card` 4장 · Ko-fi 실링크) 추가 — 도구 카드(`#cardGrid .tool-card` 33종)와 분리, 헤더 내비에 `서울 가이드` 링크 추가.
+- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit`·`t-radar`·`t-shelf`·`t-ledger`·`t-compass` 팔레트 추가 + `.sll`/`.sll-card` 가이드 섹션 스타일(데스크톱 4열 · 태블릿 2열 · 모바일 1열).
 - `app.js` — 실시간 검색(이름+설명+태그+별칭, 다중 키워드 AND, 대소문자·공백 무시) + 언어/카테고리 칩 조합 필터 + 결과 개수·빈 결과 초기화. `/` 단축키로 검색창 포커스, Esc로 검색어 지우기. 외부 요청 없음.
-- `tests/verify_portal.py` — 로컬 Playwright 검증(33개 카드 전수 검색·필터, 첫 화면 배치, 반응형) → `tests/report.json`.
+- `tests/verify_portal.py` — 로컬 Playwright 검증(33개 카드 전수 검색·필터, 첫 화면 배치, 반응형, Seoul Local Lab 가이드 카드 4장) → `tests/report.json` (103/103).
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
 - `sitemap.xml` — 루트 + 하위 웹툴 33종 URL(총 34 URL · lastmod 2026-12-24).
 - `.nojekyll` — Jekyll 처리 비활성화.
@@ -49,6 +49,17 @@
 | CubeShelf — Baby Food Cube & Freezer Inventory Tracker (English) | https://koreansumilim.github.io/baby-food-cube-tracker-en/ |
 | PayoffNote — Mortgage Payoff & Extra Payment Calculator (English) | https://koreansumilim.github.io/mortgage-payoff-calc/ |
 | 연금나침반 — 2027 연금저축·IRP 세액공제 & 은퇴 적립액 계산기 | https://koreansumilim.github.io/pension-savings-calc/ |
+
+## Seoul Local Lab 가이드 PDF (4종 · Ko-fi)
+
+`#sll` 섹션 — `No. 01`~`No. 04` 카드 4장 (`target="_blank" rel="noopener noreferrer"`). 2026-12-24 `No. 04 Korean Postpartum Care at Home` 연결.
+
+| 가이드 | 가격 | Ko-fi URL |
+| --- | --- | --- |
+| No. 01 K-Pop & K-Drama Seoul Holy Grounds Guide | $7.90 | https://ko-fi.com/s/a59f1932cc |
+| No. 02 Seoul Travel & Shopping Guide | $9.90 | https://ko-fi.com/s/63d9e06591 |
+| No. 03 Seoul with Baby & Toddler Travel Guide | $5.90 | https://ko-fi.com/s/ff4e318e78 |
+| No. 04 Korean Postpartum Care at Home | $5.90 | https://ko-fi.com/s/359d8b9151 |
 
 ## 검증 태그
 
