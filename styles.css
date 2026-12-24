@@ -900,6 +900,27 @@ input {
   color: #857B70;
 }
 
+/* ---------------------- 홈 화면에 추가 (a2hs.js) ---------------------- */
+
+.site-footer .a2hs-slot {
+  margin: 0 0 14px;
+}
+[data-a2hs] {
+  --a2hs-bg: var(--surface);
+  --a2hs-ink: var(--primary);
+  --a2hs-line: var(--primary-border);
+  --a2hs-line-strong: var(--primary);
+  --a2hs-focus: var(--lav-dot);
+  --a2hs-shadow: 0 8px 18px -14px rgba(46, 53, 80, 0.45);
+}
+.a2hs-overlay {
+  --a2hs-sheet-bg: var(--bg);
+  --a2hs-sheet-ink: var(--ink);
+  --a2hs-cta-bg: var(--primary);
+  --a2hs-cta-ink: #FFFFFF;
+  --a2hs-focus: var(--lav-dot);
+}
+
 /* --------------------------- Responsive --------------------------- */
 
 @media (max-width: 960px) {

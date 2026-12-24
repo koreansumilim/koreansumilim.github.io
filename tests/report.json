@@ -7,7 +7,7 @@
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "59607"
+      "detail": "59687"
     },
     {
       "id": "sitemap_new",
@@ -667,7 +667,7 @@
         }
       ]
     },
-    "request_count": 6
+    "request_count": 8
   },
-  "generated_at": "2026-12-24T15:10:37.561412+09:00"
+  "generated_at": "2026-12-24T15:29:32.698982+09:00"
 }
