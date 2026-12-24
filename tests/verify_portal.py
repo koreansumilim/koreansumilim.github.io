@@ -157,10 +157,10 @@ def main():
             check("card_count", "도구 카드 33개", all_cards.count() == 33, all_cards.count())
             hrefs = [a.get_attribute("href") for a in all_cards.all()]
             check("card_href_unique", "33개 카드 href 중복 없음 · 모두 절대 URL", len(set(hrefs)) == 33 and all(h.startswith(DEPLOY_ROOT) for h in hrefs))
-            check("card_new_27th", "27번째 카드 = 한입큐브(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
+            check("card_new_27th", "27번째 카드 = 한입보드(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
                   hrefs[26] == NEW_TOOL_URL and "t-pistachio" in all_cards.nth(26).get_attribute("class")
                   and all_cards.nth(26).get_attribute("data-lang") == "ko" and all_cards.nth(26).get_attribute("data-cat") == "baby"
-                  and "한입큐브" in all_cards.nth(26).inner_text())
+                  and "한입보드" in all_cards.nth(26).inner_text())
             check("card_new_29th", "28번째=하루숨(focus-sleep-timer · t-dusk · ko · baby) · 29번째=SeoulTap(seoul-transit-card-calc · t-transit · en · other)",
                   hrefs[27] == FOCUS_URL and "t-dusk" in all_cards.nth(27).get_attribute("class")
                   and all_cards.nth(27).get_attribute("data-lang") == "ko" and all_cards.nth(27).get_attribute("data-cat") == "baby"
@@ -247,7 +247,7 @@ def main():
                 "AI 부수익", "출산 지원금", "연말정산", "실업급여", "이사 복비", "ListCraft", "가게말",
                 "호감도", "재회", "자동 분류기", "Etsy 수수료", "SellerStack", "RateLadder", "전세대출 이자",
                 "최저시급", "건강보험료", "취득세", "TubeLedger", "이자줄임표", "증여나침반", "FeeClear",
-                "안심돌봄노트", "FavorTier", "Schwellenlicht", "Nebenblick", "Cuentasol", "한입큐브",
+                "안심돌봄노트", "FavorTier", "Schwellenlicht", "Nebenblick", "Cuentasol", "한입보드",
                 "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "mortgage payoff", "연금나침반",
             ]
             assert len(unique_queries) == 33
@@ -272,8 +272,8 @@ def main():
             r = search("최저")
             check("kw_choecho", "검색 '최저' → 최저시급 계산기 포함(최저임금 언급 실업급여도 매칭)", any("최저시급" in t for t in r), r)
             r = search("육아")
-            check("kw_yukah", "검색 '육아' → 육아·출산 지원금 + 한입큐브 + 안심돌봄노트 + CubeShelf",
-                  any("육아·출산" in t for t in r) and any("한입큐브" in t for t in r) and any("안심돌봄노트" in t for t in r) and any("CubeShelf" in t for t in r), r)
+            check("kw_yukah", "검색 '육아' → 육아·출산 지원금 + 한입보드 + 안심돌봄노트 + CubeShelf",
+                  any("육아·출산" in t for t in r) and any("한입보드" in t for t in r) and any("안심돌봄노트" in t for t in r) and any("CubeShelf" in t for t in r), r)
             r = search("연말정산")
             check("kw_yeonmal", "검색 '연말정산' → 연말정산 계산기", len(r) == 1 and "연말정산" in r[0], r)
             r = search("Etsy")
@@ -285,9 +285,11 @@ def main():
             r = search("독일")
             check("kw_germany", "검색 '독일' → Schwellenlicht·Nebenblick 2종", len(r) == 2 and any("Schwellenlicht" in t for t in r) and any("Nebenblick" in t for t in r), r)
             r = search("이유식")
-            check("kw_babyfood", "검색 '이유식' → 한입큐브 · CubeShelf 2종", len(r) == 2 and any("한입큐브" in t for t in r) and any("CubeShelf" in t for t in r), r)
+            check("kw_babyfood", "검색 '이유식' → 한입보드 · CubeShelf 2종", len(r) == 2 and any("한입보드" in t for t in r) and any("CubeShelf" in t for t in r), r)
             r = search("3일 알레르기")
-            check("kw_multiword", "다중 키워드 '3일 알레르기' → 한입큐브", len(r) == 1 and "한입큐브" in r[0], r)
+            check("kw_multiword", "다중 키워드 '3일 알레르기' → 한입보드", len(r) == 1 and "한입보드" in r[0], r)
+            r = search("한입큐브")
+            check("kw_alias_old", "이전 이름 '한입큐브' 검색도 한입보드 1종(별칭 태그 유지)", len(r) == 1 and "한입보드" in r[0], r)
             r = search("  ETsy  ")  # 대소문자·공백 무시
             check("kw_case_space", "대소문자·앞뒤 공백 무시(Etsy)", len(r) == 4, len(r))
             r = search("하루숨")
@@ -359,7 +361,7 @@ def main():
             pg.click('#catChips [data-cat="baby"]')
             pg.wait_for_timeout(80)
             baby_hrefs = visible_hrefs(pg)
-            check("cat_baby", "육아·돌봄: 5종(육아지원금·안심돌봄노트·한입큐브·하루숨·CubeShelf)",
+            check("cat_baby", "육아·돌봄: 5종(육아지원금·안심돌봄노트·한입보드·하루숨·CubeShelf)",
                   set(baby_hrefs) == {hrefs[1], hrefs[21], hrefs[26], hrefs[27], hrefs[30]} and len(baby_hrefs) == 5, len(baby_hrefs))
             pg.click('#catChips [data-cat="tax"]')
             pg.wait_for_timeout(80)
@@ -382,7 +384,7 @@ def main():
             check("combo_baby_ko", "조합(육아·돌봄 + 한국어): 4종", len(visible_hrefs(pg)) == 4, len(visible_hrefs(pg)))
             pg.fill("#toolSearch", "큐브")
             pg.wait_for_timeout(80)
-            check("combo_search_chip", "조합 + 검색 '큐브': 한입큐브 1종", visible_hrefs(pg) == [hrefs[26]], visible_titles(pg))
+            check("combo_search_chip", "조합 + 검색 '큐브': 한입보드 1종", visible_hrefs(pg) == [hrefs[26]], visible_titles(pg))
             pg.fill("#toolSearch", "")
             pg.click('#langChips [data-lang="en"]')
             pg.wait_for_timeout(80)
@@ -415,7 +417,7 @@ def main():
             check("slash_focus", "'/' 단축키 → 검색창 포커스", pg.evaluate("document.activeElement && document.activeElement.id") == "toolSearch")
 
             # keyboard enter moves to first result
-            pg.fill("#toolSearch", "한입큐브")
+            pg.fill("#toolSearch", "한입보드")
             pg.press("#toolSearch", "Enter")
             pg.wait_for_timeout(80)
             check("enter_focus_first", "Enter → 첫 결과 카드로 포커스 이동",
@@ -451,9 +453,9 @@ def main():
             pg2.fill("#toolSearch", "CubeShelf")
             pg2.wait_for_timeout(80)
             check("desktop_search", "데스크톱 검색 'CubeShelf' → CubeShelf 1종", visible_hrefs(pg2) == [CUBESHELF_URL])
-            pg2.fill("#toolSearch", "한입큐브")
+            pg2.fill("#toolSearch", "한입보드")
             pg2.wait_for_timeout(80)
-            check("desktop_search_ko", "데스크톱 검색 '한입큐브' → 한입큐브 1종", visible_hrefs(pg2) == [NEW_TOOL_URL])
+            check("desktop_search_ko", "데스크톱 검색 '한입보드' → 한입보드 1종", visible_hrefs(pg2) == [NEW_TOOL_URL])
             ctx2.close()
             ctx.close()
 

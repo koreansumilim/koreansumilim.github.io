@@ -1,25 +1,25 @@
 {
-  "total": 88,
-  "passed": 88,
+  "total": 96,
+  "passed": 96,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "52948"
+      "detail": "56997"
     },
     {
       "id": "sitemap_new",
-      "name": "sitemap.xml에 baby-food-cube-tracker·baby-food-cube-tracker-en·focus-sleep-timer·seoul-transit-card-calc·youth-benefit-finder 추가(lastmod 2026-12-24)",
+      "name": "sitemap.xml에 baby-food-cube-tracker·baby-food-cube-tracker-en·focus-sleep-timer·seoul-transit-card-calc·youth-benefit-finder·mortgage-payoff-calc·pension-savings-calc 추가(lastmod 2026-12-24)",
       "ok": true,
       "detail": ""
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 32개(루트 + 웹툴 31종)",
+      "name": "sitemap.xml URL 34개(루트 + 웹툴 33종)",
       "ok": true,
-      "detail": "32"
+      "detail": "34"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -29,25 +29,25 @@
     },
     {
       "id": "title",
-      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf 포함 · 27/29/30종 문자열 제거",
+      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반 포함 · 27/29/30/31/32종 문자열 제거",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_desc_31",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + 31종",
+      "id": "meta_desc_33",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 33종",
       "ok": true,
-      "detail": "실제 섭취량·3일 알레르기 테스트·소아과 제출용 CSV까지 담은 영문판 CubeShelf까지 — 무료로 바로 쓰는 계산기·AI 웹툴 31종을 한곳에서 모았습니다."
+      "detail": "te, 2027 연금저축·IRP 세액공제와 은퇴 적립액·연금 수령 세금 계산기 연금나침반까지 — 무료로 바로 쓰는 계산기·AI 웹툴 33종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
-      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf",
+      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf + mortgage payoff·연금저축 세액공제·연금나침반",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_og_31",
-      "name": "og:description 31종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf",
+      "id": "meta_og_33",
+      "name": "og:description 33종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반",
       "ok": true,
       "detail": ""
     },
@@ -71,31 +71,31 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 31개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf URL 포함",
+      "name": "JSON-LD hasPart 33개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반 URL 포함",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 31종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf",
+      "name": "JSON-LD 설명 33종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 31개",
+      "name": "도구 카드 33개",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "id": "card_href_unique",
-      "name": "31개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "33개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_new_27th",
-      "name": "27번째 카드 = 한입큐브(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
+      "name": "27번째 카드 = 한입보드(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
       "ok": true,
       "detail": ""
     },
@@ -118,20 +118,26 @@
       "detail": ""
     },
     {
+      "id": "card_new_32_33",
+      "name": "32번째=PayoffNote(mortgage-payoff-calc · t-ledger · en · housing) · 33번째=연금나침반(pension-savings-calc · t-compass · ko · tax)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/mortgage-payoff-calc/', 'https://koreansumilim.github.io/pension-savings-calc/')"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "31개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "33개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 31개 모두 표시",
+      "name": "아이콘·제목 33개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(31종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(33종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -143,7 +149,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 31개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 33개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -185,9 +191,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 31개",
+      "name": "기본 상태 표시: 도구 33개",
       "ok": true,
-      "detail": "도구 31개"
+      "detail": "도구 33개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -203,15 +209,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "31개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "33개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 31개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 33개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 31개"
+      "detail": "조건에 맞는 도구 1개 / 전체 33개"
     },
     {
       "id": "kw_choecho",
@@ -221,9 +227,9 @@
     },
     {
       "id": "kw_yukah",
-      "name": "검색 '육아' → 육아·출산 지원금 + 한입큐브 + 안심돌봄노트 + CubeShelf",
+      "name": "검색 '육아' → 육아·출산 지원금 + 한입보드 + 안심돌봄노트 + CubeShelf",
       "ok": true,
-      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
+      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입보드 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
     },
     {
       "id": "kw_yeonmal",
@@ -241,7 +247,7 @@
       "id": "kw_dolbom",
       "name": "검색 '돌봄' → 안심돌봄노트 포함",
       "ok": true,
-      "detail": "['2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입큐브 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
+      "detail": "['2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입보드 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
     },
     {
       "id": "kw_germany",
@@ -251,15 +257,21 @@
     },
     {
       "id": "kw_babyfood",
-      "name": "검색 '이유식' → 한입큐브 · CubeShelf 2종",
+      "name": "검색 '이유식' → 한입보드 · CubeShelf 2종",
       "ok": true,
-      "detail": "['한입큐브 — 이유식 냉동 재료·큐브 기록 시스템', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
+      "detail": "['한입보드 — 이유식 냉동 재료·큐브 기록 시스템', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
     },
     {
       "id": "kw_multiword",
-      "name": "다중 키워드 '3일 알레르기' → 한입큐브",
+      "name": "다중 키워드 '3일 알레르기' → 한입보드",
       "ok": true,
-      "detail": "['한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+      "detail": "['한입보드 — 이유식 냉동 재료·큐브 기록 시스템']"
+    },
+    {
+      "id": "kw_alias_old",
+      "name": "이전 이름 '한입큐브' 검색도 한입보드 1종(별칭 태그 유지)",
+      "ok": true,
+      "detail": "['한입보드 — 이유식 냉동 재료·큐브 기록 시스템']"
     },
     {
       "id": "kw_case_space",
@@ -334,6 +346,42 @@
       "detail": "['CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
     },
     {
+      "id": "kw_pension",
+      "name": "검색 '연금나침반' → 연금나침반 1종",
+      "ok": true,
+      "detail": "['연금나침반 — 2027 연금저축·IRP 세액공제 & 은퇴 적립액 계산기']"
+    },
+    {
+      "id": "kw_isa",
+      "name": "검색 'ISA 만기' → 연금나침반 1종",
+      "ok": true,
+      "detail": "['연금나침반 — 2027 연금저축·IRP 세액공제 & 은퇴 적립액 계산기']"
+    },
+    {
+      "id": "kw_pension_savings",
+      "name": "검색 '연금저축' → 연말정산 계산기 + 연금나침반 2종",
+      "ok": true,
+      "detail": "['2027 연말정산 계산기', '연금나침반 — 2027 연금저축·IRP 세액공제 & 은퇴 적립액 계산기']"
+    },
+    {
+      "id": "kw_payoffnote",
+      "name": "검색 'PayoffNote' → PayoffNote 1종",
+      "ok": true,
+      "detail": "['PayoffNote — Mortgage Payoff & Extra Payment Calculator']"
+    },
+    {
+      "id": "kw_mortgage",
+      "name": "검색 'mortgage' → PayoffNote 1종",
+      "ok": true,
+      "detail": "['PayoffNote — Mortgage Payoff & Extra Payment Calculator']"
+    },
+    {
+      "id": "kw_biweekly",
+      "name": "검색 'biweekly' → PayoffNote 1종",
+      "ok": true,
+      "detail": "['PayoffNote — Mortgage Payoff & Extra Payment Calculator']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -341,15 +389,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 31개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 33개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 20종",
+      "name": "한국어 필터: 21종",
       "ok": true,
-      "detail": "20"
+      "detail": "21"
     },
     {
       "id": "lang_aria",
@@ -359,9 +407,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 8종(11·12·13·18·21·23·29·31)",
+      "name": "English 필터: 9종(11·12·13·18·21·23·29·31·32)",
       "ok": true,
-      "detail": "8"
+      "detail": "9"
     },
     {
       "id": "lang_dees",
@@ -371,27 +419,27 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 31종",
+      "name": "전체 언어 복귀: 33종",
       "ok": true,
       "detail": ""
     },
     {
       "id": "cat_baby",
-      "name": "육아·돌봄: 5종(육아지원금·안심돌봄노트·한입큐브·하루숨·CubeShelf)",
+      "name": "육아·돌봄: 5종(육아지원금·안심돌봄노트·한입보드·하루숨·CubeShelf)",
       "ok": true,
       "detail": "5"
     },
     {
       "id": "cat_tax",
-      "name": "세금·급여: 8종",
+      "name": "세금·급여: 9종(연금나침반 포함)",
       "ok": true,
-      "detail": "8"
+      "detail": "9"
     },
     {
       "id": "cat_housing",
-      "name": "주거·대출: 5종",
+      "name": "주거·대출: 6종(PayoffNote 포함)",
       "ok": true,
-      "detail": "5"
+      "detail": "6"
     },
     {
       "id": "cat_seller",
@@ -413,9 +461,9 @@
     },
     {
       "id": "combo_search_chip",
-      "name": "조합 + 검색 '큐브': 한입큐브 1종",
+      "name": "조합 + 검색 '큐브': 한입보드 1종",
       "ok": true,
-      "detail": "['한입큐브 — 이유식 냉동 재료·큐브 기록 시스템']"
+      "detail": "['한입보드 — 이유식 냉동 재료·큐브 기록 시스템']"
     },
     {
       "id": "combo_baby_en",
@@ -425,13 +473,13 @@
     },
     {
       "id": "combo_empty",
-      "name": "조합(주거·대출 + English): 0종 → 빈 결과 안내 + 초기화 버튼",
+      "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 31개"
+      "detail": "조건에 맞는 도구 0개 / 전체 33개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 31종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 33종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -443,7 +491,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 31종 복귀",
+      "name": "Escape → 검색어 지우고 33종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -472,14 +520,14 @@
       "detail": "{'w': 366, 'h': 204}"
     },
     {
-      "id": "desktop_31",
-      "name": "데스크톱: 31개 카드 모두 표시",
+      "id": "desktop_33",
+      "name": "데스크톱: 33개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 31개 = 3열 정렬(11줄)",
+      "name": "데스크톱 3열 그리드 · 33개 = 3열 정렬(11줄)",
       "ok": true,
       "detail": "3"
     },
@@ -503,7 +551,7 @@
     },
     {
       "id": "desktop_search_ko",
-      "name": "데스크톱 검색 '한입큐브' → 한입큐브 1종",
+      "name": "데스크톱 검색 '한입보드' → 한입보드 1종",
       "ok": true,
       "detail": ""
     },
@@ -579,5 +627,5 @@
     },
     "request_count": 6
   },
-  "generated_at": "2026-12-24T02:13:35.321467+09:00"
+  "generated_at": "2026-12-24T11:03:48.486270+09:00"
 }
