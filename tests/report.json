@@ -1,13 +1,13 @@
 {
-  "total": 108,
-  "passed": 108,
+  "total": 109,
+  "passed": 109,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "61409"
+      "detail": "66435"
     },
     {
       "id": "sitemap_new",
@@ -17,9 +17,9 @@
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 35개(루트 + 웹툴 34종)",
+      "name": "sitemap.xml URL 35개(루트 + 웹툴 36종)",
       "ok": true,
-      "detail": "35"
+      "detail": "37"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -35,9 +35,9 @@
     },
     {
       "id": "meta_desc_34",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 34종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 36종",
       "ok": true,
-      "detail": "·연금 수령 세금 계산기 연금나침반, 2027 정미년(丁未年) 무료 사주·신년운세 정미록까지 — 무료로 바로 쓰는 계산기·AI 웹툴 34종을 한곳에서 모았습니다."
+      "detail": "사 기도 메모, Daily Grace Verse(WEB) 영문 성경 구절 카드·기도 메모까지 — 무료로 바로 쓰는 계산기·AI 웹툴 36종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -47,7 +47,7 @@
     },
     {
       "id": "meta_og_34",
-      "name": "og:description 34종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록",
+      "name": "og:description 36종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록",
       "ok": true,
       "detail": ""
     },
@@ -71,25 +71,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 34개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록 URL 포함",
+      "name": "JSON-LD hasPart 36개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록 URL 포함",
       "ok": true,
-      "detail": "34"
+      "detail": "36"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 34종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록",
+      "name": "JSON-LD 설명 36종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 34개",
+      "name": "도구 카드 36개",
       "ok": true,
-      "detail": "34"
+      "detail": "36"
     },
     {
       "id": "card_href_unique",
-      "name": "34개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "36개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -124,6 +124,12 @@
       "detail": "('https://koreansumilim.github.io/mortgage-payoff-calc/', 'https://koreansumilim.github.io/pension-savings-calc/')"
     },
     {
+      "id": "card_new_34_35",
+      "name": "35번째=오늘의 말씀 한 절(daily-verse-kr · t-verse · ko · other) · 36번째=Daily Grace Verse(daily-verse-en · t-grace · en · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/daily-verse-kr/', 'https://koreansumilim.github.io/daily-verse-en/')"
+    },
+    {
       "id": "card_new_34th",
       "name": "34번째=정미록(saju-2027 · t-saju · ko · other)",
       "ok": true,
@@ -131,19 +137,19 @@
     },
     {
       "id": "card_data_attrs",
-      "name": "34개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "36개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 34개 모두 표시",
+      "name": "아이콘·제목 36개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(34종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(36종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -155,7 +161,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 34개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 36개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -197,9 +203,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 34개",
+      "name": "기본 상태 표시: 도구 36개",
       "ok": true,
-      "detail": "도구 34개"
+      "detail": "도구 36개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -215,15 +221,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "34개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "36개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 34개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 36개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 34개"
+      "detail": "조건에 맞는 도구 1개 / 전체 36개"
     },
     {
       "id": "kw_choecho",
@@ -235,7 +241,7 @@
       "id": "kw_yukah",
       "name": "검색 '육아' → 육아·출산 지원금 + 한입보드 + 안심돌봄노트 + CubeShelf",
       "ok": true,
-      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입보드 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker']"
+      "detail": "['AI 부수익 루트 1분 진단', '2027 육아·출산 지원금 계산기', '안심돌봄노트 — 부모님 돌봄·병원 기록 정리기', '한입보드 — 이유식 냉동 재료·큐브 기록 시스템', '하루숨 — 백색소음기 · 시각 타이머 · 플립 탁상시계', 'CubeShelf — Baby Food Cube & Freezer Inventory Tracker', '오늘의 말씀 한 절 — 주제별 성경 구절 뽑기']"
     },
     {
       "id": "kw_yeonmal",
@@ -419,15 +425,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 34개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 36개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 22종",
+      "name": "한국어 필터: 23종",
       "ok": true,
-      "detail": "22"
+      "detail": "23"
     },
     {
       "id": "lang_aria",
@@ -437,9 +443,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 9종(11·12·13·18·21·23·29·31·32)",
+      "name": "English 필터: 10종(11·12·13·18·21·23·29·31·32)",
       "ok": true,
-      "detail": "9"
+      "detail": "10"
     },
     {
       "id": "lang_dees",
@@ -449,7 +455,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 34종",
+      "name": "전체 언어 복귀: 36종",
       "ok": true,
       "detail": ""
     },
@@ -479,9 +485,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 8종(청년혜택레이더·정미록 포함)",
+      "name": "기타: 10종(청년혜택레이더·정미록 포함)",
       "ok": true,
-      "detail": "8"
+      "detail": "10"
     },
     {
       "id": "combo_baby_ko",
@@ -505,11 +511,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 34개"
+      "detail": "조건에 맞는 도구 0개 / 전체 36개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 34종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 36종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -521,7 +527,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 34종 복귀",
+      "name": "Escape → 검색어 지우고 36종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -557,13 +563,13 @@
     },
     {
       "id": "desktop_34",
-      "name": "데스크톱: 34개 카드 모두 표시",
+      "name": "데스크톱: 36개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 34개 = 3열 정렬(11줄+1)",
+      "name": "데스크톱 3열 그리드 · 36개 = 3열 정렬(11줄+1)",
       "ok": true,
       "detail": "3"
     },
@@ -611,7 +617,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 34개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 36개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -699,5 +705,5 @@
     },
     "request_count": 8
   },
-  "generated_at": "2026-12-24T16:05:37.190966+09:00"
+  "generated_at": "2026-12-24T16:11:50.340520+09:00"
 }

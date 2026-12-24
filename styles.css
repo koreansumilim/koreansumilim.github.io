@@ -183,6 +183,16 @@
   --compass-line: #BFDDF2;
   --compass-ink: #235B87;
   --compass-dot: #D9774A;
+
+  --verse-bg: #F2F6EA;
+  --verse-line: #D3E0C1;
+  --verse-ink: #4B6237;
+  --verse-dot: #7B9257;
+
+  --grace-bg: #EEF3F8;
+  --grace-line: #CCDBE8;
+  --grace-ink: #3B5B77;
+  --grace-dot: #6E8CA6;
   --saju-bg: #FBF3E2;
   --saju-line: #E5CFA0;
   --saju-ink: #8A5F1E;
@@ -689,6 +699,8 @@ input {
 .t-shelf { --accent-bg: var(--shelf-bg); --accent-line: var(--shelf-line); --accent-ink: var(--shelf-ink); --accent-dot: var(--shelf-dot); }
 .t-ledger { --accent-bg: var(--ledger-bg); --accent-line: var(--ledger-line); --accent-ink: var(--ledger-ink); --accent-dot: var(--ledger-dot); }
 .t-compass { --accent-bg: var(--compass-bg); --accent-line: var(--compass-line); --accent-ink: var(--compass-ink); --accent-dot: var(--compass-dot); }
+.t-verse { --accent-bg: var(--verse-bg); --accent-line: var(--verse-line); --accent-ink: var(--verse-ink); --accent-dot: var(--verse-dot); }
+.t-grace { --accent-bg: var(--grace-bg); --accent-line: var(--grace-line); --accent-ink: var(--grace-ink); --accent-dot: var(--grace-dot); }
 .t-saju { --accent-bg: var(--saju-bg); --accent-line: var(--saju-line); --accent-ink: var(--saju-ink); --accent-dot: var(--saju-dot); }
 
 /* --------------------------- Empty state --------------------------- */
