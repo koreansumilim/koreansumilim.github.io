@@ -4,17 +4,17 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 38종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`)·청년혜택레이더 카드(`t-radar`)·CubeShelf 영문판 카드(`t-shelf`)·PayoffNote 카드(`t-ledger`)·연금나침반 카드(`t-compass`)·오늘의 말씀 한 절 카드(`t-verse`)·Daily Grace Verse 카드(`t-grace`)·차세아낀표 카드(`t-cartax`)·FBALedger 카드(`t-fba`) 추가. 2026-12-24 하단에 `Seoul Local Lab 가이드 PDF` 섹션(`#sll`, `.sll-card` 4장 · Ko-fi 실링크) 추가 — 도구 카드(`#cardGrid .tool-card` 38종)와 분리, 헤더 내비에 `서울 가이드` 링크 추가. 2026-12-24 푸터 최상단에 「홈 화면에 추가」 버튼(`a2hs.js`) 추가.
-- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit`·`t-radar`·`t-shelf`·`t-ledger`·`t-compass`·`t-saju`·`t-cartax`·`t-fba` 팔레트 추가 + `.sll`/`.sll-card` 가이드 섹션 스타일(데스크톱 4열 · 태블릿 2열 · 모바일 1열). 2026-12-24 푸터 `[data-a2hs]` 버튼·시트 테마(`--a2hs-*`) 추가.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 39종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`)·청년혜택레이더 카드(`t-radar`)·CubeShelf 영문판 카드(`t-shelf`)·PayoffNote 카드(`t-ledger`)·연금나침반 카드(`t-compass`)·오늘의 말씀 한 절 카드(`t-verse`)·Daily Grace Verse 카드(`t-grace`)·차세아낀표 카드(`t-cartax`)·FBALedger 카드(`t-fba`)·Korean Sound Lab 카드(`t-sound`) 추가. 2026-12-24 하단에 `Seoul Local Lab 가이드 PDF` 섹션(`#sll`, `.sll-card` 4장 · Ko-fi 실링크) 추가 — 도구 카드(`#cardGrid .tool-card` 39종)와 분리, 헤더 내비에 `서울 가이드` 링크 추가. 2026-12-24 푸터 최상단에 「홈 화면에 추가」 버튼(`a2hs.js`) 추가.
+- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit`·`t-radar`·`t-shelf`·`t-ledger`·`t-compass`·`t-saju`·`t-cartax`·`t-fba`·`t-sound` 팔레트 추가 + `.sll`/`.sll-card` 가이드 섹션 스타일(데스크톱 4열 · 태블릿 2열 · 모바일 1열). 2026-12-24 푸터 `[data-a2hs]` 버튼·시트 테마(`--a2hs-*`) 추가.
 - `app.js` — 실시간 검색(이름+설명+태그+별칭, 다중 키워드 AND, 대소문자·공백 무시) + 언어/카테고리 칩 조합 필터 + 결과 개수·빈 결과 초기화. `/` 단축키로 검색창 포커스, Esc로 검색어 지우기. 외부 요청 없음.
 - `a2hs.js` — 「홈 화면에 추가」 버튼 공통 모듈(무의존성·외부 요청 0, `projects/shared/a2hs.js`와 바이트 동일) — 푸터 최상단에 작은 버튼 1개.
-- `tests/verify_portal.py` — 로컬 Playwright 검증(38개 카드 전수 검색·필터, 첫 화면 배치, 반응형, Seoul Local Lab 가이드 카드 4장) → `tests/report.json` (111/111).
+- `tests/verify_portal.py` — 로컬 Playwright 검증(39개 카드 전수 검색·필터, 첫 화면 배치, 반응형, Seoul Local Lab 가이드 카드 4장) → `tests/report.json` (111/111).
 - `tests/verify_a2hs.py` — 「홈 화면에 추가」 버튼 로컬 Playwright 검증 → `tests/report_a2hs.json` (46/46).
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 38종 URL(총 39 URL · lastmod 2026-12-25).
+- `sitemap.xml` — 루트 + 하위 웹툴 39종 URL(총 40 URL · lastmod 2026-12-25).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (38종)
+## 연결된 웹툴 (39종)
 
 | 도구 | URL |
 | --- | --- |
@@ -56,6 +56,7 @@
 | 정미록 — 2027 정미년 무료 사주·신년운세 | https://koreansumilim.github.io/saju-2027/ |
 | 차세아낀표 — 2027 자동차세 연납 할인 & 자동차 할부 이자 계산기 | https://koreansumilim.github.io/car-tax-installment-calc/ |
 | FBALedger — Amazon FBA Fee & Profit Calculator | https://koreansumilim.github.io/amazon-fba-fee-calc/ |
+| Korean Sound Lab — 된소리 Ear Training (EN · JP · DE) | https://koreansumilim.github.io/korean-sound-lab/ |
 
 ## Seoul Local Lab 가이드 PDF (4종 · Ko-fi)
 

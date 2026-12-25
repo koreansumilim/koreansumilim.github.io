@@ -208,6 +208,11 @@
   --saju-ink: #8A5F1E;
   --saju-dot: #7E9B62;
 
+  --sound-bg: #EFEAFB;
+  --sound-line: #D2C5F1;
+  --sound-ink: #54409B;
+  --sound-dot: #9A82DB;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -714,6 +719,7 @@ input {
 .t-cartax { --accent-bg: var(--cartax-bg); --accent-line: var(--cartax-line); --accent-ink: var(--cartax-ink); --accent-dot: var(--cartax-dot); }
 .t-fba { --accent-bg: var(--fba-bg); --accent-line: var(--fba-line); --accent-ink: var(--fba-ink); --accent-dot: var(--fba-dot); }
 .t-saju { --accent-bg: var(--saju-bg); --accent-line: var(--saju-line); --accent-ink: var(--saju-ink); --accent-dot: var(--saju-dot); }
+.t-sound { --accent-bg: var(--sound-bg); --accent-line: var(--sound-line); --accent-ink: var(--sound-ink); --accent-dot: var(--sound-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
