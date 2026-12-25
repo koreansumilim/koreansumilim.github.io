@@ -213,6 +213,21 @@
   --sound-ink: #54409B;
   --sound-dot: #9A82DB;
 
+  --debt-bg: #E3F2F7;
+  --debt-line: #B3D9E8;
+  --debt-ink: #1F5C78;
+  --debt-dot: #6AAFCB;
+
+  --vatnote-bg: #F6F1D8;
+  --vatnote-line: #DED49F;
+  --vatnote-ink: #5F5A1E;
+  --vatnote-dot: #A8A04A;
+
+  --taxtally-bg: #FBE7F1;
+  --taxtally-line: #F0BFD9;
+  --taxtally-ink: #8A3260;
+  --taxtally-dot: #D879A9;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -720,6 +735,9 @@ input {
 .t-fba { --accent-bg: var(--fba-bg); --accent-line: var(--fba-line); --accent-ink: var(--fba-ink); --accent-dot: var(--fba-dot); }
 .t-saju { --accent-bg: var(--saju-bg); --accent-line: var(--saju-line); --accent-ink: var(--saju-ink); --accent-dot: var(--saju-dot); }
 .t-sound { --accent-bg: var(--sound-bg); --accent-line: var(--sound-line); --accent-ink: var(--sound-ink); --accent-dot: var(--sound-dot); }
+.t-debt { --accent-bg: var(--debt-bg); --accent-line: var(--debt-line); --accent-ink: var(--debt-ink); --accent-dot: var(--debt-dot); }
+.t-vatnote { --accent-bg: var(--vatnote-bg); --accent-line: var(--vatnote-line); --accent-ink: var(--vatnote-ink); --accent-dot: var(--vatnote-dot); }
+.t-taxtally { --accent-bg: var(--taxtally-bg); --accent-line: var(--taxtally-line); --accent-ink: var(--taxtally-ink); --accent-dot: var(--taxtally-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
