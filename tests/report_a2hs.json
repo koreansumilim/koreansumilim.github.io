@@ -1,6 +1,6 @@
 {
   "tool": "root-portal",
-  "date": "2026-12-24 15:28:50",
+  "date": "2026-12-26 12:15:14",
   "passed": 46,
   "total": 46,
   "failed": 0,
@@ -75,7 +75,7 @@
       "id": "d.hit",
       "name": "데스크톱: 버튼이 다른 요소에 가리지 않음",
       "ok": true,
-      "detail": "{'ok': True, 'hit': 'a2hs-label', 'top': 739, 'bottom': 783}"
+      "detail": "{'ok': True, 'hit': 'a2hs-label', 'top': 738, 'bottom': 782}"
     },
     {
       "id": "d.console_errors",

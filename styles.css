@@ -228,6 +228,11 @@
   --taxtally-ink: #8A3260;
   --taxtally-dot: #D879A9;
 
+  --withhold-bg: #E6EEFC;
+  --withhold-line: #B6CBF4;
+  --withhold-ink: #1F4CA8;
+  --withhold-dot: #6B93E0;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -738,6 +743,7 @@ input {
 .t-debt { --accent-bg: var(--debt-bg); --accent-line: var(--debt-line); --accent-ink: var(--debt-ink); --accent-dot: var(--debt-dot); }
 .t-vatnote { --accent-bg: var(--vatnote-bg); --accent-line: var(--vatnote-line); --accent-ink: var(--vatnote-ink); --accent-dot: var(--vatnote-dot); }
 .t-taxtally { --accent-bg: var(--taxtally-bg); --accent-line: var(--taxtally-line); --accent-ink: var(--taxtally-ink); --accent-dot: var(--taxtally-dot); }
+.t-withhold { --accent-bg: var(--withhold-bg); --accent-line: var(--withhold-line); --accent-ink: var(--withhold-ink); --accent-dot: var(--withhold-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
