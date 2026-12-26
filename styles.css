@@ -233,6 +233,21 @@
   --withhold-ink: #1F4CA8;
   --withhold-dot: #6B93E0;
 
+  --volt-bg: #FFF8E8;
+  --volt-line: #F0E3C4;
+  --volt-ink: #8A5200;
+  --volt-dot: #E0A63A;
+
+  --gift-bg: #FDEEE7;
+  --gift-line: #F4CDB9;
+  --gift-ink: #9A4526;
+  --gift-dot: #D9663C;
+
+  --split-bg: #F0E9FF;
+  --split-line: #D6C7F4;
+  --split-ink: #4B3591;
+  --split-dot: #8A6BE0;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -744,6 +759,9 @@ input {
 .t-vatnote { --accent-bg: var(--vatnote-bg); --accent-line: var(--vatnote-line); --accent-ink: var(--vatnote-ink); --accent-dot: var(--vatnote-dot); }
 .t-taxtally { --accent-bg: var(--taxtally-bg); --accent-line: var(--taxtally-line); --accent-ink: var(--taxtally-ink); --accent-dot: var(--taxtally-dot); }
 .t-withhold { --accent-bg: var(--withhold-bg); --accent-line: var(--withhold-line); --accent-ink: var(--withhold-ink); --accent-dot: var(--withhold-dot); }
+.t-volt { --accent-bg: var(--volt-bg); --accent-line: var(--volt-line); --accent-ink: var(--volt-ink); --accent-dot: var(--volt-dot); }
+.t-gift { --accent-bg: var(--gift-bg); --accent-line: var(--gift-line); --accent-ink: var(--gift-ink); --accent-dot: var(--gift-dot); }
+.t-split { --accent-bg: var(--split-bg); --accent-line: var(--split-line); --accent-ink: var(--split-ink); --accent-dot: var(--split-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 

@@ -1,13 +1,13 @@
 {
-  "total": 123,
-  "passed": 123,
+  "total": 132,
+  "passed": 132,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "81292"
+      "detail": "87073"
     },
     {
       "id": "sitemap_new",
@@ -34,14 +34,20 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 44개(루트 + 웹툴 43종)",
+      "id": "sitemap_new_1227",
+      "name": "sitemap.xml에 electricity-trap·gyeongjosa-calc·tip-split-calc 추가(lastmod 2026-12-27)",
       "ok": true,
-      "detail": "44"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 47개(루트 + 웹툴 46종)",
+      "ok": true,
+      "detail": "47"
     },
     {
       "id": "sitemap_root_lastmod",
-      "name": "루트 lastmod 2026-12-26",
+      "name": "루트 lastmod 2026-12-27",
       "ok": true,
       "detail": ""
     },
@@ -52,10 +58,10 @@
       "detail": ""
     },
     {
-      "id": "meta_desc_43",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 43종",
+      "id": "meta_desc_46",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 46종",
       "ok": true,
-      "detail": ", 2027년 원천징수 3.3%→2.2% 실수령액·역산·5월 환급 추정 계산기 수령액노트까지 — 무료로 바로 쓰는 계산기·AI 웹툴 43종을 한곳에서 모았습니다."
+      "detail": "더, 축의금·조의금 적정액 계산기 경조사비 나침반, 팁·더치페이 계산기 SplitNote까지 — 무료로 바로 쓰는 계산기·AI 웹툴 46종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -64,8 +70,8 @@
       "detail": ""
     },
     {
-      "id": "meta_og_43",
-      "name": "og:description 43종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트",
+      "id": "meta_og_46",
+      "name": "og:description 46종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote",
       "ok": true,
       "detail": ""
     },
@@ -89,25 +95,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 43개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트 URL 포함",
+      "name": "JSON-LD hasPart 46개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote URL 포함",
       "ok": true,
-      "detail": "43"
+      "detail": "46"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 43종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트",
+      "name": "JSON-LD 설명 46종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 43개",
+      "name": "도구 카드 46개",
       "ok": true,
-      "detail": "43"
+      "detail": "46"
     },
     {
       "id": "card_href_unique",
-      "name": "43개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "46개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -178,20 +184,26 @@
       "detail": "https://koreansumilim.github.io/withholding-2027/"
     },
     {
+      "id": "card_new_44_46",
+      "name": "44번째=누진레이더(electricity-trap · t-volt · ko · housing) · 45번째=경조사비 나침반(gyeongjosa-calc · t-gift · ko · other) · 46번째=SplitNote(tip-split-calc · t-split · en · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/electricity-trap/', 'https://koreansumilim.github.io/gyeongjosa-calc/', 'https://koreansumilim.github.io/tip-split-calc/')"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "43개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "46개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 43개 모두 표시",
+      "name": "아이콘·제목 46개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(43종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(46종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -203,7 +215,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 43개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 46개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -245,9 +257,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 43개",
+      "name": "기본 상태 표시: 도구 46개",
       "ok": true,
-      "detail": "도구 43개"
+      "detail": "도구 46개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -263,15 +275,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "43개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "46개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 43개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 46개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 43개"
+      "detail": "조건에 맞는 도구 1개 / 전체 46개"
     },
     {
       "id": "kw_choecho",
@@ -502,6 +514,48 @@
       "detail": "['수령액노트 — 2027 프리랜서 원천징수 3.3% → 2.2% 계산기']"
     },
     {
+      "id": "kw_electricity_brand",
+      "name": "검색 '누진레이더' → 누진레이더 1종",
+      "ok": true,
+      "detail": "['누진레이더 — 2027 전기요금 누진제 ‘함정’ · 가전 추가요금 계산기']"
+    },
+    {
+      "id": "kw_electricity",
+      "name": "검색 '전기요금' → 누진레이더 1종",
+      "ok": true,
+      "detail": "['누진레이더 — 2027 전기요금 누진제 ‘함정’ · 가전 추가요금 계산기']"
+    },
+    {
+      "id": "kw_superuser",
+      "name": "검색 '슈퍼유저' → 누진레이더 1종",
+      "ok": true,
+      "detail": "['누진레이더 — 2027 전기요금 누진제 ‘함정’ · 가전 추가요금 계산기']"
+    },
+    {
+      "id": "kw_gift",
+      "name": "검색 '경조사비' → 경조사비 나침반 1종",
+      "ok": true,
+      "detail": "['경조사비 나침반 — 축의금·조의금 적정액 계산기']"
+    },
+    {
+      "id": "kw_gyeongjosa",
+      "name": "검색 '축의금' → 경조사비 나침반 1종",
+      "ok": true,
+      "detail": "['경조사비 나침반 — 축의금·조의금 적정액 계산기']"
+    },
+    {
+      "id": "kw_billsplit",
+      "name": "검색 'bill split' → SplitNote 1종",
+      "ok": true,
+      "detail": "['SplitNote — Tip & Bill Split Calculator']"
+    },
+    {
+      "id": "kw_tip",
+      "name": "검색 'tip calculator' → SplitNote 1종",
+      "ok": true,
+      "detail": "['SplitNote — Tip & Bill Split Calculator']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -509,15 +563,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 43개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 46개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 27종(빚 탈출 수첩·간이부가세 노트·수령액노트 포함)",
+      "name": "한국어 필터: 29종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반 포함)",
       "ok": true,
-      "detail": "27"
+      "detail": "29"
     },
     {
       "id": "lang_aria",
@@ -527,9 +581,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 13종(11·12·13·18·21·23·29·31·32·36·38·39·42)",
+      "name": "English 필터: 14종(11·12·13·18·21·23·29·31·32·36·38·39·42·46)",
       "ok": true,
-      "detail": "13"
+      "detail": "14"
     },
     {
       "id": "lang_dees",
@@ -539,7 +593,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 43종",
+      "name": "전체 언어 복귀: 46종",
       "ok": true,
       "detail": ""
     },
@@ -557,9 +611,9 @@
     },
     {
       "id": "cat_housing",
-      "name": "주거·대출: 7종(PayoffNote·빚 탈출 수첩 포함)",
+      "name": "주거·대출: 8종(PayoffNote·빚 탈출 수첩·누진레이더 포함)",
       "ok": true,
-      "detail": "7"
+      "detail": "8"
     },
     {
       "id": "cat_seller",
@@ -569,9 +623,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 11종(청년혜택레이더·정미록·Korean Sound Lab 포함)",
+      "name": "기타: 13종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote 포함)",
       "ok": true,
-      "detail": "11"
+      "detail": "13"
     },
     {
       "id": "combo_baby_ko",
@@ -595,11 +649,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 43개"
+      "detail": "조건에 맞는 도구 0개 / 전체 46개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 43종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 46종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -611,7 +665,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 43종 복귀",
+      "name": "Escape → 검색어 지우고 46종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -646,14 +700,14 @@
       "detail": "{'w': 366, 'h': 204}"
     },
     {
-      "id": "desktop_43",
-      "name": "데스크톱: 43개 카드 모두 표시",
+      "id": "desktop_46",
+      "name": "데스크톱: 46개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 43개 = 3열 정렬(15줄, 마지막 줄 1개)",
+      "name": "데스크톱 3열 그리드 · 46개 = 3열 정렬(16줄, 마지막 줄 1개)",
       "ok": true,
       "detail": "3"
     },
@@ -701,7 +755,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 43개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 46개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -789,5 +843,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-26T12:15:02.204426+09:00"
+  "generated_at": "2026-12-27T04:43:55.366365+09:00"
 }
