@@ -20,6 +20,7 @@
   var LANG_ALIAS = {
     ko: '한국어 korean 한국',
     en: 'english 영어 영문',
+    ja: '日本語 japanese 日本 jp',
     de: 'deutsch 독일어 독일 german',
     es: 'español 스페인어 스페인 spanish'
   };
