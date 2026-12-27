@@ -1,13 +1,13 @@
 {
-  "total": 139,
-  "passed": 139,
+  "total": 147,
+  "passed": 147,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "89560"
+      "detail": "91908"
     },
     {
       "id": "sitemap_new",
@@ -46,10 +46,16 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 48개(루트 + 웹툴 47종)",
+      "id": "sitemap_new_1227_zh",
+      "name": "sitemap.xml에 jeongmirok-zh 추가(lastmod 2026-12-27)",
       "ok": true,
-      "detail": "48"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 49개(루트 + 웹툴 48종)",
+      "ok": true,
+      "detail": "49"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -59,25 +65,25 @@
     },
     {
       "id": "title",
-      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록(2027 사주) ·丁未録(2027 四柱推命 日本語版) 포함 · 종전 종수 문자열 제거",
+      "name": "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록(2027 사주) ·丁未録(2027 四柱推命 日本語版)·丁未录(2027 四柱八字 简体中文版) 포함 · 종전 종수 문자열 제거",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_desc_47",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 47종",
+      "id": "meta_desc_48",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 48종",
       "ok": true,
-      "detail": "e, 2027年 丁未の無料四柱推命（四柱・大運・年運・月運・相性）日本語版 丁未録（ていみろく）까지 — 무료로 바로 쓰는 계산기·AI 웹툴 47종을 한곳에서 모았습니다."
+      "detail": "ろく）, 2027 丁未年免费四柱八字排盘（四柱・五行・流年・大运・流月・合盘）简体中文版 丁未录까지 — 무료로 바로 쓰는 계산기·AI 웹툴 48종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
-      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf + mortgage payoff·연금저축 세액공제·연금나침반 + 2027 사주·정미록 + 四柱推命 日本語版 丁未録",
+      "name": "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf + mortgage payoff·연금저축 세액공제·연금나침반 + 2027 사주·정미록 + 四柱推命 日本語版 丁未録 + 四柱八字 简体中文版 丁未录",
       "ok": true,
       "detail": ""
     },
     {
-      "id": "meta_og_47",
-      "name": "og:description 47종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録",
+      "id": "meta_og_48",
+      "name": "og:description 48종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -101,25 +107,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 47개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 URL 포함",
+      "name": "JSON-LD hasPart 48개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录 URL 포함",
       "ok": true,
-      "detail": "47"
+      "detail": "48"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 47종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録",
+      "name": "JSON-LD 설명 48종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 47개",
+      "name": "도구 카드 48개",
       "ok": true,
-      "detail": "47"
+      "detail": "48"
     },
     {
       "id": "card_href_unique",
-      "name": "47개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "48개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -202,20 +208,26 @@
       "detail": "https://koreansumilim.github.io/jeongmirok-jp/"
     },
     {
+      "id": "card_new_48th",
+      "name": "48번째=丁未录 简体中文版(jeongmirok-zh · t-dingwei · zh · other)",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/jeongmirok-zh/"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "47개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "48개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 47개 모두 표시",
+      "name": "아이콘·제목 48개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(47종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(48종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -227,7 +239,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 47개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 48개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -251,9 +263,9 @@
     },
     {
       "id": "lang_chips",
-      "name": "언어 필터 칩: 전체 / 한국어 / English / 日本語 / DE·ES",
+      "name": "언어 필터 칩: 전체 / 한국어 / English / 日本語 / 中文 / DE·ES",
       "ok": true,
-      "detail": "['전체', '한국어', 'English', '日本語', 'DE·ES']"
+      "detail": "['전체', '한국어', 'English', '日本語', '中文', 'DE·ES']"
     },
     {
       "id": "cat_chips",
@@ -269,9 +281,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 47개",
+      "name": "기본 상태 표시: 도구 48개",
       "ok": true,
-      "detail": "도구 47개"
+      "detail": "도구 48개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -287,15 +299,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "47개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "48개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 47개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 48개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 47개"
+      "detail": "조건에 맞는 도구 1개 / 전체 48개"
     },
     {
       "id": "kw_choecho",
@@ -592,6 +604,36 @@
       "detail": "['丁未録（ていみろく） — 2027年 丁未・無料の四柱推命']"
     },
     {
+      "id": "kw_sizibazi",
+      "name": "검색 '四柱八字' → 丁未录(중국어 간체판) 1종",
+      "ok": true,
+      "detail": "['丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字排盘']"
+    },
+    {
+      "id": "kw_bazi",
+      "name": "검색 '八字排盘' → 丁未录(중국어 간체판) 1종",
+      "ok": true,
+      "detail": "['丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字排盘']"
+    },
+    {
+      "id": "kw_liunian",
+      "name": "검색 '流年' → 丁未录(중국어 간체판) 1종",
+      "ok": true,
+      "detail": "['丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字排盘']"
+    },
+    {
+      "id": "kw_hepan",
+      "name": "검색 '合盘' → 丁未录(중국어 간체판) 1종",
+      "ok": true,
+      "detail": "['丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字排盘']"
+    },
+    {
+      "id": "kw_dingweilu",
+      "name": "검색 '丁未录' → 丁未录(중국어 간체판) 1종",
+      "ok": true,
+      "detail": "['丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字排盘']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -599,7 +641,7 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 47개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 48개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
@@ -628,6 +670,12 @@
       "detail": "['丁未録（ていみろく） — 2027年 丁未・無料の四柱推命']"
     },
     {
+      "id": "lang_zh",
+      "name": "中文 필터: 1종(丁未录 简体中文版)",
+      "ok": true,
+      "detail": "['丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字排盘']"
+    },
+    {
       "id": "lang_dees",
       "name": "DE·ES 필터: 3종(독일 2 + 스페인 1)",
       "ok": true,
@@ -635,7 +683,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 47종",
+      "name": "전체 언어 복귀: 48종",
       "ok": true,
       "detail": ""
     },
@@ -665,9 +713,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 14종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録 포함)",
+      "name": "기타: 15종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录 포함)",
       "ok": true,
-      "detail": "14"
+      "detail": "15"
     },
     {
       "id": "combo_baby_ko",
@@ -691,11 +739,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 47개"
+      "detail": "조건에 맞는 도구 0개 / 전체 48개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 47종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 48종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -707,7 +755,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 47종 복귀",
+      "name": "Escape → 검색어 지우고 48종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -742,14 +790,14 @@
       "detail": "{'w': 366, 'h': 204}"
     },
     {
-      "id": "desktop_47",
-      "name": "데스크톱: 47개 카드 모두 표시",
+      "id": "desktop_48",
+      "name": "데스크톱: 48개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 47개 = 3열 정렬(16줄, 마지막 줄 2개)",
+      "name": "데스크톱 3열 그리드 · 48개 = 3열 정렬(16줄, 마지막 줄 3개)",
       "ok": true,
       "detail": "3"
     },
@@ -797,7 +845,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 47개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 48개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -885,5 +933,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-27T10:39:46.267293+09:00"
+  "generated_at": "2026-12-27T15:16:12.256629+09:00"
 }

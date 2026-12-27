@@ -21,6 +21,7 @@
     ko: '한국어 korean 한국',
     en: 'english 영어 영문',
     ja: '日本語 japanese 日本 jp',
+    zh: '简体中文 chinese 中文 中国 汉语',
     de: 'deutsch 독일어 독일 german',
     es: 'español 스페인어 스페인 spanish'
   };

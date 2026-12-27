@@ -253,6 +253,11 @@
   --miroku-ink: #9B3B2F;
   --miroku-dot: #D2604C;
 
+  --dingwei-bg: #FDEFF2;
+  --dingwei-line: #F2C7D3;
+  --dingwei-ink: #8C3A55;
+  --dingwei-dot: #D96A86;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -768,6 +773,7 @@ input {
 .t-gift { --accent-bg: var(--gift-bg); --accent-line: var(--gift-line); --accent-ink: var(--gift-ink); --accent-dot: var(--gift-dot); }
 .t-split { --accent-bg: var(--split-bg); --accent-line: var(--split-line); --accent-ink: var(--split-ink); --accent-dot: var(--split-dot); }
 .t-miroku { --accent-bg: var(--miroku-bg); --accent-line: var(--miroku-line); --accent-ink: var(--miroku-ink); --accent-dot: var(--miroku-dot); }
+.t-dingwei { --accent-bg: var(--dingwei-bg); --accent-line: var(--dingwei-line); --accent-ink: var(--dingwei-ink); --accent-dot: var(--dingwei-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
