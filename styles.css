@@ -258,6 +258,11 @@
   --dingwei-ink: #8C3A55;
   --dingwei-dot: #D96A86;
 
+  --haru-bg: #E9EEF7;
+  --haru-line: #C3CFE6;
+  --haru-ink: #27406E;
+  --haru-dot: #5273B8;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -774,6 +779,7 @@ input {
 .t-split { --accent-bg: var(--split-bg); --accent-line: var(--split-line); --accent-ink: var(--split-ink); --accent-dot: var(--split-dot); }
 .t-miroku { --accent-bg: var(--miroku-bg); --accent-line: var(--miroku-line); --accent-ink: var(--miroku-ink); --accent-dot: var(--miroku-dot); }
 .t-dingwei { --accent-bg: var(--dingwei-bg); --accent-line: var(--dingwei-line); --accent-ink: var(--dingwei-ink); --accent-dot: var(--dingwei-dot); }
+.t-haru { --accent-bg: var(--haru-bg); --accent-line: var(--haru-line); --accent-ink: var(--haru-ink); --accent-dot: var(--haru-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
@@ -842,6 +848,34 @@ input {
 }
 
 .guide-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+/* ---------------------------- Beta tools --------------------------- */
+
+.beta {
+  margin-top: 36px;
+  padding: 24px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--line);
+}
+
+.beta-head {
+  margin-bottom: 16px;
+}
+
+.beta-title {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+.beta-sub {
   margin: 0;
   color: var(--muted);
   font-size: 0.86rem;
@@ -1173,6 +1207,11 @@ input {
 
   .guide-grid {
     gap: 10px;
+  }
+
+  .beta {
+    margin-top: 30px;
+    padding: 20px 16px;
   }
 
   .sll {

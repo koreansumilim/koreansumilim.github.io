@@ -1,13 +1,13 @@
 {
-  "total": 147,
-  "passed": 147,
+  "total": 152,
+  "passed": 152,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "91908"
+      "detail": "93160"
     },
     {
       "id": "sitemap_new",
@@ -52,14 +52,20 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 49개(루트 + 웹툴 48종)",
+      "id": "sitemap_new_1228_haru",
+      "name": "sitemap.xml에 haru(하루시스템 베타) 추가(lastmod 2026-12-28)",
       "ok": true,
-      "detail": "49"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 50개(루트 + 웹툴 48종 + 베타 1종)",
+      "ok": true,
+      "detail": "50"
     },
     {
       "id": "sitemap_root_lastmod",
-      "name": "루트 lastmod 2026-12-27",
+      "name": "루트 lastmod 2026-12-28",
       "ok": true,
       "detail": ""
     },
@@ -778,6 +784,12 @@
       "detail": "{'w': 366, 'cards': 4, 'cols': 1, 'first': 332}"
     },
     {
+      "id": "beta_mobile",
+      "name": "모바일(390): 베타 도구 섹션 1장 · 카드 폭 화면 안 · 제목 '베타 도구'",
+      "ok": true,
+      "detail": "{'w': 332, 'cards': 1, 'h2': '베타 도구'}"
+    },
+    {
       "id": "mobile_no_hscroll",
       "name": "모바일(390px) 가로 스크롤 0",
       "ok": true,
@@ -862,6 +874,24 @@
       "detail": ""
     },
     {
+      "id": "beta_section",
+      "name": "베타 도구 섹션 — 제목 '베타 도구' · '하루시스템 — 베타 체험판' 카드 1장 · 링크 ./haru/ → /haru/",
+      "ok": true,
+      "detail": "{'h2': '베타 도구', 'sub': '새로 만든 도구를 출시 전 무료 체험판으로 먼저 열어 두었어요. 써 보고 의견을 들려주세요.', 'cards': 1, 'href': './haru/', 'path': '/haru/', 'tag': '자기관리 · 베타 체험판', 'h3': '하루시스템 — 베타 체험판', 'p': '자기관리 루틴·할 일을 한 화면에서 — 시간대에 맞춘 오늘의 루틴과 할 일 체크, 오늘 한 줄 기록. 가입·설치 없이 바로 쓰고, 기록은 이 기기에만 저장돼요.', 'inGrid': False, 'gridCount': 48, 'status': '도구 48개'}"
+    },
+    {
+      "id": "beta_separate",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 48종·상태 문구 유지",
+      "ok": true,
+      "detail": "(False, 48, '도구 48개')"
+    },
+    {
+      "id": "beta_desktop_grid",
+      "name": "데스크톱 1280: 베타 카드 그리드 3열 정렬",
+      "ok": true,
+      "detail": "3"
+    },
+    {
       "id": "console_errors",
       "name": "콘솔 에러 0",
       "ok": true,
@@ -933,5 +963,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-27T15:16:12.256629+09:00"
+  "generated_at": "2026-12-28T01:14:25.301579+09:00"
 }

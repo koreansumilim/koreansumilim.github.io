@@ -43,6 +43,7 @@ GIFT_URL = "https://koreansumilim.github.io/gyeongjosa-calc/"
 SPLIT_URL = "https://koreansumilim.github.io/tip-split-calc/"
 MIROKU_URL = "https://koreansumilim.github.io/jeongmirok-jp/"
 ZH_URL = "https://koreansumilim.github.io/jeongmirok-zh/"
+HARU_URL = "https://koreansumilim.github.io/haru/"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):
@@ -141,8 +142,10 @@ def main():
               re.search(rf"<loc>{re.escape(MIROKU_URL)}</loc>\s*<lastmod>2026-12-27</lastmod>", sitemap) is not None)
         check("sitemap_new_1227_zh", "sitemap.xml에 jeongmirok-zh 추가(lastmod 2026-12-27)",
               re.search(rf"<loc>{re.escape(ZH_URL)}</loc>\s*<lastmod>2026-12-27</lastmod>", sitemap) is not None)
-        check("sitemap_count", "sitemap.xml URL 49개(루트 + 웹툴 48종)", len(locs) == 49 and len(set(locs)) == 49, len(locs))
-        check("sitemap_root_lastmod", "루트 lastmod 2026-12-27", re.search(r"<loc>https://koreansumilim\.github\.io/</loc>\s*<lastmod>2026-12-27</lastmod>", sitemap) is not None)
+        check("sitemap_new_1228_haru", "sitemap.xml에 haru(하루시스템 베타) 추가(lastmod 2026-12-28)",
+              re.search(rf"<loc>{re.escape(HARU_URL)}</loc>\s*<lastmod>2026-12-28</lastmod>", sitemap) is not None)
+        check("sitemap_count", "sitemap.xml URL 50개(루트 + 웹툴 48종 + 베타 1종)", len(locs) == 50 and len(set(locs)) == 50, len(locs))
+        check("sitemap_root_lastmod", "루트 lastmod 2026-12-28", re.search(r"<loc>https://koreansumilim\.github\.io/</loc>\s*<lastmod>2026-12-28</lastmod>", sitemap) is not None)
 
         with sync_playwright() as p:
             browser = p.chromium.launch()
@@ -580,6 +583,11 @@ def main():
             check("sll_mobile", "모바일(390) 가이드 섹션: 1열 카드 4장 · 가로 넘침 0",
                   bool(sll_m) and sll_m["cards"] == 4 and sll_m["cols"] == 1 and sll_m["first"] <= 366, sll_m)
 
+            # ---- beta tools section (하루시스템) on mobile ----
+            beta_m = pg.evaluate("""() => { const s = document.querySelector('#beta'); if (!s) return null; const c = s.querySelector('.tool-card'); const r = c.getBoundingClientRect(); return { w: Math.round(r.width), cards: s.querySelectorAll('.tool-card').length, h2: s.querySelector('h2').textContent.trim() }; }""")
+            check("beta_mobile", "모바일(390): 베타 도구 섹션 1장 · 카드 폭 화면 안 · 제목 '베타 도구'",
+                  bool(beta_m) and beta_m["cards"] == 1 and beta_m["w"] <= 366 and beta_m["h2"] == "베타 도구", beta_m)
+
             # ---- mobile no h-scroll while filtered & cards compact ----
             sw = pg.evaluate("document.documentElement.scrollWidth"); iw = pg.evaluate("window.innerWidth")
             check("mobile_no_hscroll", "모바일(390px) 가로 스크롤 0", sw <= iw, f"{sw}/{iw}")
@@ -645,6 +653,34 @@ def main():
             check("sll_desktop_4cols", "데스크톱 1280: 가이드 카드 4열", sll_cols == 4, sll_cols)
             sll_no_h = pg2.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
             check("sll_desktop_no_hscroll", "데스크톱 1280: 가이드 섹션 포함 가로 스크롤 0", sll_no_h)
+
+            # ---- Beta tools section (하루시스템 베타 체험판) ----
+            beta = pg2.evaluate("""() => {
+                const s = document.querySelector('#beta'); if (!s) return null;
+                const card = s.querySelector('.tool-card');
+                return {
+                    h2: s.querySelector('h2') ? s.querySelector('h2').textContent.trim() : '',
+                    sub: s.querySelector('.beta-sub') ? s.querySelector('.beta-sub').textContent.trim() : '',
+                    cards: s.querySelectorAll('.tool-card').length,
+                    href: card ? card.getAttribute('href') : '',
+                    path: card ? new URL(card.href).pathname : '',
+                    tag: card && card.querySelector('.tool-tag') ? card.querySelector('.tool-tag').textContent.trim() : '',
+                    h3: card && card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : '',
+                    p: card && card.querySelector('p') ? card.querySelector('p').textContent.trim() : '',
+                    inGrid: !!s.closest('#cardGrid'),
+                    gridCount: document.querySelectorAll('#cardGrid .tool-card').length,
+                    status: document.querySelector('#finderStatus').textContent.trim(),
+                };
+            }""")
+            check("beta_section", "베타 도구 섹션 — 제목 '베타 도구' · '하루시스템 — 베타 체험판' 카드 1장 · 링크 ./haru/ → /haru/",
+                  bool(beta) and beta["h2"] == "베타 도구" and beta["cards"] == 1 and beta["href"] == "./haru/"
+                  and beta["path"] == "/haru/" and beta["h3"] == "하루시스템 — 베타 체험판" and "자기관리 루틴·할 일" in beta["p"],
+                  beta)
+            check("beta_separate", "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 48종·상태 문구 유지",
+                  bool(beta) and beta["inGrid"] is False and beta["gridCount"] == 48 and beta["status"] == "도구 48개",
+                  beta and (beta["inGrid"], beta["gridCount"], beta["status"]))
+            beta_cols = pg2.evaluate("getComputedStyle(document.querySelector('#beta .card-grid')).gridTemplateColumns.split(' ').length")
+            check("beta_desktop_grid", "데스크톱 1280: 베타 카드 그리드 3열 정렬", beta_cols == 3, beta_cols)
             ctx2.close()
             ctx.close()
 
