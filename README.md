@@ -4,17 +4,17 @@
 
 ## 구성
 
-- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 48종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/日本語/中文/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`)·청년혜택레이더 카드(`t-radar`)·CubeShelf 영문판 카드(`t-shelf`)·PayoffNote 카드(`t-ledger`)·연금나침반 카드(`t-compass`)·오늘의 말씀 한 절 카드(`t-verse`)·Daily Grace Verse 카드(`t-grace`)·차세아낀표 카드(`t-cartax`)·FBALedger 카드(`t-fba`)·Korean Sound Lab 카드(`t-sound`)·빚 탈출 수첩 카드(`t-debt`)·간이부가세 노트 카드(`t-vatnote`)·TaxTally 카드(`t-taxtally`)·수령액노트 카드(`t-withhold`)·누진레이더 카드(`t-volt`)·경조사비 나침반 카드(`t-gift`)·SplitNote 카드(`t-split`)·丁未録 일본어판 카드(`t-miroku`)·丁未录 중국어 간체판 카드(`t-dingwei`) 추가. 2026-12-24 하단에 `Seoul Local Lab 가이드 PDF` 섹션(`#sll`, `.sll-card` 4장 · Ko-fi 실링크) 추가 — 도구 카드(`#cardGrid .tool-card` 48종)와 분리, 헤더 내비에 `서울 가이드` 링크 추가. 2026-12-24 푸터 최상단에 「홈 화면에 추가」 버튼(`a2hs.js`) 추가. 2026-12-28 `베타 도구` 섹션(`#beta`) 추가 — '하루시스템 — 베타 체험판' 카드 1장(`./haru/`, `t-haru`), 기존 `#cardGrid` 48종 검색·필터와 분리.
-- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit`·`t-radar`·`t-shelf`·`t-ledger`·`t-compass`·`t-saju`·`t-cartax`·`t-fba`·`t-sound`·`t-debt`·`t-vatnote`·`t-taxtally`·`t-withhold`·`t-volt`·`t-gift`·`t-split`·`t-miroku`·`t-dingwei` 팔레트 추가 + `.sll`/`.sll-card` 가이드 섹션 스타일(데스크톱 4열 · 태블릿 2열 · 모바일 1열). 2026-12-24 푸터 `[data-a2hs]` 버튼·시트 테마(`--a2hs-*`) 추가. 2026-12-28 `--haru-*`·`.t-haru` 팔레트 + `.beta`/`.beta-head`/`.beta-title`/`.beta-sub` 베타 섹션 스타일 추가.
+- `index.html` — 파스텔 톤 포털 페이지. `<head>`에 네이버 서치어드바이저·Google Search Console HTML 확인 메타태그 포함, 하위 웹툴 51종 카드 링크. 2026-12-24 모바일 첫 화면 UX 개선(1줄 제목+1줄 부제, 긴 소개는 기본 접힘 `설명 보기 ▾/접기 ▴`, 실시간 검색창, 언어 칩 `전체/한국어/English/日本語/中文/DE·ES`, 카테고리 칩 `전체 분야/육아·돌봄/세금·급여/주거·대출/셀러/기타`) + 한입큐브 카드(`t-pistachio`)·하루숨 카드(`t-dusk`)·SeoulTap 카드(`t-transit`)·청년혜택레이더 카드(`t-radar`)·CubeShelf 영문판 카드(`t-shelf`)·PayoffNote 카드(`t-ledger`)·연금나침반 카드(`t-compass`)·오늘의 말씀 한 절 카드(`t-verse`)·Daily Grace Verse 카드(`t-grace`)·차세아낀표 카드(`t-cartax`)·FBALedger 카드(`t-fba`)·Korean Sound Lab 카드(`t-sound`)·빚 탈출 수첩 카드(`t-debt`)·간이부가세 노트 카드(`t-vatnote`)·TaxTally 카드(`t-taxtally`)·수령액노트 카드(`t-withhold`)·누진레이더 카드(`t-volt`)·경조사비 나침반 카드(`t-gift`)·SplitNote 카드(`t-split`)·丁未録 일본어판 카드(`t-miroku`)·丁未录 중국어 간체판 카드(`t-dingwei`)·요금줄임표 카드(`t-mvno`)·보증금지킴표 카드(`t-deposit`)·MarginCart 카드(`t-margincart`) 추가. 2026-12-24 하단에 `Seoul Local Lab 가이드 PDF` 섹션(`#sll`, `.sll-card` 4장 · Ko-fi 실링크) 추가 — 도구 카드(`#cardGrid .tool-card` 51종)와 분리, 헤더 내비에 `서울 가이드` 링크 추가. 2026-12-24 푸터 최상단에 「홈 화면에 추가」 버튼(`a2hs.js`) 추가. 2026-12-28 `베타 도구` 섹션(`#beta`) 추가 — '하루시스템 — 베타 체험판' 카드 1장(`./haru/`, `t-haru`), 기존 `#cardGrid` 48종 검색·필터와 분리.
+- `styles.css` — 포털 스타일(소프트 아이보리 + 파스텔 멀티컬러, 모바일 첫 화면 컴팩트 대응). 2026-12-24 검색·필터(소개 접힘, 검색 박스, 칩 가로 스크롤, 빈 결과 안내), 모바일 컴팩트 카드, `t-pistachio`·`t-dusk`·`t-transit`·`t-radar`·`t-shelf`·`t-ledger`·`t-compass`·`t-saju`·`t-cartax`·`t-fba`·`t-sound`·`t-debt`·`t-vatnote`·`t-taxtally`·`t-withhold`·`t-volt`·`t-gift`·`t-split`·`t-miroku`·`t-dingwei`·`t-mvno`·`t-deposit`·`t-margincart` 팔레트 추가 + `.sll`/`.sll-card` 가이드 섹션 스타일(데스크톱 4열 · 태블릿 2열 · 모바일 1열). 2026-12-24 푸터 `[data-a2hs]` 버튼·시트 테마(`--a2hs-*`) 추가. 2026-12-28 `--haru-*`·`.t-haru`·`--mvno-*`·`--deposit-*`·`--margincart-*` 팔레트 + `.beta`/`.beta-head`/`.beta-title`/`.beta-sub` 베타 섹션 스타일 추가.
 - `app.js` — 실시간 검색(이름+설명+태그+별칭, 다중 키워드 AND, 대소문자·공백 무시) + 언어/카테고리 칩 조합 필터 + 결과 개수·빈 결과 초기화. `/` 단축키로 검색창 포커스, Esc로 검색어 지우기. 외부 요청 없음.
 - `a2hs.js` — 「홈 화면에 추가」 버튼 공통 모듈(무의존성·외부 요청 0, `projects/shared/a2hs.js`와 바이트 동일) — 푸터 최상단에 작은 버튼 1개.
-- `tests/verify_portal.py` — 로컬 Playwright 검증(48개 카드 전수 검색·필터, 첫 화면 배치, 반응형, Seoul Local Lab 가이드 카드 4장, 베타 도구 섹션) → `tests/report.json` (152/152).
+- `tests/verify_portal.py` — 로컬 Playwright 검증(51개 카드 전수 검색·필터, 첫 화면 배치, 반응형, Seoul Local Lab 가이드 카드 4장, 베타 도구 섹션) → `tests/report.json` (160/160).
 - `tests/verify_a2hs.py` — 「홈 화면에 추가」 버튼 로컬 Playwright 검증 → `tests/report_a2hs.json` (46/46).
 - `robots.txt` — 전체 Allow + sitemap.xml 안내.
-- `sitemap.xml` — 루트 + 하위 웹툴 48종 + 베타 1종(haru) URL(총 50 URL · lastmod 2026-12-28).
+- `sitemap.xml` — 루트 + 하위 웹툴 51종 + 베타 1종(haru) URL(총 53 URL · lastmod 2026-12-28).
 - `.nojekyll` — Jekyll 처리 비활성화.
 
-## 연결된 웹툴 (48종)
+## 연결된 웹툴 (51종)
 
 | 도구 | URL |
 | --- | --- |
@@ -66,10 +66,13 @@
 | SplitNote — Tip & Bill Split Calculator (English) | https://koreansumilim.github.io/tip-split-calc/ |
 | 丁未録（ていみろく） — 2027年 丁未・無料の四柱推命（日本語版） | https://koreansumilim.github.io/jeongmirok-jp/ |
 | 丁未录（dīng wèi lù） — 2027 丁未年免费四柱八字（简体中文版） | https://koreansumilim.github.io/jeongmirok-zh/ |
+| 요금줄임표 — 알뜰폰 갈아타기 통신비 절약 계산기 | https://koreansumilim.github.io/mvno-saving-calc/ |
+| 보증금지킴표 — 전월세 보증금 반환 지연이자 · 임차권등기 준비 계산기 | https://koreansumilim.github.io/rental-deposit-return-calc/ |
+| MarginCart — Shopify Profit, Fee & Break-Even ROAS Calculator (English) | https://koreansumilim.github.io/shopify-profit-calc/ |
 
 ## 베타 도구 (1종 · `#beta`)
 
-`#beta` 섹션 — 제목 `베타 도구`. 기존 `#cardGrid`(검색·필터 대상 48종) 밖에 두어 `finderStatus`·필터 개수를 바꾸지 않는다.
+`#beta` 섹션 — 제목 `베타 도구`. 기존 `#cardGrid`(검색·필터 대상 51종) 밖에 두어 `finderStatus`·필터 개수를 바꾸지 않는다.
 
 | 도구 | URL |
 | --- | --- |
