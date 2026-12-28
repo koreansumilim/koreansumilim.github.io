@@ -1,13 +1,13 @@
 {
-  "total": 160,
-  "passed": 160,
+  "total": 161,
+  "passed": 161,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "100501"
+      "detail": "101450"
     },
     {
       "id": "sitemap_new",
@@ -58,6 +58,12 @@
       "detail": ""
     },
     {
+      "id": "sitemap_new_1229_jachi",
+      "name": "sitemap.xml에 jachi(첫 자취생 시스템 베타) 추가(lastmod 2026-12-29)",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "id": "sitemap_new_1228_3",
       "name": "sitemap.xml에 mvno-saving-calc·rental-deposit-return-calc·shopify-profit-calc 추가(lastmod 2026-12-28)",
       "ok": true,
@@ -65,13 +71,13 @@
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 53개(루트 + 웹툴 51종 + 베타 1종)",
+      "name": "sitemap.xml URL 54개(루트 + 웹툴 51종 + 베타 2종)",
       "ok": true,
-      "detail": "53"
+      "detail": "54"
     },
     {
       "id": "sitemap_root_lastmod",
-      "name": "루트 lastmod 2026-12-28",
+      "name": "루트 lastmod 2026-12-29",
       "ok": true,
       "detail": ""
     },
@@ -833,9 +839,9 @@
     },
     {
       "id": "beta_mobile",
-      "name": "모바일(390): 베타 도구 섹션 1장 · 카드 폭 화면 안 · 제목 '베타 도구'",
+      "name": "모바일(390): 베타 도구 섹션 2장(haru·jachi) · 카드 폭 화면 안 · 제목 '베타 도구'",
       "ok": true,
-      "detail": "{'w': 332, 'cards': 1, 'h2': '베타 도구'}"
+      "detail": "{'w': 332, 'cards': 2, 'hrefs': ['./haru/', './jachi/'], 'h2': '베타 도구'}"
     },
     {
       "id": "mobile_no_hscroll",
@@ -923,9 +929,9 @@
     },
     {
       "id": "beta_section",
-      "name": "베타 도구 섹션 — 제목 '베타 도구' · '하루시스템 — 베타 체험판' 카드 1장 · 링크 ./haru/ → /haru/",
+      "name": "베타 도구 섹션 — 제목 '베타 도구' · 하루시스템(./haru/)·첫 자취생 시스템(./jachi/) 카드 2장",
       "ok": true,
-      "detail": "{'h2': '베타 도구', 'sub': '새로 만든 도구를 출시 전 무료 체험판으로 먼저 열어 두었어요. 써 보고 의견을 들려주세요.', 'cards': 1, 'href': './haru/', 'path': '/haru/', 'tag': '자기관리 · 베타 체험판', 'h3': '하루시스템 — 베타 체험판', 'p': '자기관리 루틴·할 일을 한 화면에서 — 시간대에 맞춘 오늘의 루틴과 할 일 체크, 오늘 한 줄 기록. 가입·설치 없이 바로 쓰고, 기록은 이 기기에만 저장돼요.', 'inGrid': False, 'gridCount': 51, 'status': '도구 51개'}"
+      "detail": "{'h2': '베타 도구', 'sub': '새로 만든 도구를 출시 전 무료 체험판으로 먼저 열어 두었어요. 써 보고 의견을 들려주세요.', 'cards': 2, 'list': [{'href': './haru/', 'path': '/haru/', 'tag': '자기관리 · 베타 체험판', 'h3': '하루시스템 — 베타 체험판', 'p': '자기관리 루틴·할 일을 한 화면에서 — 시간대에 맞춘 오늘의 루틴과 할 일 체크, 오늘 한 줄 기록. 가입·설치 없이 바로 쓰고, 기록은 이 기기에만 저장돼요.', 'cls': 'tool-card t-haru'}, {'href': './jachi/', 'path': '/jachi/', 'tag': '자취 준비 · 베타 체험판', 'h3': '첫 자취생 시스템 — 베타 체험판', 'p': '계약 전부터 입주 후 첫 100일까지, 자취 준비를 순서대로 체크해요 — 5단계 체크리스트 50개와 루틴·할 일, 첫 달 예산·공과금 정리. 가입·설치 없이 바로"
     },
     {
       "id": "beta_separate",
@@ -1011,5 +1017,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-28T04:51:30.165531+09:00"
+  "generated_at": "2026-12-29T02:17:34.346397+09:00"
 }

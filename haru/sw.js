@@ -6,7 +6,7 @@
  *
  * 모든 경로는 sw.js 위치 기준 상대경로라 GitHub Pages 하위 경로(/haru/ 등)에서도 그대로 동작합니다.
  */
-const CACHE = 'haru-system-v2';
+const CACHE = 'haru-system-v3';
 const CORE = [
   './',
   './index.html',
@@ -30,7 +30,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))
+        keys.filter((k) => k.startsWith('haru-system-') && k !== CACHE).map((k) => caches.delete(k))
       ))
       .then(() => self.clients.claim())
   );

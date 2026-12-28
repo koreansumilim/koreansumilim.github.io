@@ -263,6 +263,11 @@
   --haru-ink: #27406E;
   --haru-dot: #5273B8;
 
+  --jachi-bg: #E3F1ED;
+  --jachi-line: #B5D8CE;
+  --jachi-ink: #1B4A3E;
+  --jachi-dot: #2E7562;
+
   --mvno-bg: #EBF4EE;
   --mvno-line: #B7D9C7;
   --mvno-ink: #2F6F56;
@@ -795,6 +800,7 @@ input {
 .t-miroku { --accent-bg: var(--miroku-bg); --accent-line: var(--miroku-line); --accent-ink: var(--miroku-ink); --accent-dot: var(--miroku-dot); }
 .t-dingwei { --accent-bg: var(--dingwei-bg); --accent-line: var(--dingwei-line); --accent-ink: var(--dingwei-ink); --accent-dot: var(--dingwei-dot); }
 .t-haru { --accent-bg: var(--haru-bg); --accent-line: var(--haru-line); --accent-ink: var(--haru-ink); --accent-dot: var(--haru-dot); }
+.t-jachi { --accent-bg: var(--jachi-bg); --accent-line: var(--jachi-line); --accent-ink: var(--jachi-ink); --accent-dot: var(--jachi-dot); }
 .t-mvno { --accent-bg: var(--mvno-bg); --accent-line: var(--mvno-line); --accent-ink: var(--mvno-ink); --accent-dot: var(--mvno-dot); }
 .t-deposit { --accent-bg: var(--deposit-bg); --accent-line: var(--deposit-line); --accent-ink: var(--deposit-ink); --accent-dot: var(--deposit-dot); }
 .t-margincart { --accent-bg: var(--margincart-bg); --accent-line: var(--margincart-line); --accent-ink: var(--margincart-ink); --accent-dot: var(--margincart-dot); }

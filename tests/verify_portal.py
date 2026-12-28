@@ -44,6 +44,7 @@ SPLIT_URL = "https://koreansumilim.github.io/tip-split-calc/"
 MIROKU_URL = "https://koreansumilim.github.io/jeongmirok-jp/"
 ZH_URL = "https://koreansumilim.github.io/jeongmirok-zh/"
 HARU_URL = "https://koreansumilim.github.io/haru/"
+JACHI_URL = "https://koreansumilim.github.io/jachi/"
 MVNO_URL = "https://koreansumilim.github.io/mvno-saving-calc/"
 DEPOSIT_URL = "https://koreansumilim.github.io/rental-deposit-return-calc/"
 MARGINCART_URL = "https://koreansumilim.github.io/shopify-profit-calc/"
@@ -147,10 +148,12 @@ def main():
               re.search(rf"<loc>{re.escape(ZH_URL)}</loc>\s*<lastmod>2026-12-27</lastmod>", sitemap) is not None)
         check("sitemap_new_1228_haru", "sitemap.xml에 haru(하루시스템 베타) 추가(lastmod 2026-12-28)",
               re.search(rf"<loc>{re.escape(HARU_URL)}</loc>\s*<lastmod>2026-12-28</lastmod>", sitemap) is not None)
+        check("sitemap_new_1229_jachi", "sitemap.xml에 jachi(첫 자취생 시스템 베타) 추가(lastmod 2026-12-29)",
+              re.search(rf"<loc>{re.escape(JACHI_URL)}</loc>\s*<lastmod>2026-12-29</lastmod>", sitemap) is not None)
         check("sitemap_new_1228_3", "sitemap.xml에 mvno-saving-calc·rental-deposit-return-calc·shopify-profit-calc 추가(lastmod 2026-12-28)",
               all(re.search(rf"<loc>{re.escape(u)}</loc>\s*<lastmod>2026-12-28</lastmod>", sitemap) is not None for u in (MVNO_URL, DEPOSIT_URL, MARGINCART_URL)))
-        check("sitemap_count", "sitemap.xml URL 53개(루트 + 웹툴 51종 + 베타 1종)", len(locs) == 53 and len(set(locs)) == 53, len(locs))
-        check("sitemap_root_lastmod", "루트 lastmod 2026-12-28", re.search(r"<loc>https://koreansumilim\.github\.io/</loc>\s*<lastmod>2026-12-28</lastmod>", sitemap) is not None)
+        check("sitemap_count", "sitemap.xml URL 54개(루트 + 웹툴 51종 + 베타 2종)", len(locs) == 54 and len(set(locs)) == 54, len(locs))
+        check("sitemap_root_lastmod", "루트 lastmod 2026-12-29", re.search(r"<loc>https://koreansumilim\.github\.io/</loc>\s*<lastmod>2026-12-29</lastmod>", sitemap) is not None)
 
         with sync_playwright() as p:
             browser = p.chromium.launch()
@@ -611,10 +614,10 @@ def main():
             check("sll_mobile", "모바일(390) 가이드 섹션: 1열 카드 4장 · 가로 넘침 0",
                   bool(sll_m) and sll_m["cards"] == 4 and sll_m["cols"] == 1 and sll_m["first"] <= 366, sll_m)
 
-            # ---- beta tools section (하루시스템) on mobile ----
-            beta_m = pg.evaluate("""() => { const s = document.querySelector('#beta'); if (!s) return null; const c = s.querySelector('.tool-card'); const r = c.getBoundingClientRect(); return { w: Math.round(r.width), cards: s.querySelectorAll('.tool-card').length, h2: s.querySelector('h2').textContent.trim() }; }""")
-            check("beta_mobile", "모바일(390): 베타 도구 섹션 1장 · 카드 폭 화면 안 · 제목 '베타 도구'",
-                  bool(beta_m) and beta_m["cards"] == 1 and beta_m["w"] <= 366 and beta_m["h2"] == "베타 도구", beta_m)
+            # ---- beta tools section (하루시스템·첫 자취생 시스템) on mobile ----
+            beta_m = pg.evaluate("""() => { const s = document.querySelector('#beta'); if (!s) return null; const cards = [...s.querySelectorAll('.tool-card')]; const w = Math.max(...cards.map(c => c.getBoundingClientRect().width)); return { w: Math.round(w), cards: cards.length, hrefs: cards.map(c => c.getAttribute('href')), h2: s.querySelector('h2').textContent.trim() }; }""")
+            check("beta_mobile", "모바일(390): 베타 도구 섹션 2장(haru·jachi) · 카드 폭 화면 안 · 제목 '베타 도구'",
+                  bool(beta_m) and beta_m["cards"] == 2 and beta_m["w"] <= 366 and beta_m["h2"] == "베타 도구" and beta_m["hrefs"] == ["./haru/", "./jachi/"], beta_m)
 
             # ---- mobile no h-scroll while filtered & cards compact ----
             sw = pg.evaluate("document.documentElement.scrollWidth"); iw = pg.evaluate("window.innerWidth")
@@ -685,24 +688,31 @@ def main():
             # ---- Beta tools section (하루시스템 베타 체험판) ----
             beta = pg2.evaluate("""() => {
                 const s = document.querySelector('#beta'); if (!s) return null;
-                const card = s.querySelector('.tool-card');
+                const cards = [...s.querySelectorAll('.tool-card')].map(card => ({
+                    href: card.getAttribute('href'),
+                    path: new URL(card.href).pathname,
+                    tag: card.querySelector('.tool-tag') ? card.querySelector('.tool-tag').textContent.trim() : '',
+                    h3: card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : '',
+                    p: card.querySelector('p') ? card.querySelector('p').textContent.trim() : '',
+                    cls: card.className,
+                }));
                 return {
                     h2: s.querySelector('h2') ? s.querySelector('h2').textContent.trim() : '',
                     sub: s.querySelector('.beta-sub') ? s.querySelector('.beta-sub').textContent.trim() : '',
-                    cards: s.querySelectorAll('.tool-card').length,
-                    href: card ? card.getAttribute('href') : '',
-                    path: card ? new URL(card.href).pathname : '',
-                    tag: card && card.querySelector('.tool-tag') ? card.querySelector('.tool-tag').textContent.trim() : '',
-                    h3: card && card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : '',
-                    p: card && card.querySelector('p') ? card.querySelector('p').textContent.trim() : '',
+                    cards: cards.length,
+                    list: cards,
                     inGrid: !!s.closest('#cardGrid'),
                     gridCount: document.querySelectorAll('#cardGrid .tool-card').length,
                     status: document.querySelector('#finderStatus').textContent.trim(),
                 };
             }""")
-            check("beta_section", "베타 도구 섹션 — 제목 '베타 도구' · '하루시스템 — 베타 체험판' 카드 1장 · 링크 ./haru/ → /haru/",
-                  bool(beta) and beta["h2"] == "베타 도구" and beta["cards"] == 1 and beta["href"] == "./haru/"
-                  and beta["path"] == "/haru/" and beta["h3"] == "하루시스템 — 베타 체험판" and "자기관리 루틴·할 일" in beta["p"],
+            b0 = beta["list"][0] if beta and beta["cards"] >= 1 else {}
+            b1 = beta["list"][1] if beta and beta["cards"] >= 2 else {}
+            check("beta_section", "베타 도구 섹션 — 제목 '베타 도구' · 하루시스템(./haru/)·첫 자취생 시스템(./jachi/) 카드 2장",
+                  bool(beta) and beta["h2"] == "베타 도구" and beta["cards"] == 2
+                  and b0.get("href") == "./haru/" and b0.get("path") == "/haru/" and b0.get("h3") == "하루시스템 — 베타 체험판" and "자기관리 루틴·할 일" in b0.get("p", "")
+                  and b1.get("href") == "./jachi/" and b1.get("path") == "/jachi/" and b1.get("h3") == "첫 자취생 시스템 — 베타 체험판" and "계약 전부터 입주 후 첫 100일까지, 자취 준비를 순서대로 체크해요" in b1.get("p", "")
+                  and "베타 체험판" in b1.get("tag", "") and "t-jachi" in b1.get("cls", ""),
                   beta)
             check("beta_separate", "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 51종·상태 문구 유지",
                   bool(beta) and beta["inGrid"] is False and beta["gridCount"] == 51 and beta["status"] == "도구 51개",
