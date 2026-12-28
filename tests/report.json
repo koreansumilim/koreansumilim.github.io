@@ -1,13 +1,13 @@
 {
-  "total": 161,
-  "passed": 161,
+  "total": 169,
+  "passed": 169,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "101450"
+      "detail": "108307"
     },
     {
       "id": "sitemap_new",
@@ -70,10 +70,16 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 54개(루트 + 웹툴 51종 + 베타 2종)",
+      "id": "sitemap_new_1229_3",
+      "name": "sitemap.xml에 solar-battery-ev-calc·subscription-audit-calc·saas-metrics-calc 추가(lastmod 2026-12-29)",
       "ok": true,
-      "detail": "54"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 57개(루트 + 웹툴 54종 + 베타 2종)",
+      "ok": true,
+      "detail": "57"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -89,9 +95,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + 51종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + 54종",
       "ok": true,
-      "detail": "문 수를 계산하는 영문 Shopify Profit Calculator MarginCart까지 — 무료로 바로 쓰는 계산기·AI 웹툴 51종을 한곳에서 모았습니다."
+      "detail": "·CAC Payback과 MRR 성장 곡선·시나리오를 계산하는 영문 MetricBench까지 — 무료로 바로 쓰는 계산기·AI 웹툴 54종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -101,7 +107,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 51종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 54종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -125,25 +131,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 51개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 54개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "51"
+      "detail": "54"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 51종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 54종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 51개",
+      "name": "도구 카드 54개",
       "ok": true,
-      "detail": "51"
+      "detail": "54"
     },
     {
       "id": "card_href_unique",
-      "name": "51개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "54개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -238,20 +244,26 @@
       "detail": "('https://koreansumilim.github.io/mvno-saving-calc/', 'https://koreansumilim.github.io/rental-deposit-return-calc/', 'https://koreansumilim.github.io/shopify-profit-calc/')"
     },
     {
+      "id": "card_new_52_54",
+      "name": "52번째=전비나침반(solar-battery-ev-calc · t-evcompass · ko · other) · 53번째=구독다이어트(subscription-audit-calc · t-subdiet · ko · other) · 54번째=MetricBench(saas-metrics-calc · t-saasbench · en · seller)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/solar-battery-ev-calc/', 'https://koreansumilim.github.io/subscription-audit-calc/', 'https://koreansumilim.github.io/saas-metrics-calc/')"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "51개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "54개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 51개 모두 표시",
+      "name": "아이콘·제목 54개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(51종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(54종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -263,7 +275,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 51개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 54개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -305,9 +317,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 51개",
+      "name": "기본 상태 표시: 도구 54개",
       "ok": true,
-      "detail": "도구 51개"
+      "detail": "도구 54개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -323,15 +335,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "51개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "54개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 51개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 54개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 51개"
+      "detail": "조건에 맞는 도구 1개 / 전체 54개"
     },
     {
       "id": "kw_choecho",
@@ -694,6 +706,42 @@
       "detail": "['MarginCart — Shopify Profit, Fee & Break-Even ROAS Calculator']"
     },
     {
+      "id": "kw_evcompass_brand",
+      "name": "검색 '전비나침반' → 전비나침반 1종",
+      "ok": true,
+      "detail": "['전비나침반 — 2027 전기차 보조금·충전비 vs 유류비 계산기']"
+    },
+    {
+      "id": "kw_evsubsidy",
+      "name": "검색 '전기차 보조금' → 전비나침반 1종",
+      "ok": true,
+      "detail": "['전비나침반 — 2027 전기차 보조금·충전비 vs 유류비 계산기']"
+    },
+    {
+      "id": "kw_subdiet_brand",
+      "name": "검색 '구독다이어트' → 구독다이어트 1종",
+      "ok": true,
+      "detail": "['구독다이어트 — 고정 구독료 절약 & 정리 리포트 계산기']"
+    },
+    {
+      "id": "kw_subscription",
+      "name": "검색 '구독료' → 구독다이어트 1종",
+      "ok": true,
+      "detail": "['구독다이어트 — 고정 구독료 절약 & 정리 리포트 계산기']"
+    },
+    {
+      "id": "kw_saasbench_brand",
+      "name": "검색 'MetricBench' → MetricBench 1종",
+      "ok": true,
+      "detail": "['MetricBench — SaaS MRR, ARR, Churn, LTV & CAC Payback Calculator']"
+    },
+    {
+      "id": "kw_saasmetrics",
+      "name": "검색 'saas metrics' → MetricBench 1종",
+      "ok": true,
+      "detail": "['MetricBench — SaaS MRR, ARR, Churn, LTV & CAC Payback Calculator']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -701,15 +749,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 51개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 54개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 31종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표 포함)",
+      "name": "한국어 필터: 33종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트 포함)",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "id": "lang_aria",
@@ -719,9 +767,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 15종(11·12·13·18·21·23·29·31·32·36·38·39·42·46·51)",
+      "name": "English 필터: 16종(11·12·13·18·21·23·29·31·32·36·38·39·42·46·51·54)",
       "ok": true,
-      "detail": "15"
+      "detail": "16"
     },
     {
       "id": "lang_ja",
@@ -743,7 +791,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 51종",
+      "name": "전체 언어 복귀: 54종",
       "ok": true,
       "detail": ""
     },
@@ -767,15 +815,15 @@
     },
     {
       "id": "cat_seller",
-      "name": "셀러: 8종(FBALedger·MarginCart 포함)",
+      "name": "셀러: 9종(FBALedger·MarginCart·MetricBench 포함)",
       "ok": true,
-      "detail": "8"
+      "detail": "9"
     },
     {
       "id": "cat_other",
-      "name": "기타: 16종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표 포함)",
+      "name": "기타: 18종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트 포함)",
       "ok": true,
-      "detail": "16"
+      "detail": "18"
     },
     {
       "id": "combo_baby_ko",
@@ -799,11 +847,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 51개"
+      "detail": "조건에 맞는 도구 0개 / 전체 54개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 51종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 54종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -815,7 +863,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 51종 복귀",
+      "name": "Escape → 검색어 지우고 54종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -857,13 +905,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 51개 카드 모두 표시",
+      "name": "데스크톱: 54개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 51개 = 3열 정렬(17줄, 마지막 줄 3개)",
+      "name": "데스크톱 3열 그리드 · 54개 = 3열 정렬(18줄, 마지막 줄 3개)",
       "ok": true,
       "detail": "3"
     },
@@ -911,7 +959,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 51개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 54개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -935,9 +983,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 51종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 54종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 51, '도구 51개')"
+      "detail": "(False, 54, '도구 54개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1017,5 +1065,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-29T02:17:34.346397+09:00"
+  "generated_at": "2026-12-29T04:44:29.183807+09:00"
 }

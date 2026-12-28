@@ -283,6 +283,21 @@
   --margincart-ink: #245B8A;
   --margincart-dot: #6BA7D8;
 
+  --evcompass-bg: #E4F5EE;
+  --evcompass-line: #B5DFD0;
+  --evcompass-ink: #256B5A;
+  --evcompass-dot: #5AA994;
+
+  --subdiet-bg: #FDEFE5;
+  --subdiet-line: #F4CFBC;
+  --subdiet-ink: #A85A40;
+  --subdiet-dot: #E58C6C;
+
+  --saasbench-bg: #E8EFF7;
+  --saasbench-line: #BFD3E8;
+  --saasbench-ink: #2F5580;
+  --saasbench-dot: #6B8FBC;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -804,6 +819,9 @@ input {
 .t-mvno { --accent-bg: var(--mvno-bg); --accent-line: var(--mvno-line); --accent-ink: var(--mvno-ink); --accent-dot: var(--mvno-dot); }
 .t-deposit { --accent-bg: var(--deposit-bg); --accent-line: var(--deposit-line); --accent-ink: var(--deposit-ink); --accent-dot: var(--deposit-dot); }
 .t-margincart { --accent-bg: var(--margincart-bg); --accent-line: var(--margincart-line); --accent-ink: var(--margincart-ink); --accent-dot: var(--margincart-dot); }
+.t-evcompass { --accent-bg: var(--evcompass-bg); --accent-line: var(--evcompass-line); --accent-ink: var(--evcompass-ink); --accent-dot: var(--evcompass-dot); }
+.t-subdiet { --accent-bg: var(--subdiet-bg); --accent-line: var(--subdiet-line); --accent-ink: var(--subdiet-ink); --accent-dot: var(--subdiet-dot); }
+.t-saasbench { --accent-bg: var(--saasbench-bg); --accent-line: var(--saasbench-line); --accent-ink: var(--saasbench-ink); --accent-dot: var(--saasbench-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
