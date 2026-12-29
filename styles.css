@@ -313,6 +313,21 @@
   --rentscale-ink: #8A4A34;
   --rentscale-dot: #9DBBAE;
 
+  --mileage-bg: #DCEFE6;
+  --mileage-line: #B4D9C8;
+  --mileage-ink: #274C3C;
+  --mileage-dot: #F2D477;
+
+  --isa-bg: #EEE8F8;
+  --isa-line: #D3C7E3;
+  --isa-ink: #43336B;
+  --isa-dot: #FFD2B0;
+
+  --driveledger-bg: #E6EEF7;
+  --driveledger-line: #BCD0E6;
+  --driveledger-ink: #2C4C72;
+  --driveledger-dot: #BFD9CE;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -840,6 +855,9 @@ input {
 .t-sumteum { --accent-bg: var(--sumteum-bg); --accent-line: var(--sumteum-line); --accent-ink: var(--sumteum-ink); --accent-dot: var(--sumteum-dot); }
 .t-bidmargin { --accent-bg: var(--bidmargin-bg); --accent-line: var(--bidmargin-line); --accent-ink: var(--bidmargin-ink); --accent-dot: var(--bidmargin-dot); }
 .t-rentscale { --accent-bg: var(--rentscale-bg); --accent-line: var(--rentscale-line); --accent-ink: var(--rentscale-ink); --accent-dot: var(--rentscale-dot); }
+.t-mileage { --accent-bg: var(--mileage-bg); --accent-line: var(--mileage-line); --accent-ink: var(--mileage-ink); --accent-dot: var(--mileage-dot); }
+.t-isa { --accent-bg: var(--isa-bg); --accent-line: var(--isa-line); --accent-ink: var(--isa-ink); --accent-dot: var(--isa-dot); }
+.t-driveledger { --accent-bg: var(--driveledger-bg); --accent-line: var(--driveledger-line); --accent-ink: var(--driveledger-ink); --accent-dot: var(--driveledger-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
