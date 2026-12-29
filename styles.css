@@ -303,6 +303,16 @@
   --sumteum-ink: #566B5C;
   --sumteum-dot: #AE9EC9;
 
+  --bidmargin-bg: #E3F3EC;
+  --bidmargin-line: #BFE3D8;
+  --bidmargin-ink: #1F5C53;
+  --bidmargin-dot: #E9D48C;
+
+  --rentscale-bg: #FBE6DC;
+  --rentscale-line: #EFC4B2;
+  --rentscale-ink: #8A4A34;
+  --rentscale-dot: #9DBBAE;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -828,6 +838,8 @@ input {
 .t-subdiet { --accent-bg: var(--subdiet-bg); --accent-line: var(--subdiet-line); --accent-ink: var(--subdiet-ink); --accent-dot: var(--subdiet-dot); }
 .t-saasbench { --accent-bg: var(--saasbench-bg); --accent-line: var(--saasbench-line); --accent-ink: var(--saasbench-ink); --accent-dot: var(--saasbench-dot); }
 .t-sumteum { --accent-bg: var(--sumteum-bg); --accent-line: var(--sumteum-line); --accent-ink: var(--sumteum-ink); --accent-dot: var(--sumteum-dot); }
+.t-bidmargin { --accent-bg: var(--bidmargin-bg); --accent-line: var(--bidmargin-line); --accent-ink: var(--bidmargin-ink); --accent-dot: var(--bidmargin-dot); }
+.t-rentscale { --accent-bg: var(--rentscale-bg); --accent-line: var(--rentscale-line); --accent-ink: var(--rentscale-ink); --accent-dot: var(--rentscale-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
