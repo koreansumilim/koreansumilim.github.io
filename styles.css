@@ -298,6 +298,11 @@
   --saasbench-ink: #2F5580;
   --saasbench-dot: #6B8FBC;
 
+  --sumteum-bg: #F3EEE2;
+  --sumteum-line: #DCD2BE;
+  --sumteum-ink: #566B5C;
+  --sumteum-dot: #AE9EC9;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -822,6 +827,7 @@ input {
 .t-evcompass { --accent-bg: var(--evcompass-bg); --accent-line: var(--evcompass-line); --accent-ink: var(--evcompass-ink); --accent-dot: var(--evcompass-dot); }
 .t-subdiet { --accent-bg: var(--subdiet-bg); --accent-line: var(--subdiet-line); --accent-ink: var(--subdiet-ink); --accent-dot: var(--subdiet-dot); }
 .t-saasbench { --accent-bg: var(--saasbench-bg); --accent-line: var(--saasbench-line); --accent-ink: var(--saasbench-ink); --accent-dot: var(--saasbench-dot); }
+.t-sumteum { --accent-bg: var(--sumteum-bg); --accent-line: var(--sumteum-line); --accent-ink: var(--sumteum-ink); --accent-dot: var(--sumteum-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
