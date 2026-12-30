@@ -1,13 +1,13 @@
 {
-  "total": 197,
-  "passed": 197,
+  "total": 203,
+  "passed": 203,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "124120"
+      "detail": "128979"
     },
     {
       "id": "sitemap_new",
@@ -94,14 +94,20 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 63개(루트 + 웹툴 60종 + 베타 2종)",
+      "id": "sitemap_new_1231",
+      "name": "sitemap.xml에 housing-subscription-score-calc(청약나침반)·dca-compound-calc(CompoundSeed) 추가(lastmod 2026-12-31)",
       "ok": true,
-      "detail": "63"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 65개(루트 + 웹툴 62종 + 베타 2종)",
+      "ok": true,
+      "detail": "65"
     },
     {
       "id": "sitemap_root_lastmod",
-      "name": "루트 lastmod 2026-12-30",
+      "name": "루트 lastmod 2026-12-31",
       "ok": true,
       "detail": ""
     },
@@ -113,9 +119,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 60종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 62종",
       "ok": true,
-      "detail": "les tax·추가 상환 절감·연도별 상환표·CSV를 계산하는 영문 DriveLedger까지 — 무료로 바로 쓰는 계산기·AI 웹툴 60종을 한곳에서 모았습니다."
+      "detail": "문 DCA & Compound Interest Calculator CompoundSeed까지 — 무료로 바로 쓰는 계산기·AI 웹툴 62종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -125,7 +131,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 60종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 62종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -149,25 +155,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 60개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 62개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "60"
+      "detail": "62"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 60종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 62종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 60개",
+      "name": "도구 카드 62개",
       "ok": true,
-      "detail": "60"
+      "detail": "62"
     },
     {
       "id": "card_href_unique",
-      "name": "60개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "62개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -286,20 +292,26 @@
       "detail": "('https://koreansumilim.github.io/car-insurance-rebate-calc/', 'https://koreansumilim.github.io/isa-tax-saving-calc/', 'https://koreansumilim.github.io/auto-loan-calc/')"
     },
     {
+      "id": "card_new_61_62",
+      "name": "61번째=청약나침반(housing-subscription-score-calc · t-cheongyak · ko · housing) · 62번째=CompoundSeed(dca-compound-calc · t-compoundseed · en · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/housing-subscription-score-calc/', 'https://koreansumilim.github.io/dca-compound-calc/')"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "60개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "62개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 60개 모두 표시",
+      "name": "아이콘·제목 62개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(60종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(62종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -311,7 +323,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 60개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 62개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -353,9 +365,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 60개",
+      "name": "기본 상태 표시: 도구 62개",
       "ok": true,
-      "detail": "도구 60개"
+      "detail": "도구 62개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -371,15 +383,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "60개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "62개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 60개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 62개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 60개"
+      "detail": "조건에 맞는 도구 1개 / 전체 62개"
     },
     {
       "id": "kw_choecho",
@@ -539,9 +551,9 @@
     },
     {
       "id": "kw_biweekly",
-      "name": "검색 'biweekly' → PayoffNote 1종",
+      "name": "검색 'biweekly' → PayoffNote + CompoundSeed 2종(격주 상환·격주 적립)",
       "ok": true,
-      "detail": "['PayoffNote — Mortgage Payoff & Extra Payment Calculator']"
+      "detail": "['PayoffNote — Mortgage Payoff & Extra Payment Calculator', 'CompoundSeed — DCA & Compound Interest Growth Calculator']"
     },
     {
       "id": "kw_saju_brand",
@@ -910,6 +922,30 @@
       "detail": "['DriveLedger — US Auto Loan, Trade-In & Sales Tax Calculator']"
     },
     {
+      "id": "kw_cheongyak_brand",
+      "name": "검색 '청약나침반' → 청약나침반 1종",
+      "ok": true,
+      "detail": "['청약나침반 — 2027 주택청약 가점 계산기 (84점 만점)']"
+    },
+    {
+      "id": "kw_cheongyak_score",
+      "name": "검색 '청약 가점' → 청약나침반 1종",
+      "ok": true,
+      "detail": "['청약나침반 — 2027 주택청약 가점 계산기 (84점 만점)']"
+    },
+    {
+      "id": "kw_compoundseed_brand",
+      "name": "검색 'CompoundSeed' → CompoundSeed 1종",
+      "ok": true,
+      "detail": "['CompoundSeed — DCA & Compound Interest Growth Calculator']"
+    },
+    {
+      "id": "kw_compound_interest",
+      "name": "검색 'compound interest' → CompoundSeed 1종",
+      "ok": true,
+      "detail": "['CompoundSeed — DCA & Compound Interest Growth Calculator']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -917,15 +953,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 60개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 62개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 37종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트 포함)",
+      "name": "한국어 필터: 38종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트 포함)",
       "ok": true,
-      "detail": "37"
+      "detail": "38"
     },
     {
       "id": "lang_aria",
@@ -935,9 +971,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 18종(11·12·13·18·21·23·29·31·32·36·38·39·42·46·51·54·56·60)",
+      "name": "English 필터: 19종(11·12·13·18·21·23·29·31·32·36·38·39·42·46·51·54·56·60·62)",
       "ok": true,
-      "detail": "18"
+      "detail": "19"
     },
     {
       "id": "lang_ja",
@@ -959,7 +995,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 60종",
+      "name": "전체 언어 복귀: 62종",
       "ok": true,
       "detail": ""
     },
@@ -977,9 +1013,9 @@
     },
     {
       "id": "cat_housing",
-      "name": "주거·대출: 10종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울 포함)",
+      "name": "주거·대출: 11종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울·청약나침반 포함)",
       "ok": true,
-      "detail": "10"
+      "detail": "11"
     },
     {
       "id": "cat_seller",
@@ -989,9 +1025,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 21종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger 포함)",
+      "name": "기타: 22종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed 포함)",
       "ok": true,
-      "detail": "21"
+      "detail": "22"
     },
     {
       "id": "combo_baby_ko",
@@ -1015,11 +1051,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 60개"
+      "detail": "조건에 맞는 도구 0개 / 전체 62개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 60종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 62종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1031,7 +1067,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 60종 복귀",
+      "name": "Escape → 검색어 지우고 62종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1073,13 +1109,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 60개 카드 모두 표시",
+      "name": "데스크톱: 62개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 60개 = 3열 정렬(20줄, 마지막 줄 3개)",
+      "name": "데스크톱 3열 그리드 · 62개 = 3열 정렬(21줄, 마지막 줄 2개)",
       "ok": true,
       "detail": "3"
     },
@@ -1127,7 +1163,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 60개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 62개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1151,9 +1187,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 60종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 62종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 60, '도구 60개')"
+      "detail": "(False, 62, '도구 62개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1233,5 +1269,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-30T04:55:45.174621+09:00"
+  "generated_at": "2026-12-31T05:18:31.309155+09:00"
 }

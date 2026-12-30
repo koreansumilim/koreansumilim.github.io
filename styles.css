@@ -328,6 +328,18 @@
   --driveledger-ink: #2C4C72;
   --driveledger-dot: #BFD9CE;
 
+  /* 61. 청약나침반 — 린넨 아이보리 · 파인 틸 · 살구 · 머스터드 */
+  --cheongyak-bg: #DDEBE4;
+  --cheongyak-line: #B9D6C9;
+  --cheongyak-ink: #274E43;
+  --cheongyak-dot: #E0946C;
+
+  /* 62. CompoundSeed — 민트 · 라벤더 */
+  --compoundseed-bg: #E9E3FB;
+  --compoundseed-line: #CFC6F2;
+  --compoundseed-ink: #5142A8;
+  --compoundseed-dot: #8FD3BE;
+
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
   --radius-lg: 24px;
@@ -858,6 +870,8 @@ input {
 .t-mileage { --accent-bg: var(--mileage-bg); --accent-line: var(--mileage-line); --accent-ink: var(--mileage-ink); --accent-dot: var(--mileage-dot); }
 .t-isa { --accent-bg: var(--isa-bg); --accent-line: var(--isa-line); --accent-ink: var(--isa-ink); --accent-dot: var(--isa-dot); }
 .t-driveledger { --accent-bg: var(--driveledger-bg); --accent-line: var(--driveledger-line); --accent-ink: var(--driveledger-ink); --accent-dot: var(--driveledger-dot); }
+.t-cheongyak { --accent-bg: var(--cheongyak-bg); --accent-line: var(--cheongyak-line); --accent-ink: var(--cheongyak-ink); --accent-dot: var(--cheongyak-dot); }
+.t-compoundseed { --accent-bg: var(--compoundseed-bg); --accent-line: var(--compoundseed-line); --accent-ink: var(--compoundseed-ink); --accent-dot: var(--compoundseed-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
