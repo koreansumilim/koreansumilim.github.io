@@ -357,6 +357,11 @@
   --krmargin-line: #C6D8F0;
   --krmargin-ink: #2C5694;
   --krmargin-dot: #86AEE4;
+  /* 67. StayMargin — 테라코타 · 살구 · 세이지 */
+  --staymargin-bg: #FCEEE1;
+  --staymargin-line: #EBC8AC;
+  --staymargin-ink: #8A4526;
+  --staymargin-dot: #7FA88A;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -894,6 +899,7 @@ input {
 .t-cafe { --accent-bg: var(--cafe-bg); --accent-line: var(--cafe-line); --accent-ink: var(--cafe-ink); --accent-dot: var(--cafe-dot); }
 .t-petcost { --accent-bg: var(--petcost-bg); --accent-line: var(--petcost-line); --accent-ink: var(--petcost-ink); --accent-dot: var(--petcost-dot); }
 .t-krmargin { --accent-bg: var(--krmargin-bg); --accent-line: var(--krmargin-line); --accent-ink: var(--krmargin-ink); --accent-dot: var(--krmargin-dot); }
+.t-staymargin { --accent-bg: var(--staymargin-bg); --accent-line: var(--staymargin-line); --accent-ink: var(--staymargin-ink); --accent-dot: var(--staymargin-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 

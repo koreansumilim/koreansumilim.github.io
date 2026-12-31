@@ -1,13 +1,13 @@
 {
-  "total": 218,
-  "passed": 218,
+  "total": 224,
+  "passed": 224,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "140588"
+      "detail": "144281"
     },
     {
       "id": "sitemap_new",
@@ -112,10 +112,16 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 69개(루트 + 웹툴 66종 + 베타 2종)",
+      "id": "sitemap_new_2027_0101_en",
+      "name": "sitemap.xml에 airbnb-profit-calc(StayMargin) 추가(lastmod 2027-01-01)",
       "ok": true,
-      "detail": "69"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 70개(루트 + 웹툴 67종 + 베타 2종)",
+      "ok": true,
+      "detail": "70"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -131,9 +137,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + 66종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 67종",
       "ok": true,
-      "detail": "손익분기 최소가·목표 마진 권장가를 한 화면에서 비교하는 오픈마켓 마진 비교기 마진 한눈까지 — 무료로 바로 쓰는 계산기·AI 웹툴 66종을 한곳에서 모았습니다."
+      "detail": "순마진·손익분기 점유율과 40~85% 점유율 시나리오를 계산하는 영문 StayMargin까지 — 무료로 바로 쓰는 계산기·AI 웹툴 67종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -143,7 +149,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 66종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 67종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -167,25 +173,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 66개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 67개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "66"
+      "detail": "67"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 66종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 67종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 66개",
+      "name": "도구 카드 67개",
       "ok": true,
-      "detail": "66"
+      "detail": "67"
     },
     {
       "id": "card_href_unique",
-      "name": "66개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "67개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -322,20 +328,26 @@
       "detail": "('https://koreansumilim.github.io/pet-shop-cost-calc/', 'https://koreansumilim.github.io/kr-market-margin-calc/')"
     },
     {
+      "id": "card_new_67th",
+      "name": "67번째=StayMargin(airbnb-profit-calc · t-staymargin · en · other) — Airbnb·단기임대 수익 계산기",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 67)"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "66개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "67개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 66개 모두 표시",
+      "name": "아이콘·제목 67개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(66종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(67종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -347,7 +359,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 66개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 67개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -389,9 +401,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 66개",
+      "name": "기본 상태 표시: 도구 67개",
       "ok": true,
-      "detail": "도구 66개"
+      "detail": "도구 67개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -407,15 +419,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "66개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "67개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 66개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 67개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 66개"
+      "detail": "조건에 맞는 도구 1개 / 전체 67개"
     },
     {
       "id": "kw_choecho",
@@ -1036,6 +1048,30 @@
       "detail": "['마진 한눈 — 오픈마켓 마진 비교기 (쿠팡·G마켓·옥션·스마트스토어·11번가)']"
     },
     {
+      "id": "kw_staymargin_brand",
+      "name": "검색 'StayMargin' → StayMargin 1종",
+      "ok": true,
+      "detail": "['StayMargin — Airbnb & Short-Term Rental Profit Calculator']"
+    },
+    {
+      "id": "kw_staymargin_airbnb",
+      "name": "검색 'Airbnb' → StayMargin 1종",
+      "ok": true,
+      "detail": "['StayMargin — Airbnb & Short-Term Rental Profit Calculator']"
+    },
+    {
+      "id": "kw_staymargin_ko",
+      "name": "검색 '에어비앤비' → StayMargin 1종",
+      "ok": true,
+      "detail": "['StayMargin — Airbnb & Short-Term Rental Profit Calculator']"
+    },
+    {
+      "id": "kw_staymargin_host",
+      "name": "검색 '호스트' → StayMargin 1종",
+      "ok": true,
+      "detail": "['StayMargin — Airbnb & Short-Term Rental Profit Calculator']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -1043,7 +1079,7 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 66개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 67개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1061,9 +1097,9 @@
     },
     {
       "id": "lang_en",
-      "name": "English 필터: 19종(11·12·13·18·21·23·29·31·32·36·38·39·42·46·51·54·56·60·62)",
+      "name": "English 필터: 20종(11·12·13·18·21·23·29·31·32·36·38·39·42·46·51·54·56·60·62·67)",
       "ok": true,
-      "detail": "19"
+      "detail": "20"
     },
     {
       "id": "lang_ja",
@@ -1085,7 +1121,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 66종",
+      "name": "전체 언어 복귀: 67종",
       "ok": true,
       "detail": ""
     },
@@ -1115,9 +1151,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 25종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈·멍냥 요금 계산기 포함)",
+      "name": "기타: 26종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈·멍냥 요금 계산기·StayMargin 포함)",
       "ok": true,
-      "detail": "25"
+      "detail": "26"
     },
     {
       "id": "combo_baby_ko",
@@ -1141,11 +1177,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 66개"
+      "detail": "조건에 맞는 도구 0개 / 전체 67개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 66종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 67종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1157,7 +1193,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 66종 복귀",
+      "name": "Escape → 검색어 지우고 67종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1199,13 +1235,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 66개 카드 모두 표시",
+      "name": "데스크톱: 67개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 66개 = 3열 정렬(22줄, 마지막 줄 3개)",
+      "name": "데스크톱 3열 그리드 · 67개 = 3열 정렬(23줄, 마지막 줄 1개)",
       "ok": true,
       "detail": "3"
     },
@@ -1253,7 +1289,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 66개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 67개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1277,9 +1313,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 66종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 67종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 66, '도구 66개')"
+      "detail": "(False, 67, '도구 67개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1359,5 +1395,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2027-01-01T04:25:01.504427+09:00"
+  "generated_at": "2027-01-01T05:04:56.246638+09:00"
 }
