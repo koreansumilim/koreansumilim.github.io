@@ -339,6 +339,14 @@
   --compoundseed-line: #CFC6F2;
   --compoundseed-ink: #5142A8;
   --compoundseed-dot: #8FD3BE;
+  --academy-bg: #E7F1EA;
+  --academy-line: #C4DDCC;
+  --academy-ink: #2E5D4A;
+  --academy-dot: #E3C77A;
+  --cafe-bg: #F6E9D5;
+  --cafe-line: #E6CFAF;
+  --cafe-ink: #6A4423;
+  --cafe-dot: #C9863F;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -872,6 +880,8 @@ input {
 .t-driveledger { --accent-bg: var(--driveledger-bg); --accent-line: var(--driveledger-line); --accent-ink: var(--driveledger-ink); --accent-dot: var(--driveledger-dot); }
 .t-cheongyak { --accent-bg: var(--cheongyak-bg); --accent-line: var(--cheongyak-line); --accent-ink: var(--cheongyak-ink); --accent-dot: var(--cheongyak-dot); }
 .t-compoundseed { --accent-bg: var(--compoundseed-bg); --accent-line: var(--compoundseed-line); --accent-ink: var(--compoundseed-ink); --accent-dot: var(--compoundseed-dot); }
+.t-academy { --accent-bg: var(--academy-bg); --accent-line: var(--academy-line); --accent-ink: var(--academy-ink); --accent-dot: var(--academy-dot); }
+.t-cafe { --accent-bg: var(--cafe-bg); --accent-line: var(--cafe-line); --accent-ink: var(--cafe-ink); --accent-dot: var(--cafe-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 

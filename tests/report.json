@@ -1,13 +1,13 @@
 {
-  "total": 203,
-  "passed": 203,
+  "total": 210,
+  "passed": 210,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "128979"
+      "detail": "134115"
     },
     {
       "id": "sitemap_new",
@@ -100,10 +100,16 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 65개(루트 + 웹툴 62종 + 베타 2종)",
+      "id": "sitemap_new_1231_team3",
+      "name": "sitemap.xml에 academy-notice(학원 안내문 생성기)·cafe-cost-calc(카페 원가계산기) 추가(lastmod 2026-12-31)",
       "ok": true,
-      "detail": "65"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 67개(루트 + 웹툴 64종 + 베타 2종)",
+      "ok": true,
+      "detail": "67"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -119,9 +125,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 62종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 64종",
       "ok": true,
-      "detail": "문 DCA & Compound Interest Calculator CompoundSeed까지 — 무료로 바로 쓰는 계산기·AI 웹툴 62종을 한곳에서 모았습니다."
+      "detail": "페 메뉴 1잔 원가·마진·목표 판매가·손익분기 잔 수를 계산하는 카페 원가계산기 한잔 셈까지 — 무료로 바로 쓰는 계산기·AI 웹툴 64종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -131,7 +137,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 62종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 64종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -155,25 +161,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 62개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 64개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "62"
+      "detail": "64"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 62종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 64종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 62개",
+      "name": "도구 카드 64개",
       "ok": true,
-      "detail": "62"
+      "detail": "64"
     },
     {
       "id": "card_href_unique",
-      "name": "62개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "64개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -298,20 +304,26 @@
       "detail": "('https://koreansumilim.github.io/housing-subscription-score-calc/', 'https://koreansumilim.github.io/dca-compound-calc/')"
     },
     {
+      "id": "card_new_63_64",
+      "name": "63번째=안내문 한 장(academy-notice · t-academy · ko · other) · 64번째=한잔 셈(cafe-cost-calc · t-cafe · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/academy-notice/', 'https://koreansumilim.github.io/cafe-cost-calc/')"
+    },
+    {
       "id": "card_data_attrs",
-      "name": "62개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "64개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 62개 모두 표시",
+      "name": "아이콘·제목 64개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(62종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(64종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -323,7 +335,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 62개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 64개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -365,9 +377,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 62개",
+      "name": "기본 상태 표시: 도구 64개",
       "ok": true,
-      "detail": "도구 62개"
+      "detail": "도구 64개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -383,15 +395,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "62개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "64개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 62개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 64개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 62개"
+      "detail": "조건에 맞는 도구 1개 / 전체 64개"
     },
     {
       "id": "kw_choecho",
@@ -946,6 +958,36 @@
       "detail": "['CompoundSeed — DCA & Compound Interest Growth Calculator']"
     },
     {
+      "id": "kw_academy_brand",
+      "name": "검색 '학원 안내문' → 안내문 한 장 1종",
+      "ok": true,
+      "detail": "['학원 안내문 생성기 — 학부모 안내문 1분 완성 (안내문 한 장)']"
+    },
+    {
+      "id": "kw_academy_refund",
+      "name": "검색 '교습비 환불 기준' → 안내문 한 장 1종",
+      "ok": true,
+      "detail": "['학원 안내문 생성기 — 학부모 안내문 1분 완성 (안내문 한 장)']"
+    },
+    {
+      "id": "kw_cafecalc_brand",
+      "name": "검색 '한잔 셈' → 한잔 셈 1종",
+      "ok": true,
+      "detail": "['카페 원가계산기 — 한 잔 원가·마진·권장 판매가 계산 (한잔 셈)']"
+    },
+    {
+      "id": "kw_cafecalc",
+      "name": "검색 '카페 원가계산기' → 한잔 셈 1종",
+      "ok": true,
+      "detail": "['카페 원가계산기 — 한 잔 원가·마진·권장 판매가 계산 (한잔 셈)']"
+    },
+    {
+      "id": "kw_cafecalc_bep",
+      "name": "검색 '원재료' → 한잔 셈 1종",
+      "ok": true,
+      "detail": "['카페 원가계산기 — 한 잔 원가·마진·권장 판매가 계산 (한잔 셈)']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -953,15 +995,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 62개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 64개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 38종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트 포함)",
+      "name": "한국어 필터: 40종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈 포함)",
       "ok": true,
-      "detail": "38"
+      "detail": "40"
     },
     {
       "id": "lang_aria",
@@ -995,7 +1037,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 62종",
+      "name": "전체 언어 복귀: 64종",
       "ok": true,
       "detail": ""
     },
@@ -1025,9 +1067,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 22종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed 포함)",
+      "name": "기타: 24종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈 포함)",
       "ok": true,
-      "detail": "22"
+      "detail": "24"
     },
     {
       "id": "combo_baby_ko",
@@ -1051,11 +1093,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 62개"
+      "detail": "조건에 맞는 도구 0개 / 전체 64개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 62종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 64종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1067,7 +1109,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 62종 복귀",
+      "name": "Escape → 검색어 지우고 64종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1109,13 +1151,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 62개 카드 모두 표시",
+      "name": "데스크톱: 64개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 62개 = 3열 정렬(21줄, 마지막 줄 2개)",
+      "name": "데스크톱 3열 그리드 · 64개 = 3열 정렬(21줄, 마지막 줄 1개)",
       "ok": true,
       "detail": "3"
     },
@@ -1163,7 +1205,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 62개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 64개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1187,9 +1229,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 62종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 64종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 62, '도구 62개')"
+      "detail": "(False, 64, '도구 64개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1269,5 +1311,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2026-12-31T05:18:31.309155+09:00"
+  "generated_at": "2026-12-31T12:10:23.318054+09:00"
 }
