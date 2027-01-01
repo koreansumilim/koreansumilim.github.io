@@ -482,6 +482,11 @@
   --markdown-line: #E4E1D6;
   --markdown-ink: #0E1318;
   --markdown-dot: #2563EB;
+  /* 92. 세계 시간·해외 시차 변환기 — 화이트·라이트블루 · 미드나잇네이비 */
+  --worldtime-bg: #F4F9FF;
+  --worldtime-line: #D9E8F7;
+  --worldtime-ink: #0B1E3F;
+  --worldtime-dot: #0EA5E9;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -1044,6 +1049,7 @@ input {
 .t-jsonfmt { --accent-bg: var(--jsonfmt-bg); --accent-line: var(--jsonfmt-line); --accent-ink: var(--jsonfmt-ink); --accent-dot: var(--jsonfmt-dot); }
 .t-customs { --accent-bg: var(--customs-bg); --accent-line: var(--customs-line); --accent-ink: var(--customs-ink); --accent-dot: var(--customs-dot); }
 .t-markdown { --accent-bg: var(--markdown-bg); --accent-line: var(--markdown-line); --accent-ink: var(--markdown-ink); --accent-dot: var(--markdown-dot); }
+.t-worldtime { --accent-bg: var(--worldtime-bg); --accent-line: var(--worldtime-line); --accent-ink: var(--worldtime-ink); --accent-dot: var(--worldtime-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
