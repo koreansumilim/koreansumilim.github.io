@@ -397,6 +397,11 @@
   --holiday-line: #E7D9C4;
   --holiday-ink: #1F2B5B;
   --holiday-dot: #E8543F;
+  /* 75. 셀러 상세페이지 금지어·과대광고 검사기 — 화이트 · 슬레이트 · 인디고 */
+  --wordcheck-bg: #F8FAFC;
+  --wordcheck-line: #E2E8F0;
+  --wordcheck-ink: #0F172A;
+  --wordcheck-dot: #4338CA;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -942,6 +947,7 @@ input {
 .t-employer { --accent-bg: var(--employer-bg); --accent-line: var(--employer-line); --accent-ink: var(--employer-ink); --accent-dot: var(--employer-dot); }
 .t-seollal { --accent-bg: var(--seollal-bg); --accent-line: var(--seollal-line); --accent-ink: var(--seollal-ink); --accent-dot: var(--seollal-dot); }
 .t-holiday { --accent-bg: var(--holiday-bg); --accent-line: var(--holiday-line); --accent-ink: var(--holiday-ink); --accent-dot: var(--holiday-dot); }
+.t-wordcheck { --accent-bg: var(--wordcheck-bg); --accent-line: var(--wordcheck-line); --accent-ink: var(--wordcheck-ink); --accent-dot: var(--wordcheck-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 

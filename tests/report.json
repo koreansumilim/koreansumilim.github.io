@@ -1,13 +1,13 @@
 {
-  "total": 272,
-  "passed": 272,
+  "total": 281,
+  "passed": 281,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "163119"
+      "detail": "166225"
     },
     {
       "id": "sitemap_new",
@@ -148,6 +148,12 @@
       "detail": ""
     },
     {
+      "id": "sitemap_new_2027_0102_wordcheck",
+      "name": "sitemap.xml에 seller-word-check(셀러 상세페이지 금지어·과대광고 검사기) 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "id": "sitemap_hourly_lastmod_2027_0102",
       "name": "sitemap.xml hourly-wage-calc lastmod 2027-01-02(고용보험 1.0% 확정 반영)",
       "ok": true,
@@ -155,9 +161,9 @@
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 78개(루트 + 웹툴 74종 + 베타 2종 + AmzPull 랜딩)",
+      "name": "sitemap.xml URL 79개(루트 + 웹툴 75종 + 베타 2종 + AmzPull 랜딩)",
       "ok": true,
-      "detail": "78"
+      "detail": "79"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -173,9 +179,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 알바 인건비 계산기 + 설날 인사말 문구 만들기 + 2027 공휴일·황금연휴 플래너 + 74종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 알바 인건비 계산기 + 설날 인사말 문구 만들기 + 2027 공휴일·황금연휴 플래너 + 셀러 상세페이지 금지어·과대광고 검사기 + 75종",
       "ok": true,
-      "detail": "눈에 보고 연차를 어디에 쓸지 황금연휴 추천으로 계산하는 2027 공휴일·황금연휴 플래너까지 — 무료로 바로 쓰는 계산기·AI 웹툴 74종을 한곳에서 모았습니다."
+      "detail": "랫폼 유도 표현 994개를 찾아 대안까지 알려주는 셀러 상세페이지 금지어·과대광고 검사기까지 — 무료로 바로 쓰는 계산기·AI 웹툴 75종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -185,7 +191,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 74종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 75종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -209,25 +215,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 74개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 75개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "74"
+      "detail": "75"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 74종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 75종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 74개",
+      "name": "도구 카드 75개",
       "ok": true,
-      "detail": "74"
+      "detail": "75"
     },
     {
       "id": "card_href_unique",
-      "name": "74개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "75개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -367,31 +373,31 @@
       "id": "card_new_67th",
       "name": "67번째=StayMargin(airbnb-profit-calc · t-staymargin · en · other) — Airbnb·단기임대 수익 계산기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 74)"
+      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 75)"
     },
     {
       "id": "card_new_68th",
       "name": "68번째=연차 발생 계산기(annual-leave-calc · t-annual · ko · tax) — 입사일·회계연도 기준 연차 일수·소멸일 계산",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 74)"
+      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 75)"
     },
     {
       "id": "card_new_69th",
       "name": "69번째=부동산 중개보수 계산기(brokerage-fee-calc · t-broker · ko · housing) — 매매·전세·월세 중개수수료 상한 전용(5번 이사 복비·전월세 비용 계산기와 구분)",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/brokerage-fee-calc/', 74)"
+      "detail": "('https://koreansumilim.github.io/brokerage-fee-calc/', 75)"
     },
     {
       "id": "card_new_70th",
       "name": "70번째=예금·적금 세후 이자 계산기(deposit-interest-calc · t-interest · ko · tax) — 이자소득세 15.4% 뗀 세후 이자·만기 수령액",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/deposit-interest-calc/', 74)"
+      "detail": "('https://koreansumilim.github.io/deposit-interest-calc/', 75)"
     },
     {
       "id": "card_new_71st",
       "name": "71번째=QR 코드 생성기 · UTM 링크 메이커(qr-utm-maker · t-qrutm · ko · seller) — 무료 QR 만들기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/qr-utm-maker/', 74)"
+      "detail": "('https://koreansumilim.github.io/qr-utm-maker/', 75)"
     },
     {
       "id": "card_5_moving_distinct",
@@ -403,7 +409,7 @@
       "id": "card_new_72nd",
       "name": "72번째=알바 인건비 계산기 — 사장님 총부담(parttime-employer-cost · t-employer · ko · tax) — 주휴수당·사업주 4대보험·퇴직금",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/parttime-employer-cost/', 74)"
+      "detail": "('https://koreansumilim.github.io/parttime-employer-cost/', 75)"
     },
     {
       "id": "card_15_hourly_distinct",
@@ -415,29 +421,35 @@
       "id": "card_new_73rd",
       "name": "73번째=2027 설날 인사말 문구 만들기 — 상황별 덕담 모음(seollal-greeting-2027 · t-seollal · ko · other) — 2027 정미년 붉은 양의 해",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/seollal-greeting-2027/', 74)"
+      "detail": "('https://koreansumilim.github.io/seollal-greeting-2027/', 75)"
     },
     {
       "id": "card_new_74th",
       "name": "74번째=2027 공휴일·황금연휴 플래너(holiday-planner-2027 · t-holiday · ko · other) — 연차 1일이면 6일·68번 연차 발생 계산기와 역할 구분",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/holiday-planner-2027/', 74)"
+      "detail": "('https://koreansumilim.github.io/holiday-planner-2027/', 75)"
+    },
+    {
+      "id": "card_new_75th",
+      "name": "75번째=셀러 상세페이지 금지어·과대광고 검사기(seller-word-check · t-wordcheck · ko · seller) — 금지 표현 994개·과대광고·지재권",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/seller-word-check/', 75)"
     },
     {
       "id": "card_data_attrs",
-      "name": "74개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "75개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 74개 모두 표시",
+      "name": "아이콘·제목 75개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(74종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(75종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -449,7 +461,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 74개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 75개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -491,9 +503,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 74개",
+      "name": "기본 상태 표시: 도구 75개",
       "ok": true,
-      "detail": "도구 74개"
+      "detail": "도구 75개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -509,15 +521,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "74개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "75개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 74개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 75개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 74개"
+      "detail": "조건에 맞는 도구 1개 / 전체 75개"
     },
     {
       "id": "kw_choecho",
@@ -1360,6 +1372,48 @@
       "detail": "['2027 공휴일·황금연휴 플래너 — 연차 1일이면 6일, 2일이면 9일']"
     },
     {
+      "id": "kw_wordcheck_banned",
+      "name": "검색 '금지어' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
+      "id": "kw_wordcheck_exaggeration",
+      "name": "검색 '과대광고' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
+      "id": "kw_wordcheck_detail",
+      "name": "검색 '상세페이지' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
+      "id": "kw_wordcheck_law",
+      "name": "검색 '표시광고법' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
+      "id": "kw_wordcheck_ip",
+      "name": "검색 '지재권' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
+      "id": "kw_wordcheck_trademark",
+      "name": "검색 '상표' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
+      "id": "kw_wordcheck_count",
+      "name": "검색 '994개' → 셀러 상세페이지 금지어·과대광고 검사기 1종",
+      "ok": true,
+      "detail": "['셀러 상세페이지 금지어·과대광고 검사기 — 금지 표현 994개 찾기']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -1367,15 +1421,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 74개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 75개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 49종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기·알바 인건비 계산기·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너 포함)",
+      "name": "한국어 필터: 50종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기·알바 인건비 계산기·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·셀러 상세페이지 금지어·과대광고 검사기 포함)",
       "ok": true,
-      "detail": "49"
+      "detail": "50"
     },
     {
       "id": "lang_aria",
@@ -1409,7 +1463,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 74종",
+      "name": "전체 언어 복귀: 75종",
       "ok": true,
       "detail": ""
     },
@@ -1433,9 +1487,9 @@
     },
     {
       "id": "cat_seller",
-      "name": "셀러: 12종(FBALedger·MarginCart·MetricBench·BidMargin·마진 한눈·QR 코드 생성기·UTM 링크 메이커 포함)",
+      "name": "셀러: 13종(FBALedger·MarginCart·MetricBench·BidMargin·마진 한눈·QR 코드 생성기·UTM 링크 메이커·셀러 상세페이지 금지어·과대광고 검사기 포함)",
       "ok": true,
-      "detail": "12"
+      "detail": "13"
     },
     {
       "id": "cat_other",
@@ -1465,11 +1519,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 74개"
+      "detail": "조건에 맞는 도구 0개 / 전체 75개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 74종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 75종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1481,7 +1535,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 74종 복귀",
+      "name": "Escape → 검색어 지우고 75종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1523,13 +1577,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 74개 카드 모두 표시",
+      "name": "데스크톱: 75개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 74개 = 3열 정렬(25줄 · 마지막 줄 2개)",
+      "name": "데스크톱 3열 그리드 · 75개 = 3열 정렬(25줄 · 마지막 줄 3개)",
       "ok": true,
       "detail": "3"
     },
@@ -1577,7 +1631,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 74개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 75개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1601,9 +1655,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 74종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 75종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 74, '도구 74개')"
+      "detail": "(False, 75, '도구 75개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1683,5 +1737,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2027-01-02T01:16:41.819402+09:00"
+  "generated_at": "2027-01-02T01:57:40.830516+09:00"
 }
