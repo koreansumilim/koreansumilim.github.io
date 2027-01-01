@@ -1,13 +1,13 @@
 {
-  "total": 230,
-  "passed": 230,
+  "total": 244,
+  "passed": 244,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "147026"
+      "detail": "154693"
     },
     {
       "id": "sitemap_new",
@@ -124,10 +124,16 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 72개(루트 + 웹툴 68종 + 베타 2종 + AmzPull 랜딩)",
+      "id": "sitemap_new_2027_0101_team3_3",
+      "name": "sitemap.xml에 brokerage-fee-calc(부동산 중개보수 계산기)·deposit-interest-calc(예금·적금 세후 이자 계산기)·qr-utm-maker(QR 코드 생성기·UTM 링크 메이커) 추가(lastmod 2027-01-01)",
       "ok": true,
-      "detail": "72"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 75개(루트 + 웹툴 71종 + 베타 2종 + AmzPull 랜딩)",
+      "ok": true,
+      "detail": "75"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -143,9 +149,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 68종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 71종",
       "ok": true,
-      "detail": " 기준으로 연차 발생 일수·사용 일수·잔여 일수·소멸 예정일을 계산하는 연차 발생 계산기까지 — 무료로 바로 쓰는 계산기·AI 웹툴 68종을 한곳에서 모았습니다."
+      "detail": "주소에 UTM 파라미터를 붙여 QR 코드로 저장하는 QR 코드 생성기·UTM 링크 메이커까지 — 무료로 바로 쓰는 계산기·AI 웹툴 71종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -155,7 +161,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 68종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 71종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -179,25 +185,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 68개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 71개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "68"
+      "detail": "71"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 68종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 71종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 68개",
+      "name": "도구 카드 71개",
       "ok": true,
-      "detail": "68"
+      "detail": "71"
     },
     {
       "id": "card_href_unique",
-      "name": "68개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "71개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -337,29 +343,53 @@
       "id": "card_new_67th",
       "name": "67번째=StayMargin(airbnb-profit-calc · t-staymargin · en · other) — Airbnb·단기임대 수익 계산기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 68)"
+      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 71)"
     },
     {
       "id": "card_new_68th",
       "name": "68번째=연차 발생 계산기(annual-leave-calc · t-annual · ko · tax) — 입사일·회계연도 기준 연차 일수·소멸일 계산",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 68)"
+      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 71)"
+    },
+    {
+      "id": "card_new_69th",
+      "name": "69번째=부동산 중개보수 계산기(brokerage-fee-calc · t-broker · ko · housing) — 매매·전세·월세 중개수수료 상한 전용(5번 이사 복비·전월세 비용 계산기와 구분)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/brokerage-fee-calc/', 71)"
+    },
+    {
+      "id": "card_new_70th",
+      "name": "70번째=예금·적금 세후 이자 계산기(deposit-interest-calc · t-interest · ko · tax) — 이자소득세 15.4% 뗀 세후 이자·만기 수령액",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/deposit-interest-calc/', 71)"
+    },
+    {
+      "id": "card_new_71st",
+      "name": "71번째=QR 코드 생성기 · UTM 링크 메이커(qr-utm-maker · t-qrutm · ko · seller) — 무료 QR 만들기",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/qr-utm-maker/', 71)"
+    },
+    {
+      "id": "card_5_moving_distinct",
+      "name": "5번 이사 복비·전월세 비용 계산기 카드 — 69번 부동산 중개보수 계산기와 역할 구분 문구 포함",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/moving-cost-calc/"
     },
     {
       "id": "card_data_attrs",
-      "name": "68개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "71개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 68개 모두 표시",
+      "name": "아이콘·제목 71개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(68종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(71종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -371,7 +401,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 68개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 71개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -413,9 +443,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 68개",
+      "name": "기본 상태 표시: 도구 71개",
       "ok": true,
-      "detail": "도구 68개"
+      "detail": "도구 71개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -431,15 +461,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "68개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "71개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 68개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 71개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 68개"
+      "detail": "조건에 맞는 도구 1개 / 전체 71개"
     },
     {
       "id": "kw_choecho",
@@ -1108,6 +1138,60 @@
       "detail": "['2027 실업급여·퇴직금 계산기', '연차 발생 계산기 — 입사일·회계연도 기준 연차 일수·소멸일 계산']"
     },
     {
+      "id": "kw_broker_law",
+      "name": "검색 '공인중개사법' → 부동산 중개보수 계산기 1종",
+      "ok": true,
+      "detail": "['부동산 중개보수 계산기 — 매매·전세·월세 중개수수료 상한 계산']"
+    },
+    {
+      "id": "kw_broker_rate",
+      "name": "검색 '중개보수 상한요율' → 부동산 중개보수 계산기 1종",
+      "ok": true,
+      "detail": "['부동산 중개보수 계산기 — 매매·전세·월세 중개수수료 상한 계산']"
+    },
+    {
+      "id": "kw_broker_fee",
+      "name": "검색 '중개수수료' → 부동산 중개보수 계산기 1종",
+      "ok": true,
+      "detail": "['부동산 중개보수 계산기 — 매매·전세·월세 중개수수료 상한 계산']"
+    },
+    {
+      "id": "kw_broker_three",
+      "name": "검색 '중개보수' → 부동산 중개보수 계산기 + 전월세 저울 + 이사 복비·전월세 비용 계산기 3종",
+      "ok": true,
+      "detail": "['이사 복비·전월세 비용 계산기', '전월세 저울 — 전세 vs 월세 손익 비교 · 법정 전월세 전환율 계산기', '부동산 중개보수 계산기 — 매매·전세·월세 중개수수료 상한 계산']"
+    },
+    {
+      "id": "kw_interest_tax",
+      "name": "검색 '이자소득세' → 예금·적금 세후 이자 계산기 1종",
+      "ok": true,
+      "detail": "['예금·적금 세후 이자 계산기 — 이자소득세 15.4% 뗀 세후 이자·만기 수령액']"
+    },
+    {
+      "id": "kw_interest_taxfree",
+      "name": "검색 '비과세종합저축' → 예금·적금 세후 이자 계산기 1종",
+      "ok": true,
+      "detail": "['예금·적금 세후 이자 계산기 — 이자소득세 15.4% 뗀 세후 이자·만기 수령액']"
+    },
+    {
+      "id": "kw_interest_aftertax",
+      "name": "검색 '세후 이자' → 예금·적금 세후 이자 계산기 1종",
+      "ok": true,
+      "detail": "['예금·적금 세후 이자 계산기 — 이자소득세 15.4% 뗀 세후 이자·만기 수령액']"
+    },
+    {
+      "id": "kw_qrutm_qr",
+      "name": "검색 'QR 코드' → QR 코드 생성기·UTM 링크 메이커 1종",
+      "ok": true,
+      "detail": "['QR 코드 생성기 · UTM 링크 메이커 — 무료 QR 만들기']"
+    },
+    {
+      "id": "kw_qrutm_utm",
+      "name": "검색 'UTM' → QR 코드 생성기·UTM 링크 메이커 1종",
+      "ok": true,
+      "detail": "['QR 코드 생성기 · UTM 링크 메이커 — 무료 QR 만들기']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -1115,15 +1199,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 68개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 71개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 43종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기 포함)",
+      "name": "한국어 필터: 46종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기 포함)",
       "ok": true,
-      "detail": "43"
+      "detail": "46"
     },
     {
       "id": "lang_aria",
@@ -1157,7 +1241,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 68종",
+      "name": "전체 언어 복귀: 71종",
       "ok": true,
       "detail": ""
     },
@@ -1169,21 +1253,21 @@
     },
     {
       "id": "cat_tax",
-      "name": "세금·급여: 15종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기 포함)",
+      "name": "세금·급여: 16종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기·예금·적금 세후 이자 계산기 포함)",
       "ok": true,
-      "detail": "15"
+      "detail": "16"
     },
     {
       "id": "cat_housing",
-      "name": "주거·대출: 11종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울·청약나침반 포함)",
+      "name": "주거·대출: 12종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울·청약나침반·부동산 중개보수 계산기 포함)",
       "ok": true,
-      "detail": "11"
+      "detail": "12"
     },
     {
       "id": "cat_seller",
-      "name": "셀러: 11종(FBALedger·MarginCart·MetricBench·BidMargin·마진 한눈 포함)",
+      "name": "셀러: 12종(FBALedger·MarginCart·MetricBench·BidMargin·마진 한눈·QR 코드 생성기·UTM 링크 메이커 포함)",
       "ok": true,
-      "detail": "11"
+      "detail": "12"
     },
     {
       "id": "cat_other",
@@ -1213,11 +1297,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 68개"
+      "detail": "조건에 맞는 도구 0개 / 전체 71개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 68종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 71종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1229,7 +1313,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 68종 복귀",
+      "name": "Escape → 검색어 지우고 71종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1271,13 +1355,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 68개 카드 모두 표시",
+      "name": "데스크톱: 71개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 68개 = 3열 정렬(23줄, 마지막 줄 2개)",
+      "name": "데스크톱 3열 그리드 · 71개 = 3열 정렬(24줄, 마지막 줄 2개)",
       "ok": true,
       "detail": "3"
     },
@@ -1325,7 +1409,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 68개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 71개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1349,9 +1433,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 68종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 71종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 68, '도구 68개')"
+      "detail": "(False, 71, '도구 71개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1431,5 +1515,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2027-01-01T22:21:01.920158+09:00"
+  "generated_at": "2027-01-01T23:05:20.836840+09:00"
 }

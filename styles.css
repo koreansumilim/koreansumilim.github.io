@@ -367,6 +367,21 @@
   --annual-line: #C9D2F4;
   --annual-ink: #35418F;
   --annual-dot: #45BFA6;
+  /* 69. 부동산 중개보수 계산기 — 딥틸 · 살구 */
+  --broker-bg: #F1FAF6;
+  --broker-line: #BFE6D9;
+  --broker-ink: #0E5A4C;
+  --broker-dot: #C2602F;
+  /* 70. 예금·적금 세후 이자 계산기 — 버터크림 · 네이비 */
+  --interest-bg: #FFF9E9;
+  --interest-line: #F1DFB2;
+  --interest-ink: #2F3E7C;
+  --interest-dot: #E09A2B;
+  /* 71. QR 코드 생성기 · UTM 링크 메이커 — 베리 플럼 · 민트 */
+  --qrutm-bg: #FBF2F7;
+  --qrutm-line: #EBC9DD;
+  --qrutm-ink: #8E3B6E;
+  --qrutm-dot: #1F7A74;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -906,6 +921,9 @@ input {
 .t-krmargin { --accent-bg: var(--krmargin-bg); --accent-line: var(--krmargin-line); --accent-ink: var(--krmargin-ink); --accent-dot: var(--krmargin-dot); }
 .t-staymargin { --accent-bg: var(--staymargin-bg); --accent-line: var(--staymargin-line); --accent-ink: var(--staymargin-ink); --accent-dot: var(--staymargin-dot); }
 .t-annual { --accent-bg: var(--annual-bg); --accent-line: var(--annual-line); --accent-ink: var(--annual-ink); --accent-dot: var(--annual-dot); }
+.t-broker { --accent-bg: var(--broker-bg); --accent-line: var(--broker-line); --accent-ink: var(--broker-ink); --accent-dot: var(--broker-dot); }
+.t-interest { --accent-bg: var(--interest-bg); --accent-line: var(--interest-line); --accent-ink: var(--interest-ink); --accent-dot: var(--interest-dot); }
+.t-qrutm { --accent-bg: var(--qrutm-bg); --accent-line: var(--qrutm-line); --accent-ink: var(--qrutm-ink); --accent-dot: var(--qrutm-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
