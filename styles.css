@@ -487,6 +487,11 @@
   --worldtime-line: #D9E8F7;
   --worldtime-ink: #0B1E3F;
   --worldtime-dot: #0EA5E9;
+  /* 93. KnotLedger — 미국 결혼 예산 계산기 · 더스티 로즈·샴페인 */
+  --knotledger-bg: #F6E3E1;
+  --knotledger-line: #E6C5C3;
+  --knotledger-ink: #7E3B48;
+  --knotledger-dot: #B06774;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -1050,6 +1055,7 @@ input {
 .t-customs { --accent-bg: var(--customs-bg); --accent-line: var(--customs-line); --accent-ink: var(--customs-ink); --accent-dot: var(--customs-dot); }
 .t-markdown { --accent-bg: var(--markdown-bg); --accent-line: var(--markdown-line); --accent-ink: var(--markdown-ink); --accent-dot: var(--markdown-dot); }
 .t-worldtime { --accent-bg: var(--worldtime-bg); --accent-line: var(--worldtime-line); --accent-ink: var(--worldtime-ink); --accent-dot: var(--worldtime-dot); }
+.t-knotledger { --accent-bg: var(--knotledger-bg); --accent-line: var(--knotledger-line); --accent-ink: var(--knotledger-ink); --accent-dot: var(--knotledger-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
