@@ -387,6 +387,11 @@
   --employer-line: #C4DCEA;
   --employer-ink: #1D5673;
   --employer-dot: #B5621A;
+  /* 73. 2027 설날 인사말 문구 만들기 — 아이보리 · 먹색 · 붉은 매화 */
+  --seollal-bg: #FBF5E9;
+  --seollal-line: #E6D3B3;
+  --seollal-ink: #2B2420;
+  --seollal-dot: #B23A3A;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -930,6 +935,7 @@ input {
 .t-interest { --accent-bg: var(--interest-bg); --accent-line: var(--interest-line); --accent-ink: var(--interest-ink); --accent-dot: var(--interest-dot); }
 .t-qrutm { --accent-bg: var(--qrutm-bg); --accent-line: var(--qrutm-line); --accent-ink: var(--qrutm-ink); --accent-dot: var(--qrutm-dot); }
 .t-employer { --accent-bg: var(--employer-bg); --accent-line: var(--employer-line); --accent-ink: var(--employer-ink); --accent-dot: var(--employer-dot); }
+.t-seollal { --accent-bg: var(--seollal-bg); --accent-line: var(--seollal-line); --accent-ink: var(--seollal-ink); --accent-dot: var(--seollal-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
