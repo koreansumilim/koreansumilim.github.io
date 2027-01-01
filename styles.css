@@ -392,6 +392,11 @@
   --seollal-line: #E6D3B3;
   --seollal-ink: #2B2420;
   --seollal-dot: #B23A3A;
+  /* 74. 2027 공휴일·황금연휴 플래너 — 아이보리 · 네이비 · 코랄 */
+  --holiday-bg: #FBF5EA;
+  --holiday-line: #E7D9C4;
+  --holiday-ink: #1F2B5B;
+  --holiday-dot: #E8543F;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -936,6 +941,7 @@ input {
 .t-qrutm { --accent-bg: var(--qrutm-bg); --accent-line: var(--qrutm-line); --accent-ink: var(--qrutm-ink); --accent-dot: var(--qrutm-dot); }
 .t-employer { --accent-bg: var(--employer-bg); --accent-line: var(--employer-line); --accent-ink: var(--employer-ink); --accent-dot: var(--employer-dot); }
 .t-seollal { --accent-bg: var(--seollal-bg); --accent-line: var(--seollal-line); --accent-ink: var(--seollal-ink); --accent-dot: var(--seollal-dot); }
+.t-holiday { --accent-bg: var(--holiday-bg); --accent-line: var(--holiday-line); --accent-ink: var(--holiday-ink); --accent-dot: var(--holiday-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
