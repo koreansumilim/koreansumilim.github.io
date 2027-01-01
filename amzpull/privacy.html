@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AmzPull — Privacy Policy</title>
+  <style>
+    :root { --ink:#0F172A; --muted:#64748B; --line:#E2E8F0; --accent:#4F46E5; --bg:#F3F5FA; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 22px 56px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding: 28px 30px; box-shadow: 0 1px 2px rgba(15,23,42,.06), 0 6px 18px rgba(15,23,42,.05); }
+    h1 { font-size: 26px; margin: 0 0 4px; letter-spacing:-.02em; }
+    h2 { font-size: 17px; margin: 26px 0 6px; }
+    p, li { color: #1E293B; }
+    .meta { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+    .pill { display:inline-block; padding:2px 10px; border-radius:999px; background:#EEF2FF; color:var(--accent); font-weight:700; font-size:12px; }
+    table { width:100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 13.5px; }
+    th, td { text-align:left; padding: 8px 10px; border-bottom:1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing:.04em; }
+    code { background:#F1F5F9; padding:1px 5px; border-radius:5px; font-size: 13px; }
+    a { color: var(--accent); }
+    footer { margin-top: 18px; color: var(--muted); font-size: 12.5px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <span class="pill">AmzPull for Chrome</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: January 1, 2027 · Applies to the AmzPull Chrome extension (version 1.x)</p>
+
+    <p><strong>AmzPull runs entirely in your browser.</strong> It reads the Amazon product or review page that is open in your active tab, builds the files you ask for (images, CSV, Excel), and saves them to your computer. We do not operate a server, and AmzPull does not send your browsing activity, page content, or exports to us or to anyone else.</p>
+
+    <h2>What AmzPull reads</h2>
+    <table>
+      <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
+      <tr>
+        <td>The Amazon product or review page you are viewing (title, price, images, videos, A+ content, variations, reviews)</td>
+        <td>To show the preview in the popup and to build the files you download</td>
+        <td>Stays in your browser. Nothing is uploaded.</td>
+      </tr>
+      <tr>
+        <td>Your license key, e-mail address and subscription status</td>
+        <td>To check whether AmzPull Pro is active</td>
+        <td>Stored locally in <code>chrome.storage.local</code>. The key is sent only to Gumroad (<code>api.gumroad.com</code>) for verification.</td>
+      </tr>
+      <tr>
+        <td>Images on Amazon's image servers</td>
+        <td>To include them in the ZIP you asked for</td>
+        <td>Downloaded directly from Amazon's CDN to your computer.</td>
+      </tr>
+    </table>
+
+    <h2>What AmzPull never does</h2>
+    <ul>
+      <li>No account or sign-in is required for the free features.</li>
+      <li>No analytics, telemetry, advertising or tracking pixels.</li>
+      <li>No selling, renting or sharing of personal data.</li>
+      <li>No reading of pages other than the Amazon tab you opened the popup on.</li>
+      <li>No collection of Amazon account passwords or payment details.</li>
+    </ul>
+
+    <h2>Permissions and why they are needed</h2>
+    <ul>
+      <li><strong>activeTab</strong> — to read the Amazon page you are on when you click the AmzPull icon.</li>
+      <li><strong>scripting</strong> — to run AmzPull's page reader in that tab and fetch review pages from the same Amazon site.</li>
+      <li><strong>storage</strong> — to remember your license status on this browser.</li>
+      <li><strong>api.gumroad.com</strong> — to verify a Pro license key with Gumroad.</li>
+      <li><strong>Amazon image CDN domains (optional)</strong> — requested only when you click an image download, so pictures can be saved to a ZIP.</li>
+    </ul>
+
+    <h2>Payments</h2>
+    <p>AmzPull Pro is sold through Gumroad. Gumroad processes your payment and receipt e-mail under its own privacy policy; we only receive the information Gumroad provides to verify your license key (your e-mail address and subscription status).</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>Your license record stays in <code>chrome.storage.local</code> until you remove it in the popup (<em>Remove license key</em>) or uninstall the extension. Removing the extension deletes its local storage.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Use the free features without entering any key or e-mail address.</li>
+      <li>Remove your license key at any time from the popup's Pro card.</li>
+      <li>Disable or uninstall AmzPull from <code>chrome://extensions</code>.</li>
+    </ul>
+
+    <h2>Trademarks</h2>
+    <p>AmzPull is an independent tool <strong>for Amazon</strong> sellers and researchers. It is <strong>not affiliated with, endorsed by, or sponsored by Amazon.com, Inc.</strong> Amazon and all Amazon product names are trademarks of Amazon.com, Inc. or its affiliates.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or your data: <a href="mailto:koreansumilim@gmail.com">koreansumilim@gmail.com</a></p>
+
+    <footer>AmzPull — Media &amp; Review Exporter for Amazon · 100% local processing · Not affiliated with Amazon</footer>
+  </div>
+</main>
+</body>
+</html>

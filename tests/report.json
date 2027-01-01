@@ -1,13 +1,13 @@
 {
-  "total": 224,
-  "passed": 224,
+  "total": 230,
+  "passed": 230,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "144281"
+      "detail": "147026"
     },
     {
       "id": "sitemap_new",
@@ -118,10 +118,16 @@
       "detail": ""
     },
     {
-      "id": "sitemap_count",
-      "name": "sitemap.xml URL 70개(루트 + 웹툴 67종 + 베타 2종)",
+      "id": "sitemap_new_2027_0101_annual",
+      "name": "sitemap.xml에 annual-leave-calc(연차 발생 계산기)·amzpull(AmzPull 랜딩) 추가(lastmod 2027-01-01)",
       "ok": true,
-      "detail": "70"
+      "detail": ""
+    },
+    {
+      "id": "sitemap_count",
+      "name": "sitemap.xml URL 72개(루트 + 웹툴 68종 + 베타 2종 + AmzPull 랜딩)",
+      "ok": true,
+      "detail": "72"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -137,9 +143,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 67종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 68종",
       "ok": true,
-      "detail": "순마진·손익분기 점유율과 40~85% 점유율 시나리오를 계산하는 영문 StayMargin까지 — 무료로 바로 쓰는 계산기·AI 웹툴 67종을 한곳에서 모았습니다."
+      "detail": " 기준으로 연차 발생 일수·사용 일수·잔여 일수·소멸 예정일을 계산하는 연차 발생 계산기까지 — 무료로 바로 쓰는 계산기·AI 웹툴 68종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -149,7 +155,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 67종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 68종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -173,25 +179,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 67개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 68개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "67"
+      "detail": "68"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 67종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 68종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 67개",
+      "name": "도구 카드 68개",
       "ok": true,
-      "detail": "67"
+      "detail": "68"
     },
     {
       "id": "card_href_unique",
-      "name": "67개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "68개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -331,23 +337,29 @@
       "id": "card_new_67th",
       "name": "67번째=StayMargin(airbnb-profit-calc · t-staymargin · en · other) — Airbnb·단기임대 수익 계산기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 67)"
+      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 68)"
+    },
+    {
+      "id": "card_new_68th",
+      "name": "68번째=연차 발생 계산기(annual-leave-calc · t-annual · ko · tax) — 입사일·회계연도 기준 연차 일수·소멸일 계산",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 68)"
     },
     {
       "id": "card_data_attrs",
-      "name": "67개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "68개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 67개 모두 표시",
+      "name": "아이콘·제목 68개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(67종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(68종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -359,7 +371,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 67개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 68개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -401,9 +413,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 67개",
+      "name": "기본 상태 표시: 도구 68개",
       "ok": true,
-      "detail": "도구 67개"
+      "detail": "도구 68개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -419,15 +431,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "67개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "68개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 67개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 68개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 67개"
+      "detail": "조건에 맞는 도구 1개 / 전체 68개"
     },
     {
       "id": "kw_choecho",
@@ -1072,6 +1084,30 @@
       "detail": "['StayMargin — Airbnb & Short-Term Rental Profit Calculator']"
     },
     {
+      "id": "kw_annual_leave",
+      "name": "검색 '연차 발생' → 연차 발생 계산기 1종",
+      "ok": true,
+      "detail": "['연차 발생 계산기 — 입사일·회계연도 기준 연차 일수·소멸일 계산']"
+    },
+    {
+      "id": "kw_annual_fiscal",
+      "name": "검색 '회계연도' → 연차 발생 계산기 1종",
+      "ok": true,
+      "detail": "['연차 발생 계산기 — 입사일·회계연도 기준 연차 일수·소멸일 계산']"
+    },
+    {
+      "id": "kw_annual_expire",
+      "name": "검색 '연차 소멸일' → 연차 발생 계산기 1종",
+      "ok": true,
+      "detail": "['연차 발생 계산기 — 입사일·회계연도 기준 연차 일수·소멸일 계산']"
+    },
+    {
+      "id": "kw_annual_two",
+      "name": "검색 '연차' → 연차 발생 계산기 + 실업급여·퇴직금(연차수당) 2종",
+      "ok": true,
+      "detail": "['2027 실업급여·퇴직금 계산기', '연차 발생 계산기 — 입사일·회계연도 기준 연차 일수·소멸일 계산']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -1079,15 +1115,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 67개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 68개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 42종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈 포함)",
+      "name": "한국어 필터: 43종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기 포함)",
       "ok": true,
-      "detail": "42"
+      "detail": "43"
     },
     {
       "id": "lang_aria",
@@ -1121,7 +1157,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 67종",
+      "name": "전체 언어 복귀: 68종",
       "ok": true,
       "detail": ""
     },
@@ -1133,9 +1169,9 @@
     },
     {
       "id": "cat_tax",
-      "name": "세금·급여: 14종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트 포함)",
+      "name": "세금·급여: 15종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기 포함)",
       "ok": true,
-      "detail": "14"
+      "detail": "15"
     },
     {
       "id": "cat_housing",
@@ -1177,11 +1213,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 67개"
+      "detail": "조건에 맞는 도구 0개 / 전체 68개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 67종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 68종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1193,7 +1229,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 67종 복귀",
+      "name": "Escape → 검색어 지우고 68종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1235,13 +1271,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 67개 카드 모두 표시",
+      "name": "데스크톱: 68개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 67개 = 3열 정렬(23줄, 마지막 줄 1개)",
+      "name": "데스크톱 3열 그리드 · 68개 = 3열 정렬(23줄, 마지막 줄 2개)",
       "ok": true,
       "detail": "3"
     },
@@ -1289,7 +1325,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 67개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 68개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1313,9 +1349,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 67종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 68종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 67, '도구 67개')"
+      "detail": "(False, 68, '도구 68개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1395,5 +1431,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2027-01-01T05:04:56.246638+09:00"
+  "generated_at": "2027-01-01T22:21:01.920158+09:00"
 }
