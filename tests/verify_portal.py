@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 koreansumilim.github.io 루트 포털 — 로컬 Playwright 검증
-  · 75개 카드 전체 검색·필터 누락 검증
+  · 81개 카드 전체 검색·필터 누락 검증
   · 상단 축약 소개(접힘·펼침) + 실시간 검색 + 언어/카테고리 칩 + 모바일 첫 화면
 실행 (프로젝트 루트 기준):
     python3 tests/verify_portal.py
@@ -72,6 +72,12 @@ PARTTIME_URL = "https://koreansumilim.github.io/parttime-employer-cost/"
 SEOLLAL_URL = "https://koreansumilim.github.io/seollal-greeting-2027/"
 HOLIDAY_URL = "https://koreansumilim.github.io/holiday-planner-2027/"
 WORDCHECK_URL = "https://koreansumilim.github.io/seller-word-check/"
+NATIONAL_PENSION_URL = "https://koreansumilim.github.io/national-pension-calc/"
+SALARY_URL = "https://koreansumilim.github.io/salary-calc-2027/"
+FUEL_URL = "https://koreansumilim.github.io/fuel-cost-calc/"
+IMAGERESIZE_URL = "https://koreansumilim.github.io/image-resize-local/"
+TEXTCOUNTER_URL = "https://koreansumilim.github.io/text-counter/"
+PARCEL_URL = "https://koreansumilim.github.io/parcel-size-calc/"
 AMZPULL_URL = "https://koreansumilim.github.io/amzpull/"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
@@ -205,9 +211,13 @@ def main():
               re.search(rf"<loc>{re.escape(HOLIDAY_URL)}</loc>\s*<lastmod>2027-01-02</lastmod>", sitemap) is not None)
         check("sitemap_new_2027_0102_wordcheck", "sitemap.xml에 seller-word-check(셀러 상세페이지 금지어·과대광고 검사기) 추가(lastmod 2027-01-02)",
               re.search(rf"<loc>{re.escape(WORDCHECK_URL)}</loc>\s*<lastmod>2027-01-02</lastmod>", sitemap) is not None)
+        for _slug, _url in (("national-pension-calc", NATIONAL_PENSION_URL), ("salary-calc-2027", SALARY_URL), ("fuel-cost-calc", FUEL_URL),
+                            ("image-resize-local", IMAGERESIZE_URL), ("text-counter", TEXTCOUNTER_URL), ("parcel-size-calc", PARCEL_URL)):
+            check("sitemap_new_2027_0102_" + _slug, "sitemap.xml에 " + _slug + " 추가(lastmod 2027-01-02)",
+                  re.search(rf"<loc>{re.escape(_url)}</loc>\s*<lastmod>2027-01-02</lastmod>", sitemap) is not None)
         check("sitemap_hourly_lastmod_2027_0102", "sitemap.xml hourly-wage-calc lastmod 2027-01-02(고용보험 1.0% 확정 반영)",
               re.search(r"<loc>https://koreansumilim\.github\.io/hourly-wage-calc/</loc>\s*<lastmod>2027-01-02</lastmod>", sitemap) is not None)
-        check("sitemap_count", "sitemap.xml URL 79개(루트 + 웹툴 75종 + 베타 2종 + AmzPull 랜딩)", len(locs) == 79 and len(set(locs)) == 79, len(locs))
+        check("sitemap_count", "sitemap.xml URL 85개(루트 + 웹툴 81종 + 베타 2종 + AmzPull 랜딩)", len(locs) == 85 and len(set(locs)) == 85, len(locs))
         check("sitemap_root_lastmod", "루트 lastmod 2027-01-02", re.search(r"<loc>https://koreansumilim\.github\.io/</loc>\s*<lastmod>2027-01-02</lastmod>", sitemap) is not None)
 
         with sync_playwright() as p:
@@ -226,11 +236,11 @@ def main():
             ogdesc = pg.locator('meta[property="og:description"]').get_attribute("content") or ""
             kw = pg.locator('meta[name="keywords"]').get_attribute("content") or ""
             check("title", "title: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록(2027 사주) ·丁未録(2027 四柱推命 日本語版)·丁未录(2027 四柱八字 简体中文版)·마일리지환급표·ISA절세노트·DriveLedger 포함 · 종전 종수 문자열 제거", "이유식 큐브" in title and "한입큐브" in title and "하루숨" in title and "SeoulTap" in title and "청년혜택레이더" in title and "CubeShelf" in title and "PayoffNote" in title and "연금나침반" in title and "정미록" in title and "사주" in title and "차세아낀표" in title and "FBALedger" in title and "Korean Sound Lab" in title and "빚 탈출 수첩" in title and "간이부가세 노트" in title and "TaxTally" in title and "수령액노트" in title and "누진레이더" in title and "경조사비 나침반" in title and "SplitNote" in title and "丁未録" in title and "丁未录" in title and "요금줄임표" in title and "보증금지킴표" in title and "MarginCart" in title and "마일리지환급표" in title and "ISA절세노트" in title and "DriveLedger" in title and "청약나침반" in title and "CompoundSeed" in title and all(x not in title for x in ["27종", "29종", "30종", "31종", "32종", "33종"]))
-            check("meta_desc_51", "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 알바 인건비 계산기 + 설날 인사말 문구 만들기 + 2027 공휴일·황금연휴 플래너 + 셀러 상세페이지 금지어·과대광고 검사기 + 75종",
-                  all(k in desc for k in ["한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "丁未录", "요금줄임표", "보증금지킴표", "MarginCart", "전비나침반", "구독다이어트", "MetricBench", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "청약나침반", "CompoundSeed", "학원 안내문", "카페 원가계산기", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생 계산기", "부동산 중개보수 계산기", "예금·적금 세후 이자 계산기", "QR 코드 생성기", "알바 인건비 계산기", "설날 인사말 문구 만들기", "2027 공휴일·황금연휴 플래너", "셀러 상세페이지 금지어·과대광고 검사기", "75종"]) and all(x not in desc for x in ["30종", "29종", "27종", "31종", "32종", "33종", "36종", "38종", "39종", "42종", "43종", "46종", "47종", "48종", "51종", "54종", "55종", "57종", "60종", "62종", "64종", "66종", "67종", "68종", "71종", "72종", "73종", "74종"]), desc[-90:])
+            check("meta_desc_51", "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 알바 인건비 계산기 + 설날 인사말 문구 만들기 + 2027 공휴일·황금연휴 플래너 + 셀러 상세페이지 금지어·과대광고 검사기 + 81종",
+                  all(k in desc for k in ["한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "丁未录", "요금줄임표", "보증금지킴표", "MarginCart", "전비나침반", "구독다이어트", "MetricBench", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "청약나침반", "CompoundSeed", "학원 안내문", "카페 원가계산기", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생 계산기", "부동산 중개보수 계산기", "예금·적금 세후 이자 계산기", "QR 코드 생성기", "알바 인건비 계산기", "설날 인사말 문구 만들기", "2027 공휴일·황금연휴 플래너", "셀러 상세페이지 금지어·과대광고 검사기", "국민연금 수령나이", "연봉 실수령액", "주유비", "이미지 용량 줄이기", "글자 수", "택배 규격", "81종"]) and all(x not in desc for x in ["30종", "29종", "27종", "31종", "32종", "33종", "36종", "38종", "39종", "42종", "43종", "46종", "47종", "48종", "51종", "54종", "55종", "57종", "60종", "62종", "64종", "66종", "67종", "68종", "71종", "72종", "73종", "74종", "75종"]), desc[-90:])
             check("meta_keywords_new", "keywords: 이유식 큐브·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf + mortgage payoff·연금저축 세액공제·연금나침반 + 2027 사주·정미록 + 四柱推命 日本語版 丁未録 + 四柱八字 简体中文版 丁未录",
-                  all(k in kw for k in ["이유식 큐브", "3일 알레르기 테스트", "한입큐브", "하루숨", "백색소음", "SeoulTap", "기후동행카드", "청년지원금", "청년미래적금", "청년혜택레이더", "CubeShelf", "baby food cube tracker", "freezer inventory tracker", "mortgage payoff calculator", "연금저축 세액공제 계산기", "ISA 만기 전환 추가한도", "연금나침반", "2027 사주", "신년운세", "정미록", "자동차세 연납", "차세아낀표", "amazon fba fee calculator", "FBALedger", "Korean Sound Lab", "된소리", "Korean pronunciation quiz", "대출 상환 전략 계산기", "빚 탈출 수첩", "간이과세 부가세 계산기", "간이부가세 노트", "gst calculator", "vat calculator", "TaxTally", "3.3% 계산기", "2.2% 원천징수", "수령액노트", "전기요금 계산기", "누진세 계산기", "누진레이더", "축의금 계산기", "조의금 계산기", "경조사비 나침반", "tip calculator", "bill split calculator", "SplitNote", "四柱推命", "大運", "年運", "丁未録", "四柱八字", "八字排盘", "流年", "合盘", "丁未录", "요금줄임표", "알뜰폰 계산기", "통신비 절약 계산기", "보증금지킴표", "보증금 반환 지연이자 계산기", "임차권등기명령", "MarginCart", "shopify profit calculator", "break even roas calculator", "ebay fee calculator", "ebay profit calculator", "ebay final value fee", "promoted listings calculator", "BidMargin", "전월세 저울", "전세 vs 월세", "법정 전월세 전환율", "주택임대차보호법", "마일리지환급표", "자동차보험 마일리지 환급 계산기", "연환산 주행거리 계산", "삼성화재 마일리지", "ISA절세노트", "ISA 비과세 한도", "ISA 손익통산", "ISA 9.9% 분리과세", "ISA 일반계좌 비교", "DriveLedger", "auto loan calculator", "trade-in value calculator", "sales tax on car", "trade-in tax credit", "car loan amortization schedule", "청약 가점 계산기", "청약나침반", "무주택기간 점수", "배우자 청약통장 합산", "dca calculator", "compound interest calculator", "CompoundSeed", "학원 안내문 생성기", "학부모 안내문", "교습비 환불 기준", "카페 원가계산기", "한잔 셈", "손익분기 잔 수", "멍냥 요금 계산기", "애견미용 요금 계산기", "펫호텔 요금 계산", "마진 한눈", "오픈마켓 마진 계산기", "스마트스토어 수수료", "ESM Plus 수수료", "손익분기 판매가", "StayMargin", "airbnb profit calculator", "airbnb host fee calculator", "에어비앤비 수익 계산기", "단기임대 수익 계산", "break-even occupancy", "연차 발생 계산기", "연차 계산기", "연차 소멸일", "회계연도 연차", "근로기준법 제60조", "연차 발생일", "부동산 중개보수 계산기", "중개보수 상한요율", "공인중개사법 별표 1", "복비 계산기", "예금 이자 계산기", "적금 이자 계산기", "세후 이자 계산기", "이자소득세 15.4%", "비과세종합저축", "상호금융 조합예탁금", "QR 코드 생성기", "UTM 링크", "UTM 파라미터", "utm_source", "인쇄용 QR SVG", "알바 인건비 계산기", "사장님 인건비 계산", "인건비 계산기", "주휴수당 계산기", "사업주 4대보험 계산", "2027 4대보험 사업주 부담", "퇴직금 적립 계산", "알바 총부담", "시간당 실질 인건비", "설날 인사말 문구 만들기", "설날 인사말", "새해 인사말", "설날 덕담", "세배 인사말", "명절 인사말", "2027 설날", "정미년 설날", "붉은 양의 해", "2027 공휴일", "2027 대체공휴일", "2027 황금연휴", "2027 연차", "황금연휴 플래너", "연차 배치", "2027 달력", "노동절 공휴일", "제헌절 공휴일", "2027 추석 연휴", "2027 설날 연휴", "연차 배분", "상세페이지 금지어", "금지어 검사기", "과대광고 검사", "표시광고법 금지어", "화장품 금지어", "건강기능식품 금지어", "지재권", "상표", "명품 스타일", "셀러 금지어", "대안 표현"]))
-            check("meta_og_51", "og:description 75종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录", all(k in ogdesc for k in ["75종", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "요금줄임표", "보증금지킴표", "MarginCart", "전비나침반", "구독다이어트", "MetricBench", "한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "丁未录", "청약나침반", "CompoundSeed", "학원 안내문", "카페 원가계산기", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생 계산기", "부동산 중개보수 계산기", "예금·적금 세후 이자 계산기", "QR 코드 생성기", "알바 인건비 계산기", "설날 인사말 문구 만들기", "2027 공휴일·황금연휴 플래너", "셀러 상세페이지 금지어·과대광고 검사기"]) and all(x not in ogdesc for x in ["30종", "31종", "32종", "33종", "36종", "38종", "39종", "42종", "43종", "46종", "47종", "48종", "51종", "54종", "55종", "57종", "60종", "62종", "64종", "66종", "67종", "68종", "71종", "72종", "73종", "74종"]))
+                  all(k in kw for k in ["이유식 큐브", "3일 알레르기 테스트", "한입큐브", "하루숨", "백색소음", "SeoulTap", "기후동행카드", "청년지원금", "청년미래적금", "청년혜택레이더", "CubeShelf", "baby food cube tracker", "freezer inventory tracker", "mortgage payoff calculator", "연금저축 세액공제 계산기", "ISA 만기 전환 추가한도", "연금나침반", "2027 사주", "신년운세", "정미록", "자동차세 연납", "차세아낀표", "amazon fba fee calculator", "FBALedger", "Korean Sound Lab", "된소리", "Korean pronunciation quiz", "대출 상환 전략 계산기", "빚 탈출 수첩", "간이과세 부가세 계산기", "간이부가세 노트", "gst calculator", "vat calculator", "TaxTally", "3.3% 계산기", "2.2% 원천징수", "수령액노트", "전기요금 계산기", "누진세 계산기", "누진레이더", "축의금 계산기", "조의금 계산기", "경조사비 나침반", "tip calculator", "bill split calculator", "SplitNote", "四柱推命", "大運", "年運", "丁未録", "四柱八字", "八字排盘", "流年", "合盘", "丁未录", "요금줄임표", "알뜰폰 계산기", "통신비 절약 계산기", "보증금지킴표", "보증금 반환 지연이자 계산기", "임차권등기명령", "MarginCart", "shopify profit calculator", "break even roas calculator", "ebay fee calculator", "ebay profit calculator", "ebay final value fee", "promoted listings calculator", "BidMargin", "전월세 저울", "전세 vs 월세", "법정 전월세 전환율", "주택임대차보호법", "마일리지환급표", "자동차보험 마일리지 환급 계산기", "연환산 주행거리 계산", "삼성화재 마일리지", "ISA절세노트", "ISA 비과세 한도", "ISA 손익통산", "ISA 9.9% 분리과세", "ISA 일반계좌 비교", "DriveLedger", "auto loan calculator", "trade-in value calculator", "sales tax on car", "trade-in tax credit", "car loan amortization schedule", "청약 가점 계산기", "청약나침반", "무주택기간 점수", "배우자 청약통장 합산", "dca calculator", "compound interest calculator", "CompoundSeed", "학원 안내문 생성기", "학부모 안내문", "교습비 환불 기준", "카페 원가계산기", "한잔 셈", "손익분기 잔 수", "멍냥 요금 계산기", "애견미용 요금 계산기", "펫호텔 요금 계산", "마진 한눈", "오픈마켓 마진 계산기", "스마트스토어 수수료", "ESM Plus 수수료", "손익분기 판매가", "StayMargin", "airbnb profit calculator", "airbnb host fee calculator", "에어비앤비 수익 계산기", "단기임대 수익 계산", "break-even occupancy", "연차 발생 계산기", "연차 계산기", "연차 소멸일", "회계연도 연차", "근로기준법 제60조", "연차 발생일", "부동산 중개보수 계산기", "중개보수 상한요율", "공인중개사법 별표 1", "복비 계산기", "예금 이자 계산기", "적금 이자 계산기", "세후 이자 계산기", "이자소득세 15.4%", "비과세종합저축", "상호금융 조합예탁금", "QR 코드 생성기", "UTM 링크", "UTM 파라미터", "utm_source", "인쇄용 QR SVG", "알바 인건비 계산기", "사장님 인건비 계산", "인건비 계산기", "주휴수당 계산기", "사업주 4대보험 계산", "2027 4대보험 사업주 부담", "퇴직금 적립 계산", "알바 총부담", "시간당 실질 인건비", "설날 인사말 문구 만들기", "설날 인사말", "새해 인사말", "설날 덕담", "세배 인사말", "명절 인사말", "2027 설날", "정미년 설날", "붉은 양의 해", "2027 공휴일", "2027 대체공휴일", "2027 황금연휴", "2027 연차", "황금연휴 플래너", "연차 배치", "2027 달력", "노동절 공휴일", "제헌절 공휴일", "2027 추석 연휴", "2027 설날 연휴", "연차 배분", "상세페이지 금지어", "금지어 검사기", "과대광고 검사", "표시광고법 금지어", "화장품 금지어", "건강기능식품 금지어", "지재권", "상표", "명품 스타일", "셀러 금지어", "대안 표현", "국민연금 수령나이", "조기노령연금", "연기연금", "2027 연봉 실수령액", "연봉 협상 비교", "실수령 반영률", "간이세액표", "주유비 계산기", "연비 계산기", "N빵 계산기", "전기차 충전비", "이미지 리사이즈", "이미지 용량 줄이기", "WebP 변환", "글자 수 세기", "바이트 계산기", "키워드 밀도", "택배 규격", "부피무게 계산", "GS25 반값택배", "해외 배송 부피무게"]))
+            check("meta_og_51", "og:description 81종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录", all(k in ogdesc for k in ["81종", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "요금줄임표", "보증금지킴표", "MarginCart", "전비나침반", "구독다이어트", "MetricBench", "한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "丁未录", "청약나침반", "CompoundSeed", "학원 안내문", "카페 원가계산기", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생 계산기", "부동산 중개보수 계산기", "예금·적금 세후 이자 계산기", "QR 코드 생성기", "알바 인건비 계산기", "설날 인사말 문구 만들기", "2027 공휴일·황금연휴 플래너", "셀러 상세페이지 금지어·과대광고 검사기", "국민연금 수령나이·조기·연기 비교 계산기", "2027 연봉 실수령액·연봉 협상 비교 계산기", "주유비·연비·N빵 계산기", "이미지 용량 줄이기·리사이즈·WebP 변환기", "글자 수·바이트·단어 수 세기", "택배 규격·부피무게·운임 비교 계산기"]) and all(x not in ogdesc for x in ["30종", "31종", "32종", "33종", "36종", "38종", "39종", "42종", "43종", "46종", "47종", "48종", "51종", "54종", "55종", "57종", "60종", "62종", "64종", "66종", "67종", "68종", "71종", "72종", "73종", "74종", "75종"]))
             check("meta_canonical", "canonical = 루트", pg.locator('link[rel="canonical"]').get_attribute("href") == DEPLOY_ROOT)
             check("meta_verification", "네이버·구글 확인 메타 유지",
                   pg.locator('meta[name="naver-site-verification"]').get_attribute("content") == "3ba6002abb587b645de423248470829396ab0608"
@@ -241,15 +251,15 @@ def main():
             # ---- JSON-LD ----
             ld = json.loads(pg.locator('script[type="application/ld+json"]').first.inner_text())
             has_part = ld.get("hasPart", [])
-            check("jsonld_haspart", "JSON-LD hasPart 75개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
-                  len(has_part) == 75 and all(any(h.get("url") == u for h in has_part) for u in (NEW_TOOL_URL, FOCUS_URL, SEOULTAP_URL, YOUTH_URL, CUBESHELF_URL, PAYOFF_URL, PENSION_URL, SAJU_URL, VERSE_KR_URL, VERSE_EN_URL, CARTAX_URL, FBA_URL, SOUND_URL, DEBT_URL, VATNOTE_URL, GSTVAT_URL, WITHHOLDING_URL, ELECTRIC_URL, GIFT_URL, SPLIT_URL, MIROKU_URL, ZH_URL, MVNO_URL, DEPOSIT_URL, MARGINCART_URL, EVCOMPASS_URL, SUBSCRIBE_URL, SAASBENCH_URL, SUMTEUM_URL, EBAY_URL, RENT_URL, MILEAGE_URL, ISA_URL, DRIVELEDGER_URL, CHENGYAK_URL, COMPOUNDSEED_URL, ACADEMY_URL, CAFE_URL, PET_URL, KR_URL, STAYMARGIN_URL, ANNUAL_URL, BROKER_URL, INTEREST_URL, QRUTM_URL, PARTTIME_URL, SEOLLAL_URL, HOLIDAY_URL, WORDCHECK_URL)), len(has_part))
-            check("jsonld_desc", "JSON-LD 설명 75종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录", all(k in ld.get("description", "") for k in ["75종", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "丁未录", "요금줄임표", "보증금지킴표", "MarginCart", "전비나침반", "구독다이어트", "MetricBench", "청약나침반", "CompoundSeed", "학원 안내문", "카페 원가계산기", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생 계산기", "부동산 중개보수 계산기", "예금·적금 세후 이자 계산기", "QR 코드 생성기", "알바 인건비 계산기", "설날 인사말 문구 만들기", "2027 공휴일·황금연휴 플래너", "셀러 상세페이지 금지어·과대광고 검사기"]) and all(x not in ld.get("description", "") for x in ["30종", "31종", "32종", "33종", "36종", "38종", "39종", "42종", "43종", "46종", "47종", "48종", "51종", "54종", "55종", "57종", "60종", "62종", "64종", "66종", "67종", "68종", "71종", "72종", "73종", "74종"]))
+            check("jsonld_haspart", "JSON-LD hasPart 81개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+                  len(has_part) == 81 and all(any(h.get("url") == u for h in has_part) for u in (NEW_TOOL_URL, FOCUS_URL, SEOULTAP_URL, YOUTH_URL, CUBESHELF_URL, PAYOFF_URL, PENSION_URL, SAJU_URL, VERSE_KR_URL, VERSE_EN_URL, CARTAX_URL, FBA_URL, SOUND_URL, DEBT_URL, VATNOTE_URL, GSTVAT_URL, WITHHOLDING_URL, ELECTRIC_URL, GIFT_URL, SPLIT_URL, MIROKU_URL, ZH_URL, MVNO_URL, DEPOSIT_URL, MARGINCART_URL, EVCOMPASS_URL, SUBSCRIBE_URL, SAASBENCH_URL, SUMTEUM_URL, EBAY_URL, RENT_URL, MILEAGE_URL, ISA_URL, DRIVELEDGER_URL, CHENGYAK_URL, COMPOUNDSEED_URL, ACADEMY_URL, CAFE_URL, PET_URL, KR_URL, STAYMARGIN_URL, ANNUAL_URL, BROKER_URL, INTEREST_URL, QRUTM_URL, PARTTIME_URL, SEOLLAL_URL, HOLIDAY_URL, WORDCHECK_URL, NATIONAL_PENSION_URL, SALARY_URL, FUEL_URL, IMAGERESIZE_URL, TEXTCOUNTER_URL, PARCEL_URL)), len(has_part))
+            check("jsonld_desc", "JSON-LD 설명 81종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录", all(k in ld.get("description", "") for k in ["81종", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "丁未录", "요금줄임표", "보증금지킴표", "MarginCart", "전비나침반", "구독다이어트", "MetricBench", "청약나침반", "CompoundSeed", "학원 안내문", "카페 원가계산기", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생 계산기", "부동산 중개보수 계산기", "예금·적금 세후 이자 계산기", "QR 코드 생성기", "알바 인건비 계산기", "설날 인사말 문구 만들기", "2027 공휴일·황금연휴 플래너", "셀러 상세페이지 금지어·과대광고 검사기", "국민연금 수령나이·조기 감액·연기 증액·손익분기 비교 계산기", "2027 연봉 실수령액·연봉 협상 비교(A vs B) 계산기", "주유비·연비·N빵·전기차 유지비 비교 계산기", "로컬 이미지 리사이즈·WebP 변환기", "글자 수·바이트·단어 수·키워드 밀도 카운터", "2027 우체국 개편·택배 5사·해외 부피무게 비교 계산기"]) and all(x not in ld.get("description", "") for x in ["30종", "31종", "32종", "33종", "36종", "38종", "39종", "42종", "43종", "46종", "47종", "48종", "51종", "54종", "55종", "57종", "60종", "62종", "64종", "66종", "67종", "68종", "71종", "72종", "73종", "74종", "75종"]))
 
             # ---- structure: 29 cards, all unique ----
             all_cards = pg.locator("#cardGrid .tool-card")
-            check("card_count", "도구 카드 75개", all_cards.count() == 75, all_cards.count())
+            check("card_count", "도구 카드 81개", all_cards.count() == 81, all_cards.count())
             hrefs = [a.get_attribute("href") for a in all_cards.all()]
-            check("card_href_unique", "75개 카드 href 중복 없음 · 모두 절대 URL", len(set(hrefs)) == 75 and all(h.startswith(DEPLOY_ROOT) for h in hrefs))
+            check("card_href_unique", "81개 카드 href 중복 없음 · 모두 절대 URL", len(set(hrefs)) == 81 and all(h.startswith(DEPLOY_ROOT) for h in hrefs))
             check("card_new_27th", "27번째 카드 = 한입보드(baby-food-cube-tracker) · t-pistachio · data-lang=ko · data-cat=baby",
                   hrefs[26] == NEW_TOOL_URL and "t-pistachio" in all_cards.nth(26).get_attribute("class")
                   and all_cards.nth(26).get_attribute("data-lang") == "ko" and all_cards.nth(26).get_attribute("data-cat") == "baby"
@@ -449,22 +459,52 @@ def main():
                   and "셀러 상세페이지 금지어·과대광고 검사기" in all_cards.nth(74).inner_text() and "994개" in all_cards.nth(74).inner_text()
                   and "과대광고" in all_cards.nth(74).inner_text() and "지재권" in all_cards.nth(74).get_attribute("data-tags")
                   and "금지어" in all_cards.nth(74).get_attribute("data-tags"), (hrefs[74], all_cards.count()))
-            check("card_data_attrs", "75개 카드 모두 data-lang/data-cat/data-tags 보유",
+            check("card_new_76th", "76번째=국민연금 수령나이·조기·연기 계산기(national-pension-calc · t-natpension · ko · tax) — 조기 감액·연기 증액·손익분기",
+                  hrefs[75] == NATIONAL_PENSION_URL and "t-natpension" in all_cards.nth(75).get_attribute("class")
+                  and all_cards.nth(75).get_attribute("data-lang") == "ko" and all_cards.nth(75).get_attribute("data-cat") == "tax"
+                  and "국민연금 수령나이·조기·연기 계산기" in all_cards.nth(75).inner_text() and "손익분기" in all_cards.nth(75).inner_text()
+                  and "조기노령연금" in all_cards.nth(75).get_attribute("data-tags"), (hrefs[75], all_cards.count()))
+            check("card_new_77th", "77번째=2027 연봉 실수령액·연봉 협상 비교 계산기(salary-calc-2027 · t-salary · ko · tax) — 간이세액표·A vs B",
+                  hrefs[76] == SALARY_URL and "t-salary" in all_cards.nth(76).get_attribute("class")
+                  and all_cards.nth(76).get_attribute("data-lang") == "ko" and all_cards.nth(76).get_attribute("data-cat") == "tax"
+                  and "2027 연봉 실수령액 계산기" in all_cards.nth(76).inner_text() and "연봉 협상 비교" in all_cards.nth(76).inner_text()
+                  and "간이세액표" in all_cards.nth(76).get_attribute("data-tags"), (hrefs[76], all_cards.count()))
+            check("card_new_78th", "78번째=주유비·연비·N빵 계산기(fuel-cost-calc · t-fuel · ko · other) — 전기차 유지비 비교",
+                  hrefs[77] == FUEL_URL and "t-fuel" in all_cards.nth(77).get_attribute("class")
+                  and all_cards.nth(77).get_attribute("data-lang") == "ko" and all_cards.nth(77).get_attribute("data-cat") == "other"
+                  and "주유비·연비·N빵 계산기" in all_cards.nth(77).inner_text() and "전기차" in all_cards.nth(77).inner_text()
+                  and "N빵" in all_cards.nth(77).get_attribute("data-tags"), (hrefs[77], all_cards.count()))
+            check("card_new_79th", "79번째=이미지 용량 줄이기·리사이즈·WebP 변환기(image-resize-local · t-imageresize · ko · seller)",
+                  hrefs[78] == IMAGERESIZE_URL and "t-imageresize" in all_cards.nth(78).get_attribute("class")
+                  and all_cards.nth(78).get_attribute("data-lang") == "ko" and all_cards.nth(78).get_attribute("data-cat") == "seller"
+                  and "이미지 용량 줄이기·리사이즈·WebP 변환기" in all_cards.nth(78).inner_text() and "ZIP" in all_cards.nth(78).inner_text()
+                  and "WebP 변환" in all_cards.nth(78).get_attribute("data-tags"), (hrefs[78], all_cards.count()))
+            check("card_new_80th", "80번째=글자 수·바이트·단어 수 세기(text-counter · t-textcount · ko · other) — 키워드 밀도",
+                  hrefs[79] == TEXTCOUNTER_URL and "t-textcount" in all_cards.nth(79).get_attribute("class")
+                  and all_cards.nth(79).get_attribute("data-lang") == "ko" and all_cards.nth(79).get_attribute("data-cat") == "other"
+                  and "글자 수·바이트·단어 수 세기" in all_cards.nth(79).inner_text() and "키워드 밀도" in all_cards.nth(79).inner_text()
+                  and "바이트 계산기" in all_cards.nth(79).get_attribute("data-tags"), (hrefs[79], all_cards.count()))
+            check("card_new_81st", "81번째=택배 규격·부피무게·운임 비교 계산기(parcel-size-calc · t-parcel · ko · seller)",
+                  hrefs[80] == PARCEL_URL and "t-parcel" in all_cards.nth(80).get_attribute("class")
+                  and all_cards.nth(80).get_attribute("data-lang") == "ko" and all_cards.nth(80).get_attribute("data-cat") == "seller"
+                  and "택배 규격·부피무게·운임 비교 계산기" in all_cards.nth(80).inner_text() and "부피무게" in all_cards.nth(80).inner_text()
+                  and "부피무게" in all_cards.nth(80).get_attribute("data-tags"), (hrefs[80], all_cards.count()))
+            check("card_data_attrs", "81개 카드 모두 data-lang/data-cat/data-tags 보유",
                   all(c.get_attribute("data-lang") in ("ko", "en", "de", "es", "ja", "zh") and c.get_attribute("data-cat") and c.get_attribute("data-tags") for c in all_cards.all()))
-            check("card_icon_href", "아이콘·제목 75개 모두 표시", pg.locator("#cardGrid .tool-card .tool-icon").count() == 75
-                  and pg.locator("#cardGrid .tool-card h3").count() == 75)
+            check("card_icon_href", "아이콘·제목 81개 모두 표시", pg.locator("#cardGrid .tool-card .tool-icon").count() == 81
+                  and pg.locator("#cardGrid .tool-card h3").count() == 81)
 
             # ---- intro collapsed ----
-            check("intro_compact", "상단 소개: 1줄 제목 + 1줄 부제(75종)만 기본 노출",
+            check("intro_compact", "상단 소개: 1줄 제목 + 1줄 부제(81종)만 기본 노출",
                   pg.locator(".intro h1").inner_text().strip() == "무료 계산기 · AI 웹툴 모음"
-                  and "가입·설치 없이 바로 쓰는 무료 도구·계산기 75종" in pg.locator(".intro-sub").inner_text()
+                  and "가입·설치 없이 바로 쓰는 무료 도구·계산기 81종" in pg.locator(".intro-sub").inner_text()
                   and pg.locator(".hero").count() == 0 and pg.locator(".hero-chips").count() == 0 and pg.locator(".hero-art").count() == 0)
             details = pg.locator(".intro-more")
             check("intro_details_closed", "긴 도구 나열 문단은 <details> 기본 접힘 · '설명 보기 ▾' 표시",
                   details.get_attribute("open") is None and pg.locator(".intro-desc").is_hidden()
                   and pg.locator(".intro-more .label-open").is_visible() and "설명 보기 ▾" in pg.locator(".intro-more summary").inner_text())
-            check("intro_desc_full", "접힌 문단에 75개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
-                  len(pg.locator(".intro-desc").text_content()) > 500 and all(k in pg.locator(".intro-desc").text_content() for k in ["한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "四柱推命", "丁未录", "四柱八字", "요금줄임표", "보증금지킴표", "MarginCart", "숨틈", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "안내문 한 장", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생", "부동산 중개보수", "예금·적금 세후 이자", "QR 코드 생성기", "UTM 링크", "알바 인건비 계산기", "사장님의 월 총부담", "설날 인사말 문구 만들기", "붉은 양의 해", "2027 공휴일·황금연휴 플래너", "공휴일 24일", "셀러 상세페이지 금지어·과대광고 검사기", "994개"]))
+            check("intro_desc_full", "접힌 문단에 81개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+                  len(pg.locator(".intro-desc").text_content()) > 500 and all(k in pg.locator(".intro-desc").text_content() for k in ["한입큐브", "하루숨", "SeoulTap", "청년혜택레이더", "CubeShelf", "PayoffNote", "연금나침반", "정미록", "차세아낀표", "FBALedger", "Korean Sound Lab", "빚 탈출 수첩", "간이부가세 노트", "TaxTally", "수령액노트", "누진레이더", "경조사비 나침반", "SplitNote", "丁未録", "四柱推命", "丁未录", "四柱八字", "요금줄임표", "보증금지킴표", "MarginCart", "숨틈", "BidMargin", "전월세 저울", "마일리지환급표", "ISA절세노트", "DriveLedger", "안내문 한 장", "한잔 셈", "멍냥 요금 계산기", "마진 한눈", "StayMargin", "연차 발생", "부동산 중개보수", "예금·적금 세후 이자", "QR 코드 생성기", "UTM 링크", "알바 인건비 계산기", "사장님의 월 총부담", "설날 인사말 문구 만들기", "붉은 양의 해", "2027 공휴일·황금연휴 플래너", "공휴일 24일", "셀러 상세페이지 금지어·과대광고 검사기", "994개", "국민연금 수령나이·조기·연기 계산기", "2027 연봉 실수령액·연봉 협상 비교 계산기", "주유비·연비·N빵 계산기", "이미지 용량 줄이기·리사이즈·WebP 변환기", "글자 수·바이트·단어 수 세기", "택배 규격·부피무게·운임 비교 계산기"]))
             pg.click(".intro-more summary")
             pg.wait_for_timeout(120)
             check("intro_details_open", "설명 보기 클릭 → 펼침 + '접기 ▴' 라벨",
@@ -489,7 +529,7 @@ def main():
             check("chips_scrollable", "칩 줄 가로 스크롤 가능 · 페이지 가로 넘침 0 (390px)",
                   pg.evaluate("getComputedStyle(document.querySelector('#catChips')).overflowX") == "auto"
                   and pg.evaluate("document.documentElement.scrollWidth <= window.innerWidth"))
-            check("default_status", "기본 상태 표시: 도구 75개", status_text(pg) == "도구 75개", status_text(pg))
+            check("default_status", "기본 상태 표시: 도구 81개", status_text(pg) == "도구 81개", status_text(pg))
 
             # ---- mobile first screen ----
             first = pg.evaluate("""() => {
@@ -547,8 +587,14 @@ def main():
                 "설날 인사말",
                 "공휴일 달력",
                 "금지어",
+                "조기노령연금",
+                "실수령 반영률",
+                "카톡 정산",
+                "WebP 변환기",
+                "키워드 밀도",
+                "부피무게",
             ]
-            assert len(unique_queries) == 75
+            assert len(unique_queries) == 81
             all_ok, bad = True, []
             for i, q in enumerate(unique_queries):
                 pg.fill("#toolSearch", q)
@@ -557,9 +603,9 @@ def main():
                 if got != [hrefs[i]]:
                     all_ok = False
                     bad.append((q, len(got), hrefs[i], got[:3]))
-            check("search_each_card_unique", "75개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)", all_ok, bad[:3])
-            check("search_status_filtered", "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 75개",
-                  status_text(pg) == "조건에 맞는 도구 1개 / 전체 75개", status_text(pg))
+            check("search_each_card_unique", "81개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)", all_ok, bad[:3])
+            check("search_status_filtered", "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 81개",
+                  status_text(pg) == "조건에 맞는 도구 1개 / 전체 81개", status_text(pg))
 
             # ---- brief keywords ----
             def search(q):
@@ -883,19 +929,38 @@ def main():
             r = search("994개")
             check("kw_wordcheck_count", "검색 '994개' → 셀러 상세페이지 금지어·과대광고 검사기 1종", len(r) == 1 and "셀러 상세페이지 금지어·과대광고 검사기" in r[0], r)
 
+            r = search("국민연금")
+            check("kw_natpension_three", "검색 '국민연금' → 국민연금 수령나이 계산기 + 연금나침반·최저시급 카드 안내(역할 구분) 포함", len(r) == 5 and any("국민연금 수령나이·조기·연기 계산기" in t for t in r) and any("연금나침반" in t for t in r), r)
+            r = search("조기노령연금")
+            check("kw_natpension_early", "검색 '조기노령연금' → 국민연금 수령나이·조기·연기 계산기 1종", len(r) == 1 and "국민연금 수령나이·조기·연기 계산기" in r[0], r)
+            r = search("연봉 협상")
+            check("kw_salary_negotiation", "검색 '연봉 협상' → 2027 연봉 실수령액 계산기 + 최저시급 계산기(역할 안내) 2종", len(r) == 2 and any("2027 연봉 실수령액 계산기" in t for t in r) and any("최저시급" in t for t in r), r)
+            r = search("간이세액표")
+            check("kw_salary_table", "검색 '간이세액표' → 2027 연봉 실수령액 계산기 1종", len(r) == 1 and "2027 연봉 실수령액 계산기" in r[0], r)
+            r = search("주유비")
+            check("kw_fuel", "검색 '주유비' → 주유비·연비·N빵 계산기 + 차세아낀표(역할 안내) 2종", len(r) == 2 and any("주유비·연비·N빵 계산기" in t for t in r) and any("차세아낀표" in t for t in r), r)
+            r = search("이미지 리사이즈")
+            check("kw_imageresize", "검색 '이미지 리사이즈' → 이미지 용량 줄이기·리사이즈·WebP 변환기 1종", len(r) == 1 and "이미지 용량 줄이기·리사이즈·WebP 변환기" in r[0], r)
+            r = search("EUC-KR")
+            check("kw_textcounter", "검색 'EUC-KR' → 글자 수·바이트·단어 수 세기 1종", len(r) == 1 and "글자 수·바이트·단어 수 세기" in r[0], r)
+            r = search("택배")
+            check("kw_parcel", "검색 '택배' → 택배 규격·부피무게·운임 비교 계산기 1종", len(r) == 1 and "택배 규격·부피무게·운임 비교 계산기" in r[0], r)
+            r = search("우체국")
+            check("kw_parcel_post", "검색 '우체국' → 택배 규격·부피무게·운임 비교 계산기 1종", len(r) == 1 and "택배 규격·부피무게·운임 비교 계산기" in r[0], r)
+
             # clear button
             check("search_clear_visible", "검색어 입력 시 지우기(✕) 버튼 노출", pg.locator("#searchClear").is_visible())
             pg.click("#searchClear")
             pg.wait_for_timeout(100)
-            check("search_clear_works", "지우기 버튼 → 검색어 비움 · 75개 복귀 · 상태 문구 복귀",
-                  pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 75 and status_text(pg) == "도구 75개")
+            check("search_clear_works", "지우기 버튼 → 검색어 비움 · 81개 복귀 · 상태 문구 복귀",
+                  pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 81 and status_text(pg) == "도구 81개")
 
             # ---- language chips ----
             pg.fill("#toolSearch", "")
             pg.click('#langChips [data-lang="ko"]')
             pg.wait_for_timeout(80)
             ko_titles = visible_titles(pg)
-            check("lang_ko", "한국어 필터: 50종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기·알바 인건비 계산기·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·셀러 상세페이지 금지어·과대광고 검사기 포함)", len(ko_titles) == 50 and status_text(pg) == "조건에 맞는 도구 50개 / 전체 75개", len(ko_titles))
+            check("lang_ko", "한국어 필터: 56종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기·알바 인건비 계산기·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·셀러 상세페이지 금지어·과대광고 검사기·국민연금 수령나이·연봉 실수령액·주유비·이미지 리사이즈·글자 수·택배 규격 포함)", len(ko_titles) == 56 and status_text(pg) == "조건에 맞는 도구 56개 / 전체 81개", len(ko_titles))
             check("lang_aria", "활성 칩 aria-pressed=true · is-active",
                   pg.locator('#langChips [data-lang="ko"]').get_attribute("aria-pressed") == "true"
                   and pg.locator('#langChips [data-lang="ko"]').get_attribute("class").find("is-active") >= 0
@@ -908,18 +973,18 @@ def main():
             pg.click('#langChips [data-lang="ja"]')
             pg.wait_for_timeout(80)
             check("lang_ja", "日本語 필터: 1종(丁未録 日本語版)",
-                  visible_hrefs(pg) == [MIROKU_URL] and status_text(pg) == "조건에 맞는 도구 1개 / 전체 75개", visible_titles(pg))
+                  visible_hrefs(pg) == [MIROKU_URL] and status_text(pg) == "조건에 맞는 도구 1개 / 전체 81개", visible_titles(pg))
             pg.click('#langChips [data-lang="zh"]')
             pg.wait_for_timeout(80)
             check("lang_zh", "中文 필터: 1종(丁未录 简体中文版)",
-                  visible_hrefs(pg) == [ZH_URL] and status_text(pg) == "조건에 맞는 도구 1개 / 전체 75개", visible_titles(pg))
+                  visible_hrefs(pg) == [ZH_URL] and status_text(pg) == "조건에 맞는 도구 1개 / 전체 81개", visible_titles(pg))
             pg.click('#langChips [data-lang="dees"]')
             pg.wait_for_timeout(80)
             dees_hrefs = visible_hrefs(pg)
             check("lang_dees", "DE·ES 필터: 3종(독일 2 + 스페인 1)", len(dees_hrefs) == 3 and set(dees_hrefs) == {hrefs[23], hrefs[24], hrefs[25]}, len(dees_hrefs))
             pg.click('#langChips [data-lang="all"]')
             pg.wait_for_timeout(80)
-            check("lang_all", "전체 언어 복귀: 75종", len(visible_hrefs(pg)) == 75)
+            check("lang_all", "전체 언어 복귀: 81종", len(visible_hrefs(pg)) == 81)
 
             # ---- category chips ----
             pg.click('#catChips [data-cat="baby"]')
@@ -929,17 +994,17 @@ def main():
                   set(baby_hrefs) == {hrefs[1], hrefs[21], hrefs[26], hrefs[27], hrefs[30]} and len(baby_hrefs) == 5, len(baby_hrefs))
             pg.click('#catChips [data-cat="tax"]')
             pg.wait_for_timeout(80)
-            check("cat_tax", "세금·급여: 17종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기·예금·적금 세후 이자 계산기·알바 인건비 계산기 포함)", len(visible_hrefs(pg)) == 17 and ANNUAL_URL in visible_hrefs(pg) and INTEREST_URL in visible_hrefs(pg) and PARTTIME_URL in visible_hrefs(pg), len(visible_hrefs(pg)))
+            check("cat_tax", "세금·급여: 19종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기·예금·적금 세후 이자 계산기·알바 인건비 계산기·국민연금 수령나이·2027 연봉 실수령액 포함)", len(visible_hrefs(pg)) == 19 and ANNUAL_URL in visible_hrefs(pg) and INTEREST_URL in visible_hrefs(pg) and PARTTIME_URL in visible_hrefs(pg) and NATIONAL_PENSION_URL in visible_hrefs(pg) and SALARY_URL in visible_hrefs(pg), len(visible_hrefs(pg)))
             pg.click('#catChips [data-cat="housing"]')
             pg.wait_for_timeout(80)
             check("cat_housing", "주거·대출: 12종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울·청약나침반·부동산 중개보수 계산기 포함)", len(visible_hrefs(pg)) == 12 and BROKER_URL in visible_hrefs(pg), len(visible_hrefs(pg)))
             pg.click('#catChips [data-cat="seller"]')
             pg.wait_for_timeout(80)
-            check("cat_seller", "셀러: 13종(FBALedger·MarginCart·MetricBench·BidMargin·마진 한눈·QR 코드 생성기·UTM 링크 메이커·셀러 상세페이지 금지어·과대광고 검사기 포함)", len(visible_hrefs(pg)) == 13 and QRUTM_URL in visible_hrefs(pg) and WORDCHECK_URL in visible_hrefs(pg), len(visible_hrefs(pg)))
+            check("cat_seller", "셀러: 15종(FBALedger·MarginCart·MetricBench·BidMargin·마진 한눈·QR 코드 생성기·UTM 링크 메이커·셀러 상세페이지 금지어·과대광고 검사기·이미지 리사이즈·택배 규격 포함)", len(visible_hrefs(pg)) == 15 and QRUTM_URL in visible_hrefs(pg) and WORDCHECK_URL in visible_hrefs(pg) and IMAGERESIZE_URL in visible_hrefs(pg) and PARCEL_URL in visible_hrefs(pg), len(visible_hrefs(pg)))
             pg.click('#catChips [data-cat="other"]')
             pg.wait_for_timeout(80)
             other_hrefs = visible_hrefs(pg)
-            check("cat_other", "기타: 28종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈·멍냥 요금 계산기·StayMargin·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너 포함)", len(other_hrefs) == 28 and set(other_hrefs) == {hrefs[0], hrefs[7], hrefs[8], hrefs[9], hrefs[17], hrefs[28], hrefs[29], hrefs[33], hrefs[34], hrefs[35], hrefs[38], hrefs[44], hrefs[45], hrefs[46], hrefs[47], hrefs[48], hrefs[51], hrefs[52], hrefs[54], hrefs[57], hrefs[59], hrefs[61], hrefs[62], hrefs[63], hrefs[64], hrefs[66], hrefs[72], hrefs[73]}, len(other_hrefs))
+            check("cat_other", "기타: 30종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈·멍냥 요금 계산기·StayMargin·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·주유비·연비·N빵·글자 수 세기 포함)", len(other_hrefs) == 30 and set(other_hrefs) == {hrefs[0], hrefs[7], hrefs[8], hrefs[9], hrefs[17], hrefs[28], hrefs[29], hrefs[33], hrefs[34], hrefs[35], hrefs[38], hrefs[44], hrefs[45], hrefs[46], hrefs[47], hrefs[48], hrefs[51], hrefs[52], hrefs[54], hrefs[57], hrefs[59], hrefs[61], hrefs[62], hrefs[63], hrefs[64], hrefs[66], hrefs[72], hrefs[73], hrefs[77], hrefs[79]}, len(other_hrefs))
 
             # combined filter: language + category + search
             pg.click('#catChips [data-cat="baby"]')
@@ -953,16 +1018,16 @@ def main():
             pg.click('#langChips [data-lang="en"]')
             pg.wait_for_timeout(80)
             check("combo_baby_en", "조합(육아·돌봄 + English): CubeShelf 1종",
-                  visible_hrefs(pg) == [CUBESHELF_URL] and status_text(pg) == "조건에 맞는 도구 1개 / 전체 75개", visible_titles(pg))
+                  visible_hrefs(pg) == [CUBESHELF_URL] and status_text(pg) == "조건에 맞는 도구 1개 / 전체 81개", visible_titles(pg))
             pg.click('#langChips [data-lang="dees"]')
             pg.wait_for_timeout(80)
             check("combo_empty", "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
                   len(visible_hrefs(pg)) == 0 and pg.locator("#emptyState").is_visible()
-                  and status_text(pg) == "조건에 맞는 도구 0개 / 전체 75개", status_text(pg))
+                  and status_text(pg) == "조건에 맞는 도구 0개 / 전체 81개", status_text(pg))
             pg.click("#emptyReset")
             pg.wait_for_timeout(100)
-            check("empty_reset", "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 75종 복귀",
-                  len(visible_hrefs(pg)) == 75 and pg.input_value("#toolSearch") == ""
+            check("empty_reset", "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 81종 복귀",
+                  len(visible_hrefs(pg)) == 81 and pg.input_value("#toolSearch") == ""
                   and pg.locator('#langChips [data-lang="all"]').get_attribute("aria-pressed") == "true"
                   and pg.locator('#catChips [data-cat="all"]').get_attribute("aria-pressed") == "true")
 
@@ -972,7 +1037,7 @@ def main():
             check("search_no_result", "없는 검색어 → 빈 결과 안내", pg.locator("#emptyState").is_visible() and len(visible_hrefs(pg)) == 0)
             pg.press("#toolSearch", "Escape")
             pg.wait_for_timeout(80)
-            check("search_escape", "Escape → 검색어 지우고 75종 복귀", pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 75)
+            check("search_escape", "Escape → 검색어 지우고 81종 복귀", pg.input_value("#toolSearch") == "" and len(visible_hrefs(pg)) == 81)
 
             # '/' shortcut focuses search
             pg.evaluate("document.activeElement && document.activeElement.blur()")
@@ -1012,9 +1077,9 @@ def main():
             pg2 = ctx2.new_page()
             tracker.attach(pg2, "desktop")
             pg2.goto(base + "/", wait_until="networkidle")
-            check("desktop_48", "데스크톱: 75개 카드 모두 표시", len(visible_hrefs(pg2)) == 75)
+            check("desktop_48", "데스크톱: 81개 카드 모두 표시", len(visible_hrefs(pg2)) == 81)
             cols = pg2.evaluate("getComputedStyle(document.querySelector('.card-grid')).gridTemplateColumns.split(' ').length")
-            check("desktop_3cols", "데스크톱 3열 그리드 · 75개 = 3열 정렬(25줄 · 마지막 줄 3개)", cols == 3, cols)
+            check("desktop_3cols", "데스크톱 3열 그리드 · 81개 = 3열 정렬(27줄 · 마지막 줄 3개)", cols == 3, cols)
             sw = pg2.evaluate("document.documentElement.scrollWidth"); iw = pg2.evaluate("window.innerWidth")
             check("desktop_no_hscroll", "데스크톱 가로 스크롤 0", sw <= iw, f"{sw}/{iw}")
             # resize to tablet 800 → 2 columns, no hscroll
@@ -1057,8 +1122,8 @@ def main():
                   and "View Guide No. 04" in sll["cards"][3]["go"]
                   and all(c["price"] == pr for c, pr in zip(sll["cards"], ["$7.90", "$9.90", "$5.90", "$5.90"])),
                   sll and sll["cards"][3])
-            check("sll_nav", "헤더 내비에 '서울 가이드'(#sll) 링크 · 75개 도구 카드와 분리(#cardGrid 밖)",
-                  bool(sll) and ["#sll", "서울 가이드"] in sll["nav"] and pg2.locator("#sll .tool-card").count() == 0 and pg2.locator("#cardGrid .tool-card").count() == 75,
+            check("sll_nav", "헤더 내비에 '서울 가이드'(#sll) 링크 · 81개 도구 카드와 분리(#cardGrid 밖)",
+                  bool(sll) and ["#sll", "서울 가이드"] in sll["nav"] and pg2.locator("#sll .tool-card").count() == 0 and pg2.locator("#cardGrid .tool-card").count() == 81,
                   sll and sll["nav"])
             sll_cols = pg2.evaluate("getComputedStyle(document.querySelector('.sll-grid')).gridTemplateColumns.split(' ').length")
             check("sll_desktop_4cols", "데스크톱 1280: 가이드 카드 4열", sll_cols == 4, sll_cols)
@@ -1094,8 +1159,8 @@ def main():
                   and b1.get("href") == "./jachi/" and b1.get("path") == "/jachi/" and b1.get("h3") == "첫 자취생 시스템 — 베타 체험판" and "계약 전부터 입주 후 첫 100일까지, 자취 준비를 순서대로 체크해요" in b1.get("p", "")
                   and "베타 체험판" in b1.get("tag", "") and "t-jachi" in b1.get("cls", ""),
                   beta)
-            check("beta_separate", "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 75종·상태 문구 유지",
-                  bool(beta) and beta["inGrid"] is False and beta["gridCount"] == 75 and beta["status"] == "도구 75개",
+            check("beta_separate", "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 81종·상태 문구 유지",
+                  bool(beta) and beta["inGrid"] is False and beta["gridCount"] == 81 and beta["status"] == "도구 81개",
                   beta and (beta["inGrid"], beta["gridCount"], beta["status"]))
             beta_cols = pg2.evaluate("getComputedStyle(document.querySelector('#beta .card-grid')).gridTemplateColumns.split(' ').length")
             check("beta_desktop_grid", "데스크톱 1280: 베타 카드 그리드 3열 정렬", beta_cols == 3, beta_cols)

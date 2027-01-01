@@ -402,6 +402,36 @@
   --wordcheck-line: #E2E8F0;
   --wordcheck-ink: #0F172A;
   --wordcheck-dot: #4338CA;
+  /* 76. 국민연금 수령나이·조기·연기 — 크림 · 딥틸 */
+  --natpension-bg: #FBF7EC;
+  --natpension-line: #E7DFC9;
+  --natpension-ink: #0E5A60;
+  --natpension-dot: #C2760D;
+  /* 77. 2027 연봉 실수령액·연봉 협상 비교 — 아이보리 · 딥그린 */
+  --salary-bg: #F7F4EC;
+  --salary-line: #E6DFCB;
+  --salary-ink: #0B4B3A;
+  --salary-dot: #0B8F6A;
+  /* 78. 주유비·연비·N빵 — 화이트 · 블루 */
+  --fuel-bg: #F3F6FC;
+  --fuel-line: #DCE4F5;
+  --fuel-ink: #1E40AF;
+  --fuel-dot: #3B82F6;
+  /* 79. 이미지 용량 줄이기·리사이즈·WebP — 화이트 · 퍼플 */
+  --imageresize-bg: #FAF5FF;
+  --imageresize-line: #EADDFB;
+  --imageresize-ink: #4C1D95;
+  --imageresize-dot: #6D28D9;
+  /* 80. 글자 수·바이트·단어 수 세기 — 크림 · 블루·민트 */
+  --textcount-bg: #F2FAF6;
+  --textcount-line: #CFEAE0;
+  --textcount-ink: #1D4ED8;
+  --textcount-dot: #10B981;
+  /* 81. 택배 규격·부피무게·운임 비교 — 크림 · 네이비·코랄 */
+  --parcel-bg: #FAF6EF;
+  --parcel-line: #EFE2CF;
+  --parcel-ink: #1E2A44;
+  --parcel-dot: #E85F1C;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -948,6 +978,12 @@ input {
 .t-seollal { --accent-bg: var(--seollal-bg); --accent-line: var(--seollal-line); --accent-ink: var(--seollal-ink); --accent-dot: var(--seollal-dot); }
 .t-holiday { --accent-bg: var(--holiday-bg); --accent-line: var(--holiday-line); --accent-ink: var(--holiday-ink); --accent-dot: var(--holiday-dot); }
 .t-wordcheck { --accent-bg: var(--wordcheck-bg); --accent-line: var(--wordcheck-line); --accent-ink: var(--wordcheck-ink); --accent-dot: var(--wordcheck-dot); }
+.t-natpension { --accent-bg: var(--natpension-bg); --accent-line: var(--natpension-line); --accent-ink: var(--natpension-ink); --accent-dot: var(--natpension-dot); }
+.t-salary { --accent-bg: var(--salary-bg); --accent-line: var(--salary-line); --accent-ink: var(--salary-ink); --accent-dot: var(--salary-dot); }
+.t-fuel { --accent-bg: var(--fuel-bg); --accent-line: var(--fuel-line); --accent-ink: var(--fuel-ink); --accent-dot: var(--fuel-dot); }
+.t-imageresize { --accent-bg: var(--imageresize-bg); --accent-line: var(--imageresize-line); --accent-ink: var(--imageresize-ink); --accent-dot: var(--imageresize-dot); }
+.t-textcount { --accent-bg: var(--textcount-bg); --accent-line: var(--textcount-line); --accent-ink: var(--textcount-ink); --accent-dot: var(--textcount-dot); }
+.t-parcel { --accent-bg: var(--parcel-bg); --accent-line: var(--parcel-line); --accent-ink: var(--parcel-ink); --accent-dot: var(--parcel-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
