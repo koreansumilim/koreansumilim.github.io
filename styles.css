@@ -382,6 +382,11 @@
   --qrutm-line: #EBC9DD;
   --qrutm-ink: #8E3B6E;
   --qrutm-dot: #1F7A74;
+  /* 72. 알바 인건비 계산기 — 아이스 블루 · 앰버 */
+  --employer-bg: #EEF4F8;
+  --employer-line: #C4DCEA;
+  --employer-ink: #1D5673;
+  --employer-dot: #B5621A;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -924,6 +929,7 @@ input {
 .t-broker { --accent-bg: var(--broker-bg); --accent-line: var(--broker-line); --accent-ink: var(--broker-ink); --accent-dot: var(--broker-dot); }
 .t-interest { --accent-bg: var(--interest-bg); --accent-line: var(--interest-line); --accent-ink: var(--interest-ink); --accent-dot: var(--interest-dot); }
 .t-qrutm { --accent-bg: var(--qrutm-bg); --accent-line: var(--qrutm-line); --accent-ink: var(--qrutm-ink); --accent-dot: var(--qrutm-dot); }
+.t-employer { --accent-bg: var(--employer-bg); --accent-line: var(--employer-line); --accent-ink: var(--employer-ink); --accent-dot: var(--employer-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
