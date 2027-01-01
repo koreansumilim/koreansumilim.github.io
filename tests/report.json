@@ -1,13 +1,13 @@
 {
-  "total": 302,
-  "passed": 302,
+  "total": 345,
+  "passed": 345,
   "failed": 0,
   "results": [
     {
       "id": "http_index",
       "name": "로컬 index.html HTTP 200",
       "ok": true,
-      "detail": "180348"
+      "detail": "203375"
     },
     {
       "id": "sitemap_new",
@@ -190,6 +190,66 @@
       "detail": ""
     },
     {
+      "id": "sitemap_new_2027_0102_unit-pyeong-calc",
+      "name": "sitemap.xml에 unit-pyeong-calc 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_dday-calc",
+      "name": "sitemap.xml에 dday-calc 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_bmi-calorie-calc",
+      "name": "sitemap.xml에 bmi-calorie-calc 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_password-generator",
+      "name": "sitemap.xml에 password-generator 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_percent-discount-calc",
+      "name": "sitemap.xml에 percent-discount-calc 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_color-contrast-calc",
+      "name": "sitemap.xml에 color-contrast-calc 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_random-picker",
+      "name": "sitemap.xml에 random-picker 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_json-formatter",
+      "name": "sitemap.xml에 json-formatter 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_customs-duty-calc",
+      "name": "sitemap.xml에 customs-duty-calc 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "sitemap_new_2027_0102_markdown-editor",
+      "name": "sitemap.xml에 markdown-editor 추가(lastmod 2027-01-02)",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "id": "sitemap_hourly_lastmod_2027_0102",
       "name": "sitemap.xml hourly-wage-calc lastmod 2027-01-02(고용보험 1.0% 확정 반영)",
       "ok": true,
@@ -197,9 +257,9 @@
     },
     {
       "id": "sitemap_count",
-      "name": "sitemap.xml URL 85개(루트 + 웹툴 81종 + 베타 2종 + AmzPull 랜딩)",
+      "name": "sitemap.xml URL 95개(루트 + 웹툴 91종 + 베타 2종 + AmzPull 랜딩)",
       "ok": true,
-      "detail": "85"
+      "detail": "95"
     },
     {
       "id": "sitemap_root_lastmod",
@@ -215,9 +275,9 @@
     },
     {
       "id": "meta_desc_51",
-      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 알바 인건비 계산기 + 설날 인사말 문구 만들기 + 2027 공휴일·황금연휴 플래너 + 셀러 상세페이지 금지어·과대광고 검사기 + 81종",
+      "name": "description: 이유식/한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록(사주) + 차세아낀표 + FBALedger + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録(日本語版) + 丁未录(简体中文版) + 요금줄임표 + 보증금지킴표 + MarginCart + BidMargin + 전월세 저울 + 마일리지환급표 + ISA절세노트 + DriveLedger + 청약나침반 + CompoundSeed + 멍냥 요금 계산기 + 마진 한눈 + StayMargin + 연차 발생 계산기 + 부동산 중개보수 계산기 + 예금·적금 세후 이자 계산기 + QR 코드 생성기 + 알바 인건비 계산기 + 설날 인사말 문구 만들기 + 2027 공휴일·황금연휴 플래너 + 셀러 상세페이지 금지어·과대광고 검사기 + 91종",
       "ok": true,
-      "detail": "국 개편·택배 5사 운임과 해외 부피무게를 비교하는 택배 규격·부피무게·운임 비교 계산기까지 — 무료로 바로 쓰는 계산기·AI 웹툴 81종을 한곳에서 모았습니다."
+      "detail": "상거래 개편 반영 해외직구 관부가세·총액 계산기, 마크다운 실시간 에디터·HTML 변환기까지 — 무료로 바로 쓰는 계산기·AI 웹툴 91종을 한곳에서 모았습니다."
     },
     {
       "id": "meta_keywords_new",
@@ -227,7 +287,7 @@
     },
     {
       "id": "meta_og_51",
-      "name": "og:description 81종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
+      "name": "og:description 91종 + 한입큐브 + 하루숨·SeoulTap + 청년혜택레이더 + CubeShelf + PayoffNote + 연금나침반 + 정미록 + Korean Sound Lab + 빚 탈출 수첩 + 간이부가세 노트 + TaxTally + 수령액노트 + 누진레이더 + 경조사비 나침반 + SplitNote + 丁未録 + 丁未录",
       "ok": true,
       "detail": ""
     },
@@ -251,25 +311,25 @@
     },
     {
       "id": "jsonld_haspart",
-      "name": "JSON-LD hasPart 81개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
+      "name": "JSON-LD hasPart 91개 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·보증금지킴표·MarginCart URL 포함",
       "ok": true,
-      "detail": "81"
+      "detail": "91"
     },
     {
       "id": "jsonld_desc",
-      "name": "JSON-LD 설명 81종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
+      "name": "JSON-LD 설명 91종 + 한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録·丁未录",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_count",
-      "name": "도구 카드 81개",
+      "name": "도구 카드 91개",
       "ok": true,
-      "detail": "81"
+      "detail": "91"
     },
     {
       "id": "card_href_unique",
-      "name": "81개 카드 href 중복 없음 · 모두 절대 URL",
+      "name": "91개 카드 href 중복 없음 · 모두 절대 URL",
       "ok": true,
       "detail": ""
     },
@@ -409,31 +469,31 @@
       "id": "card_new_67th",
       "name": "67번째=StayMargin(airbnb-profit-calc · t-staymargin · en · other) — Airbnb·단기임대 수익 계산기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/airbnb-profit-calc/', 91)"
     },
     {
       "id": "card_new_68th",
       "name": "68번째=연차 발생 계산기(annual-leave-calc · t-annual · ko · tax) — 입사일·회계연도 기준 연차 일수·소멸일 계산",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/annual-leave-calc/', 91)"
     },
     {
       "id": "card_new_69th",
       "name": "69번째=부동산 중개보수 계산기(brokerage-fee-calc · t-broker · ko · housing) — 매매·전세·월세 중개수수료 상한 전용(5번 이사 복비·전월세 비용 계산기와 구분)",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/brokerage-fee-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/brokerage-fee-calc/', 91)"
     },
     {
       "id": "card_new_70th",
       "name": "70번째=예금·적금 세후 이자 계산기(deposit-interest-calc · t-interest · ko · tax) — 이자소득세 15.4% 뗀 세후 이자·만기 수령액",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/deposit-interest-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/deposit-interest-calc/', 91)"
     },
     {
       "id": "card_new_71st",
       "name": "71번째=QR 코드 생성기 · UTM 링크 메이커(qr-utm-maker · t-qrutm · ko · seller) — 무료 QR 만들기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/qr-utm-maker/', 81)"
+      "detail": "('https://koreansumilim.github.io/qr-utm-maker/', 91)"
     },
     {
       "id": "card_5_moving_distinct",
@@ -445,7 +505,7 @@
       "id": "card_new_72nd",
       "name": "72번째=알바 인건비 계산기 — 사장님 총부담(parttime-employer-cost · t-employer · ko · tax) — 주휴수당·사업주 4대보험·퇴직금",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/parttime-employer-cost/', 81)"
+      "detail": "('https://koreansumilim.github.io/parttime-employer-cost/', 91)"
     },
     {
       "id": "card_15_hourly_distinct",
@@ -457,71 +517,131 @@
       "id": "card_new_73rd",
       "name": "73번째=2027 설날 인사말 문구 만들기 — 상황별 덕담 모음(seollal-greeting-2027 · t-seollal · ko · other) — 2027 정미년 붉은 양의 해",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/seollal-greeting-2027/', 81)"
+      "detail": "('https://koreansumilim.github.io/seollal-greeting-2027/', 91)"
     },
     {
       "id": "card_new_74th",
       "name": "74번째=2027 공휴일·황금연휴 플래너(holiday-planner-2027 · t-holiday · ko · other) — 연차 1일이면 6일·68번 연차 발생 계산기와 역할 구분",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/holiday-planner-2027/', 81)"
+      "detail": "('https://koreansumilim.github.io/holiday-planner-2027/', 91)"
     },
     {
       "id": "card_new_75th",
       "name": "75번째=셀러 상세페이지 금지어·과대광고 검사기(seller-word-check · t-wordcheck · ko · seller) — 금지 표현 994개·과대광고·지재권",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/seller-word-check/', 81)"
+      "detail": "('https://koreansumilim.github.io/seller-word-check/', 91)"
     },
     {
       "id": "card_new_76th",
       "name": "76번째=국민연금 수령나이·조기·연기 계산기(national-pension-calc · t-natpension · ko · tax) — 조기 감액·연기 증액·손익분기",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/national-pension-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/national-pension-calc/', 91)"
     },
     {
       "id": "card_new_77th",
       "name": "77번째=2027 연봉 실수령액·연봉 협상 비교 계산기(salary-calc-2027 · t-salary · ko · tax) — 간이세액표·A vs B",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/salary-calc-2027/', 81)"
+      "detail": "('https://koreansumilim.github.io/salary-calc-2027/', 91)"
     },
     {
       "id": "card_new_78th",
       "name": "78번째=주유비·연비·N빵 계산기(fuel-cost-calc · t-fuel · ko · other) — 전기차 유지비 비교",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/fuel-cost-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/fuel-cost-calc/', 91)"
     },
     {
       "id": "card_new_79th",
       "name": "79번째=이미지 용량 줄이기·리사이즈·WebP 변환기(image-resize-local · t-imageresize · ko · seller)",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/image-resize-local/', 81)"
+      "detail": "('https://koreansumilim.github.io/image-resize-local/', 91)"
     },
     {
       "id": "card_new_80th",
       "name": "80번째=글자 수·바이트·단어 수 세기(text-counter · t-textcount · ko · other) — 키워드 밀도",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/text-counter/', 81)"
+      "detail": "('https://koreansumilim.github.io/text-counter/', 91)"
     },
     {
       "id": "card_new_81st",
       "name": "81번째=택배 규격·부피무게·운임 비교 계산기(parcel-size-calc · t-parcel · ko · seller)",
       "ok": true,
-      "detail": "('https://koreansumilim.github.io/parcel-size-calc/', 81)"
+      "detail": "('https://koreansumilim.github.io/parcel-size-calc/', 91)"
+    },
+    {
+      "id": "card_new_82nd",
+      "name": "82번째=평수·㎡ 변환기(unit-pyeong-calc · t-unitpyeong · ko · housing) — 평당 가격·만능 단위 변환",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/unit-pyeong-calc/', 91)"
+    },
+    {
+      "id": "card_new_83rd",
+      "name": "83번째=날짜 계산기(dday-calc · t-dday · ko · other) — D-Day·만 나이·영업일",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/dday-calc/', 91)"
+    },
+    {
+      "id": "card_new_84th",
+      "name": "84번째=BMI·기초대사량·권장 칼로리 계산기(bmi-calorie-calc · t-bmi · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/bmi-calorie-calc/', 91)"
+    },
+    {
+      "id": "card_new_85th",
+      "name": "85번째=비밀번호 생성기·강도 검사기(password-generator · t-password · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/password-generator/', 91)"
+    },
+    {
+      "id": "card_new_86th",
+      "name": "86번째=퍼센트·할인율·증감률·원가 역산 계산기(percent-discount-calc · t-percent · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/percent-discount-calc/', 91)"
+    },
+    {
+      "id": "card_new_87th",
+      "name": "87번째=색상 코드 변환기·명암 대비(WCAG) 검사기(color-contrast-calc · t-contrast · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/color-contrast-calc/', 91)"
+    },
+    {
+      "id": "card_new_88th",
+      "name": "88번째=랜덤 뽑기·돌림판 룰렛·팀 나누기·숫자 추첨기(random-picker · t-picker · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/random-picker/', 91)"
+    },
+    {
+      "id": "card_new_89th",
+      "name": "89번째=JSON 포맷터·검증기·압축·CSV 변환기(json-formatter · t-jsonfmt · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/json-formatter/', 91)"
+    },
+    {
+      "id": "card_new_90th",
+      "name": "90번째=해외직구 관부가세·총액 계산기(customs-duty-calc · t-customs · ko · tax)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/customs-duty-calc/', 91)"
+    },
+    {
+      "id": "card_new_91st",
+      "name": "91번째=마크다운 실시간 에디터·HTML 변환기(markdown-editor · t-markdown · ko · other)",
+      "ok": true,
+      "detail": "('https://koreansumilim.github.io/markdown-editor/', 91)"
     },
     {
       "id": "card_data_attrs",
-      "name": "81개 카드 모두 data-lang/data-cat/data-tags 보유",
+      "name": "91개 카드 모두 data-lang/data-cat/data-tags 보유",
       "ok": true,
       "detail": ""
     },
     {
       "id": "card_icon_href",
-      "name": "아이콘·제목 81개 모두 표시",
+      "name": "아이콘·제목 91개 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "intro_compact",
-      "name": "상단 소개: 1줄 제목 + 1줄 부제(81종)만 기본 노출",
+      "name": "상단 소개: 1줄 제목 + 1줄 부제(91종)만 기본 노출",
       "ok": true,
       "detail": ""
     },
@@ -533,7 +653,7 @@
     },
     {
       "id": "intro_desc_full",
-      "name": "접힌 문단에 81개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
+      "name": "접힌 문단에 91개 도구 설명(이유식·한입큐브·하루숨·SeoulTap·청년혜택레이더·CubeShelf·PayoffNote·연금나침반·정미록·차세아낀표·FBALedger·Korean Sound Lab·빚 탈출 수첩·간이부가세 노트·TaxTally·수령액노트·누진레이더·경조사비 나침반·SplitNote·丁未録 포함) 유지 — SEO 텍스트 보존",
       "ok": true,
       "detail": ""
     },
@@ -575,9 +695,9 @@
     },
     {
       "id": "default_status",
-      "name": "기본 상태 표시: 도구 81개",
+      "name": "기본 상태 표시: 도구 91개",
       "ok": true,
-      "detail": "도구 81개"
+      "detail": "도구 91개"
     },
     {
       "id": "mobile_search_above_fold",
@@ -593,15 +713,15 @@
     },
     {
       "id": "search_each_card_unique",
-      "name": "81개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
+      "name": "91개 카드 각각 고유 검색어로 단독 검색 가능(누락 0)",
       "ok": true,
       "detail": "[]"
     },
     {
       "id": "search_status_filtered",
-      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 81개",
+      "name": "검색 결과 상태 문구: 조건에 맞는 도구 1개 / 전체 91개",
       "ok": true,
-      "detail": "조건에 맞는 도구 1개 / 전체 81개"
+      "detail": "조건에 맞는 도구 1개 / 전체 91개"
     },
     {
       "id": "kw_choecho",
@@ -1540,6 +1660,144 @@
       "detail": "['택배 규격·부피무게·운임 비교 계산기 — 우체국·GS25·CU·CJ 요금 한눈에']"
     },
     {
+      "id": "kw_unitpyeong",
+      "name": "검색 '평수' → 평수·㎡ 변환기 1종",
+      "ok": true,
+      "detail": "['평수·㎡ 변환기 — 평수 계산·평당 가격·길이·무게·온도·부피 만능 단위 변환']"
+    },
+    {
+      "id": "kw_unitpyeong_ppyeong",
+      "name": "검색 '평당 가격' → 평수·㎡ 변환기 1종",
+      "ok": true,
+      "detail": "['평수·㎡ 변환기 — 평수 계산·평당 가격·길이·무게·온도·부피 만능 단위 변환']"
+    },
+    {
+      "id": "kw_dday",
+      "name": "검색 '디데이' → 날짜 계산기 1종",
+      "ok": true,
+      "detail": "['날짜 계산기 — D-Day·기념일·만 나이·영업일 (2027 공휴일 반영)']"
+    },
+    {
+      "id": "kw_dday_business",
+      "name": "검색 '영업일' → 날짜 계산기 1종",
+      "ok": true,
+      "detail": "['날짜 계산기 — D-Day·기념일·만 나이·영업일 (2027 공휴일 반영)']"
+    },
+    {
+      "id": "kw_bmi",
+      "name": "검색 '체질량지수' → BMI·기초대사량·권장 칼로리 계산기 1종",
+      "ok": true,
+      "detail": "['BMI·기초대사량·권장 칼로리 계산기 — 하루 칼로리·탄단지·물 섭취량']"
+    },
+    {
+      "id": "kw_bmi_bmr",
+      "name": "검색 '기초대사량' → BMI·기초대사량·권장 칼로리 계산기 1종",
+      "ok": true,
+      "detail": "['BMI·기초대사량·권장 칼로리 계산기 — 하루 칼로리·탄단지·물 섭취량']"
+    },
+    {
+      "id": "kw_password",
+      "name": "검색 '비밀번호 생성기' → 비밀번호 생성기·강도 검사기 1종",
+      "ok": true,
+      "detail": "['비밀번호 생성기 · 강도 검사기 — 랜덤 비밀번호·패스프레이즈']"
+    },
+    {
+      "id": "kw_password_phrase",
+      "name": "검색 '패스프레이즈' → 비밀번호 생성기·강도 검사기 1종",
+      "ok": true,
+      "detail": "['비밀번호 생성기 · 강도 검사기 — 랜덤 비밀번호·패스프레이즈']"
+    },
+    {
+      "id": "kw_percent",
+      "name": "검색 '중복 할인' → 퍼센트·할인율·증감률·원가 역산 계산기 1종",
+      "ok": true,
+      "detail": "['퍼센트·할인율·증감률·원가 역산 계산기 — 중복 할인·마진·부가세']"
+    },
+    {
+      "id": "kw_percent_cost",
+      "name": "검색 '원가 역산' → 퍼센트·할인율·증감률·원가 역산 계산기 1종",
+      "ok": true,
+      "detail": "['퍼센트·할인율·증감률·원가 역산 계산기 — 중복 할인·마진·부가세']"
+    },
+    {
+      "id": "kw_contrast",
+      "name": "검색 'WCAG' → 색상 코드 변환기·명암 대비 검사기 1종",
+      "ok": true,
+      "detail": "['색상 코드 변환기 · 명암 대비(WCAG) 검사기 — HEX·RGB·HSL·CMYK·그라데이션']"
+    },
+    {
+      "id": "kw_contrast_contrast",
+      "name": "검색 '명암 대비' → 색상 코드 변환기·명암 대비 검사기 1종",
+      "ok": true,
+      "detail": "['색상 코드 변환기 · 명암 대비(WCAG) 검사기 — HEX·RGB·HSL·CMYK·그라데이션']"
+    },
+    {
+      "id": "kw_picker",
+      "name": "검색 '돌림판' → 랜덤 뽑기·돌림판 룰렛·팀 나누기·숫자 추첨기 1종",
+      "ok": true,
+      "detail": "['랜덤 뽑기 · 돌림판 룰렛 · 팀 나누기 · 숫자 추첨기']"
+    },
+    {
+      "id": "kw_picker_lotto",
+      "name": "검색 '로또' → 랜덤 뽑기·돌림판 룰렛·팀 나누기·숫자 추첨기 1종",
+      "ok": true,
+      "detail": "['랜덤 뽑기 · 돌림판 룰렛 · 팀 나누기 · 숫자 추첨기']"
+    },
+    {
+      "id": "kw_jsonfmt",
+      "name": "검색 'JSON 포맷터' → JSON 포맷터·검증기·압축·CSV 변환기 1종",
+      "ok": true,
+      "detail": "['JSON 포맷터 · 검증기 · 압축 · CSV 변환기 — 100% 브라우저 로컬']"
+    },
+    {
+      "id": "kw_jsonfmt_csv",
+      "name": "검색 'CSV 변환' → JSON 포맷터·검증기·압축·CSV 변환기 1종",
+      "ok": true,
+      "detail": "['JSON 포맷터 · 검증기 · 압축 · CSV 변환기 — 100% 브라우저 로컬']"
+    },
+    {
+      "id": "kw_customs",
+      "name": "검색 '관부가세' → 해외직구 관부가세·총액 계산기 1종",
+      "ok": true,
+      "detail": "['해외직구 관부가세·총액 계산기 — 미국 $200·기타 $150 면세 한도']"
+    },
+    {
+      "id": "kw_customs_limit",
+      "name": "검색 '면세 한도' → 해외직구 관부가세·총액 계산기 1종",
+      "ok": true,
+      "detail": "['해외직구 관부가세·총액 계산기 — 미국 $200·기타 $150 면세 한도']"
+    },
+    {
+      "id": "kw_markdown",
+      "name": "검색 '마크다운 에디터' → 마크다운 실시간 에디터·HTML 변환기 1종",
+      "ok": true,
+      "detail": "['마크다운 실시간 에디터 · HTML 변환기 — 미리보기·HTML/PDF 내보내기']"
+    },
+    {
+      "id": "kw_markdown_html",
+      "name": "검색 'HTML 변환' → 마크다운 실시간 에디터·HTML 변환기 1종",
+      "ok": true,
+      "detail": "['마크다운 실시간 에디터 · HTML 변환기 — 미리보기·HTML/PDF 내보내기']"
+    },
+    {
+      "id": "kw_dday_name",
+      "name": "검색 '날짜 계산기' → 날짜 계산기 1종",
+      "ok": true,
+      "detail": "['날짜 계산기 — D-Day·기념일·만 나이·영업일 (2027 공휴일 반영)']"
+    },
+    {
+      "id": "kw_markdown_bare",
+      "name": "검색 '마크다운' → 마크다운 실시간 에디터·HTML 변환기 1종",
+      "ok": true,
+      "detail": "['마크다운 실시간 에디터 · HTML 변환기 — 미리보기·HTML/PDF 내보내기']"
+    },
+    {
+      "id": "kw_unit",
+      "name": "검색 '단위 변환' → 평수·㎡ 변환기 1종",
+      "ok": true,
+      "detail": "['평수·㎡ 변환기 — 평수 계산·평당 가격·길이·무게·온도·부피 만능 단위 변환']"
+    },
+    {
       "id": "search_clear_visible",
       "name": "검색어 입력 시 지우기(✕) 버튼 노출",
       "ok": true,
@@ -1547,15 +1805,15 @@
     },
     {
       "id": "search_clear_works",
-      "name": "지우기 버튼 → 검색어 비움 · 81개 복귀 · 상태 문구 복귀",
+      "name": "지우기 버튼 → 검색어 비움 · 91개 복귀 · 상태 문구 복귀",
       "ok": true,
       "detail": ""
     },
     {
       "id": "lang_ko",
-      "name": "한국어 필터: 56종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기·알바 인건비 계산기·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·셀러 상세페이지 금지어·과대광고 검사기·국민연금 수령나이·연봉 실수령액·주유비·이미지 리사이즈·글자 수·택배 규격 포함)",
+      "name": "한국어 필터: 66종(빚 탈출 수첩·간이부가세 노트·수령액노트·누진레이더·경조사비 나침반·요금줄임표·보증금지킴표·전비나침반·구독다이어트·전월세 저울·마일리지환급표·ISA절세노트·안내문 한 장·한잔 셈·멍냥 요금 계산기·마진 한눈·연차 발생 계산기·부동산 중개보수 계산기·예금·적금 세후 이자 계산기·QR 코드 생성기·알바 인건비 계산기·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·셀러 상세페이지 금지어·과대광고 검사기·국민연금 수령나이·연봉 실수령액·주유비·이미지 리사이즈·글자 수·택배 규격·평수·날짜 계산기·BMI·비밀번호 생성기·할인율·색상 변환·랜덤 뽑기·JSON 포맷터·관부가세·마크다운 포함)",
       "ok": true,
-      "detail": "56"
+      "detail": "66"
     },
     {
       "id": "lang_aria",
@@ -1589,7 +1847,7 @@
     },
     {
       "id": "lang_all",
-      "name": "전체 언어 복귀: 81종",
+      "name": "전체 언어 복귀: 91종",
       "ok": true,
       "detail": ""
     },
@@ -1601,15 +1859,15 @@
     },
     {
       "id": "cat_tax",
-      "name": "세금·급여: 19종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기·예금·적금 세후 이자 계산기·알바 인건비 계산기·국민연금 수령나이·2027 연봉 실수령액 포함)",
+      "name": "세금·급여: 20종(연금나침반·차세아낀표·간이부가세 노트·TaxTally·수령액노트·ISA절세노트·연차 발생 계산기·예금·적금 세후 이자 계산기·알바 인건비 계산기·국민연금 수령나이·2027 연봉 실수령액·해외직구 관부가세 포함)",
       "ok": true,
-      "detail": "19"
+      "detail": "20"
     },
     {
       "id": "cat_housing",
-      "name": "주거·대출: 12종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울·청약나침반·부동산 중개보수 계산기 포함)",
+      "name": "주거·대출: 13종(PayoffNote·빚 탈출 수첩·누진레이더·보증금지킴표·전월세 저울·청약나침반·부동산 중개보수 계산기·평수·㎡ 변환기 포함)",
       "ok": true,
-      "detail": "12"
+      "detail": "13"
     },
     {
       "id": "cat_seller",
@@ -1619,9 +1877,9 @@
     },
     {
       "id": "cat_other",
-      "name": "기타: 30종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈·멍냥 요금 계산기·StayMargin·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·주유비·연비·N빵·글자 수 세기 포함)",
+      "name": "기타: 38종(청년혜택레이더·정미록·Korean Sound Lab·경조사비 나침반·SplitNote·丁未録·丁未录·요금줄임표·전비나침반·구독다이어트·마일리지환급표·DriveLedger·CompoundSeed·안내문 한 장·한잔 셈·멍냥 요금 계산기·StayMargin·설날 인사말 문구 만들기·2027 공휴일·황금연휴 플래너·주유비·연비·N빵·글자 수 세기·날짜 계산기·BMI·비밀번호 생성기·할인율·색상 변환·랜덤 뽑기·JSON 포맷터·마크다운 포함)",
       "ok": true,
-      "detail": "30"
+      "detail": "38"
     },
     {
       "id": "combo_baby_ko",
@@ -1645,11 +1903,11 @@
       "id": "combo_empty",
       "name": "조합(육아·돌봄 + DE·ES): 0종 → 빈 결과 안내 + 초기화 버튼",
       "ok": true,
-      "detail": "조건에 맞는 도구 0개 / 전체 81개"
+      "detail": "조건에 맞는 도구 0개 / 전체 91개"
     },
     {
       "id": "empty_reset",
-      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 81종 복귀",
+      "name": "빈 결과 초기화 버튼 → 검색어·언어·카테고리 모두 초기화 · 91종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1661,7 +1919,7 @@
     },
     {
       "id": "search_escape",
-      "name": "Escape → 검색어 지우고 81종 복귀",
+      "name": "Escape → 검색어 지우고 91종 복귀",
       "ok": true,
       "detail": ""
     },
@@ -1703,13 +1961,13 @@
     },
     {
       "id": "desktop_48",
-      "name": "데스크톱: 81개 카드 모두 표시",
+      "name": "데스크톱: 91개 카드 모두 표시",
       "ok": true,
       "detail": ""
     },
     {
       "id": "desktop_3cols",
-      "name": "데스크톱 3열 그리드 · 81개 = 3열 정렬(27줄 · 마지막 줄 3개)",
+      "name": "데스크톱 3열 그리드 · 91개 = 3열 정렬(30줄 · 마지막 줄 1개)",
       "ok": true,
       "detail": "3"
     },
@@ -1757,7 +2015,7 @@
     },
     {
       "id": "sll_nav",
-      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 81개 도구 카드와 분리(#cardGrid 밖)",
+      "name": "헤더 내비에 '서울 가이드'(#sll) 링크 · 91개 도구 카드와 분리(#cardGrid 밖)",
       "ok": true,
       "detail": "[['#tools', '웹툴 모음'], ['#sll', '서울 가이드'], ['#guide', '이용 안내']]"
     },
@@ -1781,9 +2039,9 @@
     },
     {
       "id": "beta_separate",
-      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 81종·상태 문구 유지",
+      "name": "베타 카드는 #cardGrid 밖 별도 섹션 · 기존 도구 91종·상태 문구 유지",
       "ok": true,
-      "detail": "(False, 81, '도구 81개')"
+      "detail": "(False, 91, '도구 91개')"
     },
     {
       "id": "beta_desktop_grid",
@@ -1863,5 +2121,5 @@
     },
     "request_count": 12
   },
-  "generated_at": "2027-01-02T02:58:44.558208+09:00"
+  "generated_at": "2027-01-02T03:24:49.732924+09:00"
 }

@@ -432,6 +432,56 @@
   --parcel-line: #EFE2CF;
   --parcel-ink: #1E2A44;
   --parcel-dot: #E85F1C;
+  /* 82. 평수·㎡ 변환기 — 샌드 · 딥그린 */
+  --unitpyeong-bg: #F8F3E9;
+  --unitpyeong-line: #E9DFCB;
+  --unitpyeong-ink: #1E5B3F;
+  --unitpyeong-dot: #C05A33;
+  /* 83. 날짜 계산기 — 아이보리 · 인디고 */
+  --dday-bg: #FAF6EF;
+  --dday-line: #E8DFD0;
+  --dday-ink: #3730A3;
+  --dday-dot: #F26A4F;
+  /* 84. BMI·기초대사량·권장 칼로리 — 민트틴트 · 딥틸 */
+  --bmi-bg: #F1FAF6;
+  --bmi-line: #CFEAE0;
+  --bmi-ink: #075E53;
+  --bmi-dot: #0B7A6B;
+  /* 85. 비밀번호 생성기·강도 검사기 — 슬레이트 · 다크네이비 */
+  --password-bg: #F1F5F9;
+  --password-line: #D8E0EA;
+  --password-ink: #0F172A;
+  --password-dot: #059669;
+  /* 86. 퍼센트·할인율·원가 역산 — 라이트그레이 · 틸 */
+  --percent-bg: #F4F6F7;
+  --percent-line: #DCE3E5;
+  --percent-ink: #0A6B6D;
+  --percent-dot: #F0644B;
+  /* 87. 색상 코드 변환·WCAG 명암 대비 — 라이트그레이 · 잉크 */
+  --contrast-bg: #F3F4F6;
+  --contrast-line: #DDE0E6;
+  --contrast-ink: #111827;
+  --contrast-dot: #8B5CF6;
+  /* 88. 랜덤 뽑기·돌림판 룰렛 — 웜크림 · 바이올렛 */
+  --picker-bg: #FFF7F0;
+  --picker-line: #F3E2D6;
+  --picker-ink: #5B21B6;
+  --picker-dot: #F2545B;
+  /* 89. JSON 포맷터·검증·CSV 변환 — 라이트슬레이트 · 인디고 */
+  --jsonfmt-bg: #F3F5F9;
+  --jsonfmt-line: #DCE1EC;
+  --jsonfmt-ink: #1E293B;
+  --jsonfmt-dot: #4F46E5;
+  /* 90. 해외직구 관부가세·총액 — 아이스블루 · 네이비 */
+  --customs-bg: #F2F7FC;
+  --customs-line: #D7E5F2;
+  --customs-ink: #13233F;
+  --customs-dot: #0E8C8C;
+  /* 91. 마크다운 실시간 에디터·HTML 변환 — 웜페이퍼 · 블루 */
+  --markdown-bg: #F7F6F2;
+  --markdown-line: #E4E1D6;
+  --markdown-ink: #0E1318;
+  --markdown-dot: #2563EB;
 
   --shadow-card: 0 16px 34px -26px rgba(72, 62, 46, 0.32), 0 2px 6px rgba(72, 62, 46, 0.04);
   --shadow-card-hover: 0 22px 42px -24px rgba(72, 62, 46, 0.38), 0 4px 10px rgba(72, 62, 46, 0.06);
@@ -984,6 +1034,16 @@ input {
 .t-imageresize { --accent-bg: var(--imageresize-bg); --accent-line: var(--imageresize-line); --accent-ink: var(--imageresize-ink); --accent-dot: var(--imageresize-dot); }
 .t-textcount { --accent-bg: var(--textcount-bg); --accent-line: var(--textcount-line); --accent-ink: var(--textcount-ink); --accent-dot: var(--textcount-dot); }
 .t-parcel { --accent-bg: var(--parcel-bg); --accent-line: var(--parcel-line); --accent-ink: var(--parcel-ink); --accent-dot: var(--parcel-dot); }
+.t-unitpyeong { --accent-bg: var(--unitpyeong-bg); --accent-line: var(--unitpyeong-line); --accent-ink: var(--unitpyeong-ink); --accent-dot: var(--unitpyeong-dot); }
+.t-dday { --accent-bg: var(--dday-bg); --accent-line: var(--dday-line); --accent-ink: var(--dday-ink); --accent-dot: var(--dday-dot); }
+.t-bmi { --accent-bg: var(--bmi-bg); --accent-line: var(--bmi-line); --accent-ink: var(--bmi-ink); --accent-dot: var(--bmi-dot); }
+.t-password { --accent-bg: var(--password-bg); --accent-line: var(--password-line); --accent-ink: var(--password-ink); --accent-dot: var(--password-dot); }
+.t-percent { --accent-bg: var(--percent-bg); --accent-line: var(--percent-line); --accent-ink: var(--percent-ink); --accent-dot: var(--percent-dot); }
+.t-contrast { --accent-bg: var(--contrast-bg); --accent-line: var(--contrast-line); --accent-ink: var(--contrast-ink); --accent-dot: var(--contrast-dot); }
+.t-picker { --accent-bg: var(--picker-bg); --accent-line: var(--picker-line); --accent-ink: var(--picker-ink); --accent-dot: var(--picker-dot); }
+.t-jsonfmt { --accent-bg: var(--jsonfmt-bg); --accent-line: var(--jsonfmt-line); --accent-ink: var(--jsonfmt-ink); --accent-dot: var(--jsonfmt-dot); }
+.t-customs { --accent-bg: var(--customs-bg); --accent-line: var(--customs-line); --accent-ink: var(--customs-ink); --accent-dot: var(--customs-dot); }
+.t-markdown { --accent-bg: var(--markdown-bg); --accent-line: var(--markdown-line); --accent-ink: var(--markdown-ink); --accent-dot: var(--markdown-dot); }
 
 /* --------------------------- Empty state --------------------------- */
 
