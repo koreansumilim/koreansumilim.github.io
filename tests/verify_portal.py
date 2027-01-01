@@ -398,7 +398,8 @@ def main():
                   hrefs[67] == ANNUAL_URL and "t-annual" in all_cards.nth(67).get_attribute("class")
                   and all_cards.nth(67).get_attribute("data-lang") == "ko" and all_cards.nth(67).get_attribute("data-cat") == "tax"
                   and "연차 발생 계산기" in all_cards.nth(67).inner_text() and "회계연도" in all_cards.nth(67).inner_text()
-                  and "근로기준법 제60조" in all_cards.nth(67).get_attribute("data-tags"), (hrefs[67], all_cards.count()))
+                  and "근로기준법 제60조" in all_cards.nth(67).get_attribute("data-tags")
+                  and "74번 공휴일·황금연휴 플래너" in all_cards.nth(67).inner_text() and "역할이 달라요" in all_cards.nth(67).inner_text(), (hrefs[67], all_cards.count()))
             check("card_new_69th", "69번째=부동산 중개보수 계산기(brokerage-fee-calc · t-broker · ko · housing) — 매매·전세·월세 중개수수료 상한 전용(5번 이사 복비·전월세 비용 계산기와 구분)",
                   hrefs[68] == BROKER_URL and "t-broker" in all_cards.nth(68).get_attribute("class")
                   and all_cards.nth(68).get_attribute("data-lang") == "ko" and all_cards.nth(68).get_attribute("data-cat") == "housing"
@@ -535,7 +536,7 @@ def main():
                 "QR 코드 생성기",
                 "총부담",
                 "설날 인사말",
-                "황금연휴",
+                "공휴일 달력",
             ]
             assert len(unique_queries) == 74
             all_ok, bad = True, []
@@ -845,7 +846,7 @@ def main():
             check("kw_seollal_newyear", "검색 '새해 인사말' → 설날 인사말 문구 만들기 1종", len(r) == 1 and "설날 인사말 문구 만들기" in r[0], r)
 
             r = search("황금연휴")
-            check("kw_holiday_golden", "검색 '황금연휴' → 2027 공휴일·황금연휴 플래너 1종", len(r) == 1 and "2027 공휴일·황금연휴 플래너" in r[0], r)
+            check("kw_holiday_golden", "검색 '황금연휴' → 2027 공휴일·황금연휴 플래너 + 연차 발생 계산기(74번 역할 안내 문구) 2종", len(r) == 2 and any("2027 공휴일·황금연휴 플래너" in t for t in r) and any("연차 발생" in t for t in r), r)
             r = search("대체공휴일")
             check("kw_holiday_substitute", "검색 '대체공휴일' → 2027 공휴일·황금연휴 플래너 1종", len(r) == 1 and "2027 공휴일·황금연휴 플래너" in r[0], r)
             r = search("제헌절")
